@@ -2,12 +2,22 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 78
+    "kills": 245
   },
   {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 37
+  },
+  {
+    "playerId": "21890228",
+    "username": "tsk",
+    "kills": 25
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 5
   },
   {
     "playerId": "22757188",
@@ -670,11 +680,6 @@
     "kills": 0
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 0
-  },
-  {
     "playerId": "18625144",
     "username": "Orc-T72",
     "kills": 0
@@ -1102,11 +1107,6 @@
   {
     "playerId": "21317975",
     "username": "NovaCore",
-    "kills": 0
-  },
-  {
-    "playerId": "21890228",
-    "username": "tsk",
     "kills": 0
   },
   {
