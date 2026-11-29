@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 870,
-    "lastKill": "2026-11-29 04:38:21"
+    "kills": 1159,
+    "lastKill": "2026-11-29 05:33:27"
   },
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 148,
-    "lastKill": "2026-11-29 04:38:21"
+    "kills": 173,
+    "lastKill": "2026-11-29 05:33:27"
   },
   {
     "playerId": "22472796",
@@ -26,8 +26,14 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 42,
-    "lastKill": "2026-11-29 04:38:21"
+    "kills": 47,
+    "lastKill": "2026-11-29 05:33:27"
+  },
+  {
+    "playerId": "20843843",
+    "username": "Dark-Reaper99",
+    "kills": 43,
+    "lastKill": "2026-11-29 05:33:27"
   },
   {
     "playerId": "21890228",
@@ -38,20 +44,32 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "kills": 33,
-    "lastKill": "2026-11-29 04:38:21"
+    "kills": 40,
+    "lastKill": "2026-11-29 05:33:27"
   },
   {
-    "playerId": "20843843",
-    "username": "Dark-Reaper99",
-    "kills": 21,
-    "lastKill": "2026-11-29 04:38:21"
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
+    "kills": 26,
+    "lastKill": "2026-11-29 05:33:27"
   },
   {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 19,
     "lastKill": "2026-11-29 03:43:26"
+  },
+  {
+    "playerId": "22056849",
+    "username": "Preww",
+    "kills": 8,
+    "lastKill": "2026-11-29 05:33:27"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 7,
+    "lastKill": "2026-11-29 05:33:27"
   },
   {
     "playerId": "22710399",
@@ -254,12 +272,6 @@
   {
     "playerId": "8146384",
     "username": "itachi",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
     "kills": 0,
     "lastKill": null
   },
@@ -888,12 +900,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "4128764",
     "username": "Bulletio",
     "kills": 0,
@@ -1082,12 +1088,6 @@
   {
     "playerId": "22047175",
     "username": "biscuit",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22056849",
-    "username": "Preww",
     "kills": 0,
     "lastKill": null
   },
