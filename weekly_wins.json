@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 25941
+    "kills": 26119
   },
   {
     "playerId": "8590474",
@@ -62,7 +62,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 397
+    "kills": 401
   },
   {
     "playerId": "8870546",
@@ -73,6 +73,16 @@
     "playerId": "14617724",
     "username": "Astra",
     "kills": 377
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 346
+  },
+  {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 339
   },
   {
     "playerId": "20984454",
@@ -115,16 +125,6 @@
     "kills": 280
   },
   {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 278
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 276
-  },
-  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 271
@@ -140,14 +140,14 @@
     "kills": 245
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 240
+  },
+  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 235
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
-    "kills": 217
   },
   {
     "playerId": "22716354",
@@ -162,7 +162,12 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 185
+    "kills": 193
+  },
+  {
+    "playerId": "3923647",
+    "username": "slayer",
+    "kills": 191
   },
   {
     "playerId": "22809750",
@@ -173,11 +178,6 @@
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 169
-  },
-  {
-    "playerId": "3923647",
-    "username": "slayer",
-    "kills": 161
   },
   {
     "playerId": "4201869",
@@ -227,7 +227,7 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "kills": 93
+    "kills": 96
   },
   {
     "playerId": "9066291",
@@ -380,6 +380,11 @@
     "kills": 15
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 12
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 9
@@ -432,11 +437,6 @@
   {
     "playerId": "1145079",
     "username": "purup",
-    "kills": 2
-  },
-  {
-    "playerId": "12107881",
-    "username": "Jaw",
     "kills": 2
   },
   {
