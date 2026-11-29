@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35436730,
-    "kills": 44591588,
-    "deaths": 42110546,
-    "suicides": 9450435,
+    "victories": 35437035,
+    "kills": 44591939,
+    "deaths": 42110864,
+    "suicides": 9450504,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 31,
+    "rank": 36,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -2060,10 +2060,10 @@
   {
     "playerId": "21452912",
     "username": "x",
-    "victories": 11270,
-    "kills": 19301,
-    "deaths": 21428,
-    "suicides": 4707,
+    "victories": 11297,
+    "kills": 19339,
+    "deaths": 21471,
+    "suicides": 4713,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2101,7 +2101,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765340933,
-    "lastLogin": 1795899113,
+    "lastLogin": 1795912989,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -2207,10 +2207,10 @@
   {
     "playerId": "3923647",
     "username": "slayer",
-    "victories": 62383,
-    "kills": 112295,
-    "deaths": 76889,
-    "suicides": 17138,
+    "victories": 62422,
+    "kills": 112355,
+    "deaths": 76938,
+    "suicides": 17148,
     "experience": 2452,
     "surrenders": 0,
     "turretColour": {
@@ -2248,7 +2248,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1529802256,
-    "lastLogin": 1795834984,
+    "lastLogin": 1795912032,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -2305,10 +2305,10 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "victories": 5122,
-    "kills": 11846,
-    "deaths": 10715,
-    "suicides": 2254,
+    "victories": 5146,
+    "kills": 11938,
+    "deaths": 10782,
+    "suicides": 2271,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2337,7 +2337,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": true,
-    "rank": 44,
+    "rank": 35,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 61787,
-    "kills": 105600,
-    "deaths": 107735,
-    "suicides": 28197,
+    "victories": 61800,
+    "kills": 105613,
+    "deaths": 107740,
+    "suicides": 28200,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4061,7 +4061,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1538257271,
-    "lastLogin": 1795821411,
+    "lastLogin": 1795913978,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4363,17 +4363,17 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 32212,
-    "kills": 48808,
-    "deaths": 59632,
-    "suicides": 15729,
+    "victories": 32237,
+    "kills": 48861,
+    "deaths": 59668,
+    "suicides": 15737,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "image",
-      "rawValue": "0x7f7f7f 14",
-      "numericValue": "0x7f7f7f",
-      "imageValue": "14"
+      "type": "numeric",
+      "rawValue": "0x666666",
+      "numericValue": "0x666666",
+      "imageValue": ""
     },
     "treadColour": {
       "type": "image",
@@ -4382,10 +4382,10 @@
       "imageValue": "14"
     },
     "baseColour": {
-      "type": "image",
-      "rawValue": "0x7f7f7f 14",
-      "numericValue": "0x7f7f7f",
-      "imageValue": "14"
+      "type": "numeric",
+      "rawValue": "0x666666",
+      "numericValue": "0x666666",
+      "imageValue": ""
     },
     "turretAccessory": "166",
     "barrelAccessory": "53",
@@ -4395,7 +4395,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 441,
+    "rank": 747,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -4404,7 +4404,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1620859696,
-    "lastLogin": 1795907435,
+    "lastLogin": 1795911849,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5784,10 +5784,10 @@
   {
     "playerId": "20011985",
     "username": "BroUrDed",
-    "victories": 2746,
-    "kills": 4319,
-    "deaths": 7634,
-    "suicides": 1692,
+    "victories": 2798,
+    "kills": 4389,
+    "deaths": 7774,
+    "suicides": 1720,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -5816,8 +5816,8 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": true,
-    "rank": 288,
-    "xp": 181190,
+    "rank": 274,
+    "xp": 184490,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,

@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5160,
-    "lastKill": "2026-11-28 18:17:48"
+    "kills": 5511,
+    "lastKill": "2026-11-28 19:12:49"
   },
   {
     "playerId": "8590474",
@@ -22,6 +22,12 @@
     "username": "kai-cj7",
     "kills": 260,
     "lastKill": "2026-11-28 18:17:48"
+  },
+  {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 218,
+    "lastKill": "2026-11-28 19:12:49"
   },
   {
     "playerId": "22706369",
@@ -46,12 +52,6 @@
     "username": "boogiemaster22",
     "kills": 191,
     "lastKill": "2026-11-28 15:28:03"
-  },
-  {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 126,
-    "lastKill": "2026-11-28 18:17:48"
   },
   {
     "playerId": "20666777",
@@ -102,10 +102,28 @@
     "lastKill": "2026-11-28 10:37:22"
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 90,
+    "lastKill": "2026-11-28 19:12:49"
+  },
+  {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 90,
+    "lastKill": "2026-11-28 19:12:49"
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 86,
     "lastKill": "2026-11-28 13:28:15"
+  },
+  {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 80,
+    "lastKill": "2026-11-28 19:12:49"
   },
   {
     "playerId": "20843843",
@@ -120,16 +138,16 @@
     "lastKill": "2026-11-28 16:27:25"
   },
   {
+    "playerId": "3923647",
+    "username": "slayer",
+    "kills": 60,
+    "lastKill": "2026-11-28 19:12:49"
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 53,
     "lastKill": "2026-11-28 14:29:22"
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
-    "kills": 52,
-    "lastKill": "2026-11-28 16:27:25"
   },
   {
     "playerId": "21601349",
@@ -168,12 +186,6 @@
     "lastKill": "2026-11-28 05:53:34"
   },
   {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 37,
-    "lastKill": "2026-11-28 17:22:43"
-  },
-  {
     "playerId": "21700920",
     "username": "seyi-vibez-jr",
     "kills": 34,
@@ -210,16 +222,16 @@
     "lastKill": "2026-11-28 06:53:39"
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 13,
+    "lastKill": "2026-11-28 19:12:49"
+  },
+  {
     "playerId": "19068893",
     "username": "YahyatheBest",
     "kills": 12,
     "lastKill": "2026-11-28 05:53:34"
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
-    "kills": 10,
-    "lastKill": "2026-11-28 15:28:03"
   },
   {
     "playerId": "22047175",
@@ -474,12 +486,6 @@
     "lastKill": null
   },
   {
-    "playerId": "3923647",
-    "username": "slayer",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22725175",
     "username": "ohW",
     "kills": 0,
@@ -650,12 +656,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0,
     "lastKill": null
   },
