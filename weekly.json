@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 37574,
-    "lastKill": "2026-11-29 10:17:48"
+    "kills": 37878,
+    "lastKill": "2026-11-29 11:13:22"
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 2079,
-    "lastKill": "2026-11-29 10:17:48"
+    "kills": 2082,
+    "lastKill": "2026-11-29 11:13:22"
   },
   {
     "playerId": "8590474",
@@ -26,8 +26,8 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 1364,
-    "lastKill": "2026-11-29 10:17:48"
+    "kills": 1830,
+    "lastKill": "2026-11-29 11:13:22"
   },
   {
     "playerId": "19138057",
@@ -44,8 +44,8 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 978,
-    "lastKill": "2026-11-29 07:23:20"
+    "kills": 987,
+    "lastKill": "2026-11-29 11:13:22"
   },
   {
     "playerId": "11769746",
@@ -68,8 +68,8 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 692,
-    "lastKill": "2026-11-29 09:17:46"
+    "kills": 727,
+    "lastKill": "2026-11-29 11:13:22"
   },
   {
     "playerId": "4142755",
@@ -86,8 +86,14 @@
   {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
-    "kills": 635,
-    "lastKill": "2026-11-29 09:17:46"
+    "kills": 647,
+    "lastKill": "2026-11-29 11:13:22"
+  },
+  {
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 645,
+    "lastKill": "2026-11-29 11:13:22"
   },
   {
     "playerId": "22053927",
@@ -112,12 +118,6 @@
     "username": "Crip",
     "kills": 581,
     "lastKill": "2026-11-28 22:02:32"
-  },
-  {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 573,
-    "lastKill": "2026-11-29 10:17:48"
   },
   {
     "playerId": "4381511",
@@ -162,6 +162,18 @@
     "lastKill": "2026-11-27 18:32:43"
   },
   {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 455,
+    "lastKill": "2026-11-29 11:13:22"
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 455,
+    "lastKill": "2026-11-29 11:13:22"
+  },
+  {
     "playerId": "21465536",
     "username": "Alternator",
     "kills": 433,
@@ -174,22 +186,10 @@
     "lastKill": "2026-11-28 23:54:18"
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 422,
-    "lastKill": "2026-11-28 15:28:03"
-  },
-  {
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 420,
     "lastKill": "2026-11-28 15:28:03"
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 402,
-    "lastKill": "2026-11-29 08:22:01"
   },
   {
     "playerId": "22809750",
@@ -270,16 +270,22 @@
     "lastKill": "2026-11-27 07:18:14"
   },
   {
-    "playerId": "9184666",
-    "username": "-I-",
-    "kills": 203,
-    "lastKill": "2026-11-25 12:34:00"
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
+    "kills": 206,
+    "lastKill": "2026-11-29 11:13:22"
   },
   {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
-    "kills": 191,
-    "lastKill": "2026-11-26 14:23:26"
+    "kills": 205,
+    "lastKill": "2026-11-29 11:13:22"
+  },
+  {
+    "playerId": "9184666",
+    "username": "-I-",
+    "kills": 203,
+    "lastKill": "2026-11-25 12:34:00"
   },
   {
     "playerId": "12222122",
@@ -292,12 +298,6 @@
     "username": "Invader",
     "kills": 172,
     "lastKill": "2026-11-28 23:54:18"
-  },
-  {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
-    "kills": 171,
-    "lastKill": "2026-11-28 08:43:21"
   },
   {
     "playerId": "9066291",
@@ -390,6 +390,12 @@
     "lastKill": "2026-11-27 13:53:21"
   },
   {
+    "playerId": "21178768",
+    "username": "ISAH",
+    "kills": 67,
+    "lastKill": "2026-11-29 11:13:22"
+  },
+  {
     "playerId": "20869330",
     "username": "-Blackjack-",
     "kills": 66,
@@ -400,12 +406,6 @@
     "username": "_-YourDestruction-_",
     "kills": 64,
     "lastKill": "2026-11-26 17:12:02"
-  },
-  {
-    "playerId": "21178768",
-    "username": "ISAH",
-    "kills": 63,
-    "lastKill": "2026-11-29 10:17:48"
   },
   {
     "playerId": "8478955",
