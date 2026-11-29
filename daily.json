@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3164,
-    "lastKill": "2026-11-29 12:12:40"
+    "kills": 3442,
+    "lastKill": "2026-11-29 13:07:37"
   },
   {
     "playerId": "22710399",
@@ -14,8 +14,8 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 264,
-    "lastKill": "2026-11-29 12:12:40"
+    "kills": 319,
+    "lastKill": "2026-11-29 13:07:37"
   },
   {
     "playerId": "21673346",
@@ -60,6 +60,12 @@
     "lastKill": "2026-11-29 12:12:40"
   },
   {
+    "playerId": "2574833",
+    "username": "voloding",
+    "kills": 120,
+    "lastKill": "2026-11-29 13:07:37"
+  },
+  {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 103,
@@ -72,16 +78,22 @@
     "lastKill": "2026-11-29 12:12:40"
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 100,
+    "lastKill": "2026-11-29 13:07:37"
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 99,
     "lastKill": "2026-11-29 12:12:40"
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 98,
-    "lastKill": "2026-11-29 12:12:40"
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 96,
+    "lastKill": "2026-11-29 13:07:37"
   },
   {
     "playerId": "22077521",
@@ -102,12 +114,6 @@
     "lastKill": "2026-11-29 09:17:46"
   },
   {
-    "playerId": "2574833",
-    "username": "voloding",
-    "kills": 72,
-    "lastKill": "2026-11-29 12:12:40"
-  },
-  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 71,
@@ -120,16 +126,16 @@
     "lastKill": "2026-11-29 08:22:01"
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 48,
-    "lastKill": "2026-11-29 11:13:22"
-  },
-  {
     "playerId": "21700920",
     "username": "seyi-vibez-jr",
     "kills": 46,
     "lastKill": "2026-11-29 12:12:40"
+  },
+  {
+    "playerId": "8870546",
+    "username": "Bleed",
+    "kills": 46,
+    "lastKill": "2026-11-29 13:07:37"
   },
   {
     "playerId": "21890228",
@@ -1286,12 +1292,6 @@
   {
     "playerId": "4126899",
     "username": "Tankerous",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8870546",
-    "username": "Bleed",
     "kills": 0,
     "lastKill": null
   },
