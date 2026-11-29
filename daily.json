@@ -2,14 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 631,
-    "lastKill": "2026-11-29 03:43:26"
+    "kills": 870,
+    "lastKill": "2026-11-29 04:38:21"
   },
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 80,
-    "lastKill": "2026-11-29 03:43:26"
+    "kills": 148,
+    "lastKill": "2026-11-29 04:38:21"
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 72,
+    "lastKill": "2026-11-29 04:38:21"
   },
   {
     "playerId": "14617724",
@@ -18,10 +24,10 @@
     "lastKill": "2026-11-29 01:48:16"
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 57,
-    "lastKill": "2026-11-29 03:43:26"
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 42,
+    "lastKill": "2026-11-29 04:38:21"
   },
   {
     "playerId": "21890228",
@@ -30,10 +36,16 @@
     "lastKill": "2026-11-29 03:43:26"
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 30,
-    "lastKill": "2026-11-29 03:43:26"
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 33,
+    "lastKill": "2026-11-29 04:38:21"
+  },
+  {
+    "playerId": "20843843",
+    "username": "Dark-Reaper99",
+    "kills": 21,
+    "lastKill": "2026-11-29 04:38:21"
   },
   {
     "playerId": "22105718",
@@ -1176,12 +1188,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0,
@@ -1226,12 +1232,6 @@
   {
     "playerId": "1177269",
     "username": "Redwind",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20843843",
-    "username": "Dark-Reaper99",
     "kills": 0,
     "lastKill": null
   },
