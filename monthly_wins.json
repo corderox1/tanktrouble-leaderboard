@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 125820
+    "kills": 125901
   },
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 5341
+    "kills": 5350
   },
   {
     "playerId": "4142755",
@@ -52,7 +52,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 2035
+    "kills": 2088
   },
   {
     "playerId": "22716354",
@@ -92,22 +92,27 @@
   {
     "playerId": "21465536",
     "username": "Alternator",
-    "kills": 1559
+    "kills": 1573
   },
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 1501
+    "kills": 1532
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 1415
+    "kills": 1430
   },
   {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 1310
+  },
+  {
+    "playerId": "8870546",
+    "username": "Bleed",
+    "kills": 1286
   },
   {
     "playerId": "8899024",
@@ -128,11 +133,6 @@
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 1204
-  },
-  {
-    "playerId": "8870546",
-    "username": "Bleed",
-    "kills": 1171
   },
   {
     "playerId": "2574833",
@@ -275,14 +275,14 @@
     "kills": 450
   },
   {
+    "playerId": "1001669",
+    "username": "Mud",
+    "kills": 438
+  },
+  {
     "playerId": "21180646",
     "username": "Havamal",
     "kills": 431
-  },
-  {
-    "playerId": "1001669",
-    "username": "Mud",
-    "kills": 422
   },
   {
     "playerId": "18625144",

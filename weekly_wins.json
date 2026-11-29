@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 29418
+    "kills": 29499
   },
   {
     "playerId": "8590474",
@@ -10,14 +10,14 @@
     "kills": 1379
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 983
-  },
-  {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 979
+    "kills": 994
+  },
+  {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 992
   },
   {
     "playerId": "22710399",
@@ -30,9 +30,19 @@
     "kills": 751
   },
   {
+    "playerId": "8870546",
+    "username": "Bleed",
+    "kills": 556
+  },
+  {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 547
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 531
   },
   {
     "playerId": "22472796",
@@ -55,19 +65,9 @@
     "kills": 481
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 478
-  },
-  {
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 446
-  },
-  {
-    "playerId": "8870546",
-    "username": "Bleed",
-    "kills": 441
   },
   {
     "playerId": "11769746",
@@ -110,6 +110,11 @@
     "kills": 320
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 317
+  },
+  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 309
@@ -135,19 +140,14 @@
     "kills": 299
   },
   {
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 294
+  },
+  {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 288
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 286
-  },
-  {
-    "playerId": "21465536",
-    "username": "Alternator",
-    "kills": 280
   },
   {
     "playerId": "21452912",
@@ -295,6 +295,11 @@
     "kills": 56
   },
   {
+    "playerId": "1001669",
+    "username": "Mud",
+    "kills": 55
+  },
+  {
     "playerId": "21890228",
     "username": "tsk",
     "kills": 51
@@ -313,11 +318,6 @@
     "playerId": "17149251",
     "username": "SmellMySocks",
     "kills": 40
-  },
-  {
-    "playerId": "1001669",
-    "username": "Mud",
-    "kills": 39
   },
   {
     "playerId": "12745227",
