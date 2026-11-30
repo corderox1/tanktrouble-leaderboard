@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35443042,
-    "kills": 44599857,
-    "deaths": 42122373,
-    "suicides": 9452752,
+    "victories": 35443136,
+    "kills": 44600094,
+    "deaths": 42122797,
+    "suicides": 9452833,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 141359,
-    "kills": 195189,
-    "deaths": 192925,
-    "suicides": 49270,
+    "victories": 141373,
+    "kills": 195237,
+    "deaths": 192955,
+    "suicides": 49279,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -190,7 +190,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1636936786,
-    "lastLogin": 1795932335,
+    "lastLogin": 1796024962,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3032,7 +3032,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765636468,
-    "lastLogin": 1795997893,
+    "lastLogin": 1796026183,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6560,7 +6560,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1783540811,
-    "lastLogin": 1795996232,
+    "lastLogin": 1796024968,
     "banned": false,
     "usernameApproved": true,
     "country": null
