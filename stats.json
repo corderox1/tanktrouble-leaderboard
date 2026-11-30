@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35442901,
-    "kills": 44599697,
-    "deaths": 42122021,
-    "suicides": 9452679,
+    "victories": 35443042,
+    "kills": 44599857,
+    "deaths": 42122373,
+    "suicides": 9452752,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2738,7 +2738,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1728937767,
-    "lastLogin": 1795997266,
+    "lastLogin": 1796020561,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3481,10 +3481,10 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "victories": 18026,
-    "kills": 32754,
-    "deaths": 52872,
-    "suicides": 13944,
+    "victories": 18029,
+    "kills": 32757,
+    "deaths": 52882,
+    "suicides": 13945,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1796019085,
+    "lastLogin": 1796020178,
     "banned": false,
     "usernameApproved": true,
     "country": null
