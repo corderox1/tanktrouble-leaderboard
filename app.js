@@ -1172,27 +1172,19 @@ setInterval(
             if (document.getElementById("achievementsPage")) loadAchievementCatalog();
         });
 function searchPlayers() {
-    const search =
-        document
-            .getElementById("searchInput")
-            .value
-            .toLowerCase();
+    const input = document.getElementById("searchInput");
+    if (!input) return;
 
-    const rows =
-        document.querySelectorAll(".player");
+    const search = input.value.trim().toLowerCase();
+    const rows = document.querySelectorAll(".player");
 
     rows.forEach(row => {
-        const username =
-            row
-                .querySelector(".username")
-                .textContent
-                .toLowerCase();
+        const usernameEl = row.querySelector(".username");
+        const username = usernameEl ? usernameEl.textContent.toLowerCase() : "";
 
-        if (username.includes(search)) {
-            row.style.display = "grid";
-        } else {
-            row.style.display = "none";
-        }
+        row.style.display = (!search || username.includes(search))
+            ? "grid"
+            : "none";
     });
 }
 
@@ -1815,134 +1807,95 @@ function getAchievementList(player, ranks, history) {
     return achievements;
 }
 
+let globalSearchTimer = null;
 let globalSearchRequestId = 0;
 
-function renderGlobalLookupProfile(player, isOnLeaderboard, ranks, history = []) {
-    const kills = Number(player.kills || 0);
-    const deaths = Number(player.deaths || 0);
-    const kd = deaths > 0 ? kills / deaths : kills;
-    const gmLevel = Number(player.gmLevel || 0);
-    const moderatorHtml = gmLevel > 0
-        ? `<div class="lookup-detail"><span>Moderator</span><strong>Level ${gmLevel}</strong></div>`
-        : "";
+function setupGlobalPlayerSearch() {
+    const input = document.getElementById("searchInput");
+    if (!input) return;
 
-    const lastLoginRaw = player.lastLogin ?? player.lastLoginTime ?? player.loginTime ?? null;
-    let lastLoginText = "—";
-    if (lastLoginRaw) {
-        const d = new Date(lastLoginRaw);
-        if (!Number.isNaN(d.getTime())) lastLoginText = d.toLocaleString();
-    }
-
-    const statusHtml = isOnLeaderboard
-        ? `<div class="lookup-status on">● On TTLeaderboard</div>`
-        : `<div class="lookup-status off">● Not on TTLeaderboard</div>
-           <button class="lookup-request-button" id="requestGlobalPlayerButton" type="button">Request to Add Player</button>
-           <div id="globalRequestMessage" class="global-request-message"></div>`;
-
-    const rankHtml = isOnLeaderboard
-        ? `<section class="lookup-section">
-            <h2>Leaderboard Ranks</h2>
-            <div class="lookup-ranks">
-                <div><span>Daily</span><strong>${rankText(ranks.daily)}</strong></div>
-                <div><span>Weekly</span><strong>${rankText(ranks.weekly)}</strong></div>
-                <div><span>Monthly</span><strong>${rankText(ranks.monthly)}</strong></div>
-                <div><span>Yearly</span><strong>${rankText(ranks.yearly)}</strong></div>
-                <div><span>Lifetime Kills</span><strong>${rankText(ranks.lifetimeKills)}</strong></div>
-                <div><span>Lifetime Wins</span><strong>${rankText(ranks.lifetimeWins)}</strong></div>
-                <div><span>K/D</span><strong>${rankText(ranks.kd)}</strong></div>
-            </div>
-        </section>`
-        : "";
-
-    let achievementsHtml = "";
-    if (isOnLeaderboard) {
-        const achievements = getAchievementList(player, ranks, history);
-        achievementsHtml = `<section class="lookup-section">
-            <h2>Achievements</h2>
-            <div class="profile-achievements">${achievements.length ? achievements.map(a => `<span class="profile-achievement">${a[0]} ${a[1]}</span>`).join("") : '<span class="profile-achievement">No achievements yet</span>'}</div>
-        </section>`;
-    }
-
-    return `
-        <div class="lookup-profile">
-            <div class="lookup-profile-top">
-                <div>
-                    <h2 class="lookup-profile-name">${safeName(player.username || "Unknown")}</h2>
-                    <div class="lookup-id">Player ID: ${safeName(player.playerId)}</div>
-                </div>
-                <div class="lookup-status-area">${statusHtml}</div>
-            </div>
-
-            <div class="lookup-tank-stage">
-                <canvas id="globalPlayerTankCanvas" width="640" height="384"></canvas>
-            </div>
-
-            <div class="lookup-stats-grid">
-                <div class="lookup-stat"><span>Kills</span><strong>${kills.toLocaleString()}</strong></div>
-                <div class="lookup-stat"><span>Deaths</span><strong>${deaths.toLocaleString()}</strong></div>
-                <div class="lookup-stat"><span>Victories</span><strong>${Number(player.victories || 0).toLocaleString()}</strong></div>
-                <div class="lookup-stat"><span>Suicides</span><strong>${Number(player.suicides || 0).toLocaleString()}</strong></div>
-                <div class="lookup-stat"><span>XP</span><strong>${Number(player.xp || 0).toLocaleString()}</strong></div>
-                <div class="lookup-stat"><span>K/D Ratio</span><strong>${kd.toFixed(2)}</strong></div>
-            </div>
-
-            <div class="lookup-details-grid">
-                ${moderatorHtml}
-                <div class="lookup-detail"><span>Last Login</span><strong>${safeName(lastLoginText)}</strong></div>
-            </div>
-
-            ${rankHtml}
-            ${isOnLeaderboard ? `<section class="lookup-section"><h2>Recent Performance</h2><div class="lookup-history"><canvas id="profileHistoryChart" width="900" height="220"></canvas></div></section>` : ""}
-            ${achievementsHtml}
-        </div>`;
+    input.addEventListener("keydown", event => {
+        if (event.key === "Enter") {
+            event.preventDefault();
+            lookupPlayer();
+        }
+    });
 }
 
 async function requestGlobalPlayer(username, button, message) {
     if (!username || !button) return;
+
     button.disabled = true;
     button.textContent = "Submitting...";
     if (message) message.textContent = "";
+
     try {
         const body = new URLSearchParams();
         body.append("username", username);
-        const response = await fetch(SUBMISSION_SERVER + "/submit", { method: "POST", body });
+
+        const response = await fetch(SUBMISSION_SERVER + "/submit", {
+            method: "POST",
+            body
+        });
+
         const text = await response.text();
         let data;
-        try { data = JSON.parse(text); } catch { throw new Error(text.substring(0, 150) || "Invalid server response."); }
+
+        try {
+            data = JSON.parse(text);
+        } catch {
+            throw new Error(text.substring(0, 150) || "Invalid server response.");
+        }
+
         if (response.ok && data.success) {
             button.textContent = "Request Submitted ✓";
-            if (message) { message.textContent = "Your request is waiting for approval."; message.style.color = "#d4af37"; }
+            if (message) {
+                message.textContent = "Your request is waiting for approval.";
+                message.style.color = "#d4af37";
+            }
         } else {
             button.disabled = false;
             button.textContent = "Request to Add Player";
-            if (message) { message.textContent = data.message || "Something went wrong. Please try again."; message.style.color = "#ff5555"; }
+            if (message) {
+                message.textContent = data.message || "Something went wrong. Please try again.";
+                message.style.color = "#ff5555";
+            }
         }
     } catch (error) {
         console.error("Global player submission error:", error);
         button.disabled = false;
         button.textContent = "Request to Add Player";
-        if (message) { message.textContent = "Error: " + error.message; message.style.color = "#ff5555"; }
+        if (message) {
+            message.textContent = "Error: " + error.message;
+            message.style.color = "#ff5555";
+        }
     }
 }
 
-async function searchPlayers() {
+async function lookupPlayer() {
     const input = document.getElementById("searchInput");
     const panel = document.getElementById("searchResultPanel");
     if (!input || !panel) return;
 
     const username = input.value.trim();
     if (!username) {
-        panel.innerHTML = `<div class="lookup-empty">Enter a username and press Enter.</div>`;
+        panel.style.display = "block";
+        panel.innerHTML = `<div class="lookup-empty">Enter a username above and press Enter.</div>`;
         return;
     }
 
-    const requestId = ++globalSearchRequestId;
+    panel.style.display = "block";
     panel.innerHTML = `<div class="lookup-empty">Searching TankTrouble...</div>`;
 
     try {
-        const response = await fetch(SUBMISSION_SERVER + "/player?username=" + encodeURIComponent(username) + "&time=" + Date.now());
+        const response = await fetch(
+            SUBMISSION_SERVER + "/player?username=" +
+            encodeURIComponent(username) +
+            "&time=" + Date.now()
+        );
+
         const data = await response.json();
-        if (requestId !== globalSearchRequestId) return;
+
         if (!response.ok || !data.success || !data.player) {
             panel.innerHTML = `<div class="lookup-empty">${safeName(data.message || "Player not found.")}</div>`;
             return;
@@ -1950,38 +1903,41 @@ async function searchPlayers() {
 
         const player = data.player;
         const stats = realOnly(await getStats());
-        const trackedPlayer = stats.find(p => String(p.playerId) === String(player.playerId));
-        const isOnLeaderboard = Boolean(trackedPlayer);
-        const ranks = isOnLeaderboard ? await buildPlayerRanks(player.playerId) : {};
-        const history = isOnLeaderboard ? await getHistory() : [];
+        const trackedPlayer = stats.find(
+            p => String(p.playerId) === String(player.playerId)
+        );
 
-        panel.innerHTML = renderGlobalLookupProfile(player, isOnLeaderboard, ranks, history);
+        const isOnLeaderboard = Boolean(trackedPlayer);
+        const ranks = isOnLeaderboard
+            ? await buildPlayerRanks(player.playerId)
+            : {};
+
+        panel.innerHTML = renderGlobalPlayerStats(
+            player,
+            isOnLeaderboard,
+            ranks
+        );
 
         const canvas = document.getElementById("globalPlayerTankCanvas");
-        if (canvas) loadPlayerTank(player, canvas);
+        if (canvas) {
+            loadPlayerTank(player, canvas);
+        }
 
-        if (isOnLeaderboard) {
-            drawProfileHistory(player.playerId);
-        } else {
+        if (!isOnLeaderboard) {
             const button = document.getElementById("requestGlobalPlayerButton");
             const message = document.getElementById("globalRequestMessage");
-            if (button) button.onclick = () => requestGlobalPlayer(player.username, button, message);
+
+            if (button) {
+                button.onclick = () =>
+                    requestGlobalPlayer(player.username, button, message);
+            }
         }
     } catch (error) {
-        console.error("Global player search error:", error);
-        panel.innerHTML = `<div class="lookup-empty">Could not search for that player. Please try again.</div>`;
+        console.error("Global player lookup error:", error);
+        panel.style.display = "block";
+        panel.innerHTML =
+            `<div class="lookup-empty">Could not search for that player. Please try again.</div>`;
     }
-}
-
-function setupGlobalPlayerSearch() {
-    const input = document.getElementById("searchInput");
-    if (!input) return;
-    input.addEventListener("keydown", event => {
-        if (event.key === "Enter") {
-            event.preventDefault();
-            searchPlayers();
-        }
-    });
 }
 
 async function loadPlayersTools() {
