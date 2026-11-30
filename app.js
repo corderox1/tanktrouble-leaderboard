@@ -1166,7 +1166,8 @@ setInterval(
                 loadLifetimeLeaderboard("kills");
                 loadLaika();
             }
-            if (document.getElementById("playersPage")) { setupGlobalPlayerSearch(); loadPlayersTools(); }
+            if (document.getElementById("playersPage")) loadPlayersTools();
+            if (document.getElementById("playerSearchPage")) setupGlobalPlayerSearch();
             if (document.getElementById("hallPage")) loadHallOfFame();
             if (document.getElementById("achievementsPage")) loadAchievementCatalog();
         });
@@ -1821,17 +1822,8 @@ function ensureGlobalSearchButton() {
     const input = document.getElementById("searchInput");
     if (!input) return null;
 
-    let button = document.getElementById("globalSearchButton");
-    if (!button) {
-        button = document.createElement("button");
-        button.id = "globalSearchButton";
-        button.className = "feature-button";
-        button.type = "button";
-        button.textContent = "Search";
-        button.style.marginTop = "10px";
-        button.onclick = () => searchPlayers(true);
-        input.parentElement.appendChild(button);
-    }
+    // Global Player Lookup is its own page. Never add a search button to the leaderboard.
+    if (!document.getElementById("playerSearchPage")) return null;
 
     if (!input.dataset.globalSearchBound) {
         input.dataset.globalSearchBound = "1";
@@ -1843,7 +1835,7 @@ function ensureGlobalSearchButton() {
         });
     }
 
-    return button;
+    return null;
 }
 
 function renderGlobalPlayerStats(player, isOnLeaderboard, ranks) {
@@ -1950,109 +1942,95 @@ async function requestGlobalPlayer(username, button, message) {
 
 async function searchPlayers(immediate = false) {
     const input = document.getElementById("searchInput");
-    const panel = document.getElementById("searchResultPanel");
-    if (!input || !panel) return;
+    if (!input) return;
 
-    ensureGlobalSearchButton();
+    // The normal Leaderboard search keeps its original behavior: filter visible leaderboard rows.
+    if (document.getElementById("leaderboardPage")) {
+        const search = input.value.trim().toLowerCase();
+        const rows = document.querySelectorAll(".player");
+
+        rows.forEach(row => {
+            const usernameEl = row.querySelector(".username");
+            const username = usernameEl ? usernameEl.textContent.toLowerCase() : "";
+            row.style.display = (!search || username.includes(search)) ? "grid" : "none";
+        });
+
+        const panel = document.getElementById("searchResultPanel");
+        if (panel) {
+            panel.style.display = "none";
+            panel.innerHTML = "";
+        }
+        return;
+    }
+
+    // Global lookup only runs on the dedicated Player Lookup page, and only after Enter.
+    if (!document.getElementById("playerSearchPage")) return;
+
+    const panel = document.getElementById("searchResultPanel");
+    if (!panel) return;
 
     const username = input.value.trim();
-
-    if (globalSearchTimer) clearTimeout(globalSearchTimer);
-
     if (!username) {
-        panel.style.display = "none";
-        panel.innerHTML = "";
+        panel.style.display = "block";
+        panel.innerHTML = `<div class="lookup-empty">Enter a username above and press Enter.</div>`;
         return;
     }
 
-    if (!immediate) {
-        globalSearchTimer = setTimeout(() => searchPlayers(true), 700);
-        return;
-    }
+    if (!immediate) return;
 
     const requestId = ++globalSearchRequestId;
-
     panel.style.display = "block";
-    panel.innerHTML =
-        `<div class="feature-empty">Searching TankTrouble...</div>`;
+    panel.innerHTML = `<div class="feature-empty">Searching TankTrouble...</div>`;
 
     try {
         const response = await fetch(
-            SUBMISSION_SERVER +
-            "/player?username=" +
-            encodeURIComponent(username) +
-            "&time=" +
-            Date.now()
+            SUBMISSION_SERVER + "/player?username=" + encodeURIComponent(username) + "&time=" + Date.now()
         );
-
         const data = await response.json();
 
         if (requestId !== globalSearchRequestId) return;
 
         if (!response.ok || !data.success || !data.player) {
-            panel.innerHTML =
-                `<div class="feature-empty">${safeName(
-                    data.message || "Player not found."
-                )}</div>`;
+            panel.innerHTML = `<div class="feature-empty">${safeName(data.message || "Player not found.")}</div>`;
             return;
         }
 
         const player = data.player;
         const stats = realOnly(await getStats());
-
-        const trackedPlayer = stats.find(
-            p => String(p.playerId) === String(player.playerId)
-        );
-
+        const trackedPlayer = stats.find(p => String(p.playerId) === String(player.playerId));
         const isOnLeaderboard = Boolean(trackedPlayer);
-
-        panel.innerHTML = `
-            <div class="feature-empty">
-                Found <strong>${safeName(player.username)}</strong> — opening profile...
-            </div>
-        `;
 
         if (isOnLeaderboard) {
             const [ranks, history] = await Promise.all([
                 buildPlayerRanks(player.playerId),
                 getHistory()
             ]);
-
-            await showPlayerProfileData(
-                {
-                    ...trackedPlayer,
-                    ...player
-                },
-                true,
-                ranks,
-                history
-            );
+            await showPlayerProfileData({ ...trackedPlayer, ...player }, true, ranks, history);
         } else {
-            await showPlayerProfileData(
-                player,
-                false,
-                {},
-                []
-            );
+            await showPlayerProfileData(player, false, {}, []);
         }
 
-        // The profile is now the main result.
-        panel.style.display = "none";
         panel.innerHTML = "";
     } catch (error) {
         console.error("Global player search error:", error);
         panel.style.display = "block";
-        panel.innerHTML =
-            `<div class="feature-empty">
-                Could not search for that player. Please try again.
-            </div>`;
+        panel.innerHTML = `<div class="feature-empty">Could not search for that player. Please try again.</div>`;
     }
 }
 
 function setupGlobalPlayerSearch() {
     const input = document.getElementById("searchInput");
-    if (!input) return;
-    ensureGlobalSearchButton();
+    if (!input || !document.getElementById("playerSearchPage")) return;
+
+    if (input.dataset.globalSearchBound) return;
+
+    input.dataset.globalSearchBound = "1";
+    input.addEventListener("keydown", event => {
+        if (event.key === "Enter") {
+            event.preventDefault();
+            searchPlayers(true);
+        }
+    });
 }
 
 async function loadPlayersTools() {
@@ -2125,20 +2103,29 @@ async function drawProfileHistory(playerId) {
     } catch(e){console.error(e);}
 }
 
-
 function formatLastLoginAgo(value) {
-    if (!value) return "Unknown";
+    if (value === null || value === undefined || value === "") return "Unknown";
 
-    let date = new Date(value);
+    let date;
+    const raw = String(value).trim();
 
-    if (Number.isNaN(date.getTime()) && String(value).includes(" ")) {
-        date = new Date(String(value).replace(" ", "T"));
+    // TankTrouble may return a Unix timestamp in seconds. If we treated it as
+    // milliseconds it becomes a date in 1970, which is why it can look like
+    // "56 years ago". Handle both seconds and milliseconds correctly.
+    if (/^\\d+(\\.\\d+)?$/.test(raw)) {
+        let timestamp = Number(raw);
+        if (timestamp < 100000000000) timestamp *= 1000;
+        date = new Date(timestamp);
+    } else {
+        date = new Date(raw);
+        if (Number.isNaN(date.getTime()) && raw.includes(" ")) {
+            date = new Date(raw.replace(" ", "T"));
+        }
     }
 
     if (Number.isNaN(date.getTime())) return "Unknown";
 
     const diff = Math.max(0, Date.now() - date.getTime());
-
     const minute = 60 * 1000;
     const hour = 60 * minute;
     const day = 24 * hour;
@@ -2146,22 +2133,18 @@ function formatLastLoginAgo(value) {
     const year = 365 * day;
 
     if (diff < minute) return "Just now";
-
     if (diff < hour) {
         const n = Math.floor(diff / minute);
         return `${n} minute${n === 1 ? "" : "s"} ago`;
     }
-
     if (diff < day) {
         const n = Math.floor(diff / hour);
         return `${n} hour${n === 1 ? "" : "s"} ago`;
     }
-
     if (diff < month) {
         const n = Math.floor(diff / day);
         return `${n} day${n === 1 ? "" : "s"} ago`;
     }
-
     if (diff < year) {
         const n = Math.floor(diff / month);
         return `${n} month${n === 1 ? "" : "s"} ago`;
@@ -2265,7 +2248,6 @@ async function showPlayerProfileData(player, isOnLeaderboard, ranks = {}, histor
         moderator.style.display = "none";
     }
 
-    // Show the actual TankTrouble login age instead of the raw timestamp.
     if (lastLoginValue) {
         lastLoginValue.textContent = formatLastLoginAgo(player.lastLogin);
     }
