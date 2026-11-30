@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Player Lookup • TTLeaderboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .lookup-page-header{width:min(1400px,calc(100% - 40px));margin:0 auto;padding:38px 20px 18px;text-align:center}
+        .lookup-page-title{margin:0;color:#fff;font-size:42px;line-height:1;text-shadow:0 0 10px rgba(212,175,55,.55)}
+        .lookup-page-subtitle{margin:10px 0 0;color:#858585;font-family:Arial,sans-serif;font-size:14px}
+        .lookup-search-shell{width:min(900px,calc(100% - 40px));margin:18px auto 28px}
+        .lookup-search-input{box-sizing:border-box;width:100%;height:58px;background:#101010;border:2px solid #3b3b3b;border-radius:13px;color:#fff;padding:0 20px;font:inherit;font-size:18px;outline:none;text-align:center;transition:.18s}
+        .lookup-search-input:focus{border-color:#d4af37;box-shadow:0 0 0 3px rgba(212,175,55,.08),0 0 24px rgba(212,175,55,.16)}
+        .lookup-hint{text-align:center;color:#666;font:13px Arial,sans-serif;margin-top:9px}
+        .lookup-results{width:min(1400px,calc(100% - 40px));margin:0 auto 40px}
+        .lookup-empty{min-height:180px;display:flex;align-items:center;justify-content:center;color:#777;font:18px Arial,sans-serif;border:1px solid #2b2b2b;border-radius:16px;background:#101010}
+        .lookup-profile{width:100%;box-sizing:border-box;background:linear-gradient(180deg,#121212,#0b0b0b);border:1px solid #333;border-radius:20px;padding:28px;box-shadow:0 20px 70px rgba(0,0,0,.45)}
+        .lookup-profile-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;border-bottom:1px solid #292929;padding-bottom:20px}
+        .lookup-profile-name{margin:0;color:#fff;font-size:38px;text-shadow:0 0 10px rgba(212,175,55,.42)}
+        .lookup-id{margin-top:7px;color:#8d8d8d;font:14px Arial,sans-serif}
+        .lookup-status-area{text-align:right;min-width:220px}
+        .lookup-status{display:inline-block;border:1px solid #3b3b3b;border-radius:999px;padding:9px 15px;font:700 13px Arial,sans-serif}
+        .lookup-status.on{color:#d4af37;border-color:#806c20;background:rgba(212,175,55,.06)}
+        .lookup-status.off{color:#999}
+        .lookup-request-button{display:block;margin:10px 0 0 auto;border:1px solid #8c731c;background:#141414;color:#fff;border-radius:10px;padding:10px 15px;font:inherit;cursor:pointer}
+        .lookup-request-button:hover{border-color:#d4af37;box-shadow:0 0 14px rgba(212,175,55,.14)}
+        .global-request-message{margin-top:8px;font:13px Arial,sans-serif}
+        .lookup-tank-stage{width:100%;min-height:430px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+        .lookup-tank-stage canvas{width:min(900px,90vw);height:auto;display:block}
+        .lookup-stats-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:8px}
+        .lookup-stat,.lookup-detail{background:#141414;border:1px solid #2c2c2c;border-radius:13px;padding:18px;text-align:center}
+        .lookup-stat span,.lookup-detail span{display:block;color:#858585;font-size:14px;margin-bottom:8px}
+        .lookup-stat strong,.lookup-detail strong{display:block;color:#fff;font-size:25px;text-shadow:0 0 5px rgba(212,175,55,.45)}
+        .lookup-details-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+        .lookup-section{border-top:1px solid #292929;margin-top:26px;padding-top:22px}
+        .lookup-section h2{margin:0 0 15px;color:#fff;font-size:24px;text-shadow:0 0 7px rgba(212,175,55,.28)}
+        .lookup-ranks{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+        .lookup-ranks>div{background:#141414;border:1px solid #2c2c2c;border-radius:12px;padding:14px;text-align:center}
+        .lookup-ranks span{display:block;color:#858585;font-size:13px;margin-bottom:6px}
+        .lookup-ranks strong{color:#fff;font-size:21px}
+        .lookup-history{background:#101010;border:1px solid #252525;border-radius:12px;padding:12px;overflow:hidden}
+        .lookup-history canvas{width:100%;height:auto}
+        .profile-achievements{display:flex;flex-wrap:wrap;gap:8px}
+        .profile-achievement{display:inline-block;padding:8px 11px;background:#171717;border:1px solid #333;border-radius:9px;color:#ddd;font-size:13px}
+        @media(max-width:1000px){.lookup-stats-grid{grid-template-columns:repeat(3,1fr)}.lookup-ranks{grid-template-columns:repeat(4,1fr)}}
+        @media(max-width:650px){.lookup-page-title{font-size:32px}.lookup-profile{padding:18px}.lookup-profile-top{display:block}.lookup-status-area{text-align:left;margin-top:14px}.lookup-request-button{margin-left:0}.lookup-tank-stage{min-height:260px}.lookup-stats-grid,.lookup-details-grid{grid-template-columns:repeat(2,1fr)}.lookup-ranks{grid-template-columns:repeat(2,1fr)}.lookup-stat strong,.lookup-detail strong{font-size:19px}}
+    </style>
+</head>
+<body>
+    <header class="lookup-page-header">
+        <h1 class="lookup-page-title">Player Lookup</h1>
+        <p class="lookup-page-subtitle">Search any TankTrouble player by username — leaderboard or not.</p>
+    </header>
+
+    <nav class="site-nav">
+        <a class="nav-button" href="index.html">🏆 Leaderboard</a>
+        <a class="nav-button" href="players.html">👤 Players</a>
+        <a class="nav-button active" href="player-search.html">🔎 Player Lookup</a>
+        <a class="nav-button" href="hall-of-fame.html">🏛️ Hall of Fame</a>
+        <a class="nav-button" href="achievements.html">🏅 Achievements</a>
+    </nav>
+
+    <main id="playerSearchPage">
+        <div class="lookup-search-shell">
+            <input id="searchInput" class="lookup-search-input" type="text" autocomplete="off" spellcheck="false" placeholder="Enter a TankTrouble username...">
+            <div class="lookup-hint">Press Enter to look up the player</div>
+        </div>
+        <div id="searchResultPanel" class="lookup-results">
+            <div class="lookup-empty">Enter a username above and press Enter.</div>
+        </div>
+    </main>
+
+    <footer class="footer">TTLeaderboard • Player Lookup</footer>
+    <script src="app.js"></script>
+</body>
+</html>
