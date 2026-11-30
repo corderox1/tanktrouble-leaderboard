@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35443377,
-    "kills": 44600334,
-    "deaths": 42123073,
-    "suicides": 9452885,
+    "victories": 35443641,
+    "kills": 44600631,
+    "deaths": 42123444,
+    "suicides": 9452952,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 38,
+    "rank": 8,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,31 +149,31 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 141373,
-    "kills": 195237,
-    "deaths": 192955,
-    "suicides": 49279,
+    "victories": 141384,
+    "kills": 195254,
+    "deaths": 192968,
+    "suicides": 49284,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "numeric",
-      "rawValue": "0x010243",
-      "numericValue": "0x010243",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0x333333 42",
+      "numericValue": "0x333333",
+      "imageValue": "42"
     },
     "treadColour": {
-      "type": "numeric",
-      "rawValue": "0x010243",
-      "numericValue": "0x010243",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0x333333 42",
+      "numericValue": "0x333333",
+      "imageValue": "42"
     },
     "baseColour": {
-      "type": "numeric",
-      "rawValue": "0x010243",
-      "numericValue": "0x010243",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0x333333 42",
+      "numericValue": "0x333333",
+      "imageValue": "42"
     },
-    "turretAccessory": "74",
+    "turretAccessory": "33",
     "barrelAccessory": "102",
     "frontAccessory": "162",
     "backAccessory": "22",
@@ -186,11 +186,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1795206917,
+    "lastForumPost": 1796032083,
     "guest": false,
     "gmLevel": null,
     "created": 1636936786,
-    "lastLogin": 1796024962,
+    "lastLogin": 1796032583,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -7991,7 +7991,7 @@
     "username": "ISAH",
     "victories": 10731,
     "kills": 18346,
-    "deaths": 21757,
+    "deaths": 21762,
     "suicides": 6343,
     "experience": 0,
     "surrenders": 0,
@@ -8026,11 +8026,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1795965074,
+    "lastForumPost": 1796032175,
     "guest": false,
     "gmLevel": null,
     "created": 1758805968,
-    "lastLogin": 1796028714,
+    "lastLogin": 1796031694,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8381,17 +8381,17 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "victories": 5830,
-    "kills": 11162,
-    "deaths": 7528,
-    "suicides": 2239,
+    "victories": 5832,
+    "kills": 11172,
+    "deaths": 7547,
+    "suicides": 2240,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "numeric",
-      "rawValue": "0xffff00",
-      "numericValue": "0xffff00",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xddb135 43",
+      "numericValue": "0xddb135",
+      "imageValue": "43"
     },
     "treadColour": {
       "type": "numeric",
@@ -8400,15 +8400,15 @@
       "imageValue": ""
     },
     "baseColour": {
-      "type": "numeric",
-      "rawValue": "0xa5ff03",
-      "numericValue": "0xa5ff03",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0x333333 42",
+      "numericValue": "0x333333",
+      "imageValue": "42"
     },
-    "turretAccessory": "3",
+    "turretAccessory": "42",
     "barrelAccessory": "0",
-    "frontAccessory": "0",
-    "backAccessory": "0",
+    "frontAccessory": "18",
+    "backAccessory": "162",
     "treadAccessory": "0",
     "backgroundAccessory": "0",
     "badge": "0",
@@ -8422,7 +8422,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1785003941,
-    "lastLogin": 1795974679,
+    "lastLogin": 1796032225,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9459,10 +9459,10 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "victories": 9462,
-    "kills": 18404,
-    "deaths": 16700,
-    "suicides": 5130,
+    "victories": 9465,
+    "kills": 18409,
+    "deaths": 16706,
+    "suicides": 5131,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
