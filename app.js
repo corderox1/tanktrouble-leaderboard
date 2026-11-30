@@ -1166,25 +1166,32 @@ setInterval(
                 loadLifetimeLeaderboard("kills");
                 loadLaika();
             }
-            if (document.getElementById("playersPage")) loadPlayersTools();
-            if (document.getElementById("playerSearchPage")) setupGlobalPlayerSearch();
+            if (document.getElementById("playersPage")) { setupGlobalPlayerSearch(); loadPlayersTools(); }
             if (document.getElementById("hallPage")) loadHallOfFame();
             if (document.getElementById("achievementsPage")) loadAchievementCatalog();
         });
 function searchPlayers() {
-    const input = document.getElementById("searchInput");
-    if (!input) return;
+    const search =
+        document
+            .getElementById("searchInput")
+            .value
+            .toLowerCase();
 
-    const search = input.value.trim().toLowerCase();
-    const rows = document.querySelectorAll(".player");
+    const rows =
+        document.querySelectorAll(".player");
 
     rows.forEach(row => {
-        const usernameEl = row.querySelector(".username");
-        const username = usernameEl ? usernameEl.textContent.toLowerCase() : "";
+        const username =
+            row
+                .querySelector(".username")
+                .textContent
+                .toLowerCase();
 
-        row.style.display = (!search || username.includes(search))
-            ? "grid"
-            : "none";
+        if (username.includes(search)) {
+            row.style.display = "grid";
+        } else {
+            row.style.display = "none";
+        }
     });
 }
 
@@ -1810,16 +1817,85 @@ function getAchievementList(player, ranks, history) {
 let globalSearchTimer = null;
 let globalSearchRequestId = 0;
 
-function setupGlobalPlayerSearch() {
+function ensureGlobalSearchButton() {
     const input = document.getElementById("searchInput");
-    if (!input) return;
+    if (!input) return null;
 
-    input.addEventListener("keydown", event => {
-        if (event.key === "Enter") {
-            event.preventDefault();
-            lookupPlayer();
-        }
-    });
+    let button = document.getElementById("globalSearchButton");
+    if (!button) {
+        button = document.createElement("button");
+        button.id = "globalSearchButton";
+        button.className = "feature-button";
+        button.type = "button";
+        button.textContent = "Search";
+        button.style.marginTop = "10px";
+        button.onclick = () => searchPlayers(true);
+        input.parentElement.appendChild(button);
+    }
+
+    if (!input.dataset.globalSearchBound) {
+        input.dataset.globalSearchBound = "1";
+        input.addEventListener("keydown", event => {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                searchPlayers(true);
+            }
+        });
+    }
+
+    return button;
+}
+
+function renderGlobalPlayerStats(player, isOnLeaderboard, ranks) {
+    const kd = Number(player.deaths) > 0
+        ? Number(player.kills) / Number(player.deaths)
+        : Number(player.kills || 0);
+
+    const gmLevel = Number(player.gmLevel || 0);
+    const moderatorHtml = gmLevel > 0
+        ? `<div class="global-player-meta"><span>Moderator</span><strong>Level ${gmLevel}</strong></div>`
+        : "";
+
+    const leaderboardHtml = isOnLeaderboard
+        ? `<div class="global-status on"><span>●</span> On TTLeaderboard</div>
+           <div class="search-rank-grid">
+                <div class="search-rank-chip"><span>Daily</span><strong>${rankText(ranks.daily)}</strong></div>
+                <div class="search-rank-chip"><span>Weekly</span><strong>${rankText(ranks.weekly)}</strong></div>
+                <div class="search-rank-chip"><span>Monthly</span><strong>${rankText(ranks.monthly)}</strong></div>
+                <div class="search-rank-chip"><span>Yearly</span><strong>${rankText(ranks.yearly)}</strong></div>
+                <div class="search-rank-chip"><span>Lifetime Kills</span><strong>${rankText(ranks.lifetimeKills)}</strong></div>
+                <div class="search-rank-chip"><span>Lifetime Wins</span><strong>${rankText(ranks.lifetimeWins)}</strong></div>
+                <div class="search-rank-chip"><span>K/D</span><strong>${rankText(ranks.kd)}</strong></div>
+           </div>`
+        : `<div class="global-status off"><span>●</span> Not on TTLeaderboard</div>
+           <button class="feature-button" id="requestGlobalPlayerButton" type="button">Request to Add Player</button>
+           <div id="globalRequestMessage" class="global-request-message"></div>`;
+
+    return `
+        <div class="global-player-card">
+            <div class="global-player-header">
+                <div>
+                    <div class="search-result-name">${safeName(player.username || "Unknown")}</div>
+                    <div class="global-player-id">Player ID: ${safeName(player.playerId)}</div>
+                </div>
+                <div class="global-status-wrap">${leaderboardHtml}</div>
+            </div>
+
+            <div class="global-player-tank-wrap">
+                <canvas id="globalPlayerTankCanvas" width="640" height="384"></canvas>
+            </div>
+
+            <div class="global-player-meta-grid">
+                <div class="global-player-meta"><span>Kills</span><strong>${Number(player.kills || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>Deaths</span><strong>${Number(player.deaths || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>Victories</span><strong>${Number(player.victories || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>Suicides</span><strong>${Number(player.suicides || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>XP</span><strong>${Number(player.xp || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>K/D Ratio</span><strong>${kd.toFixed(2)}</strong></div>
+                <div class="global-player-meta"><span>Last Login</span><strong>${formatLastLoginAgo(player.lastLogin)}</strong></div>
+                ${moderatorHtml}
+            </div>
+        </div>`;
 }
 
 async function requestGlobalPlayer(username, button, message) {
@@ -1872,72 +1948,111 @@ async function requestGlobalPlayer(username, button, message) {
     }
 }
 
-async function lookupPlayer() {
+async function searchPlayers(immediate = false) {
     const input = document.getElementById("searchInput");
     const panel = document.getElementById("searchResultPanel");
     if (!input || !panel) return;
 
+    ensureGlobalSearchButton();
+
     const username = input.value.trim();
+
+    if (globalSearchTimer) clearTimeout(globalSearchTimer);
+
     if (!username) {
-        panel.style.display = "block";
-        panel.innerHTML = `<div class="lookup-empty">Enter a username above and press Enter.</div>`;
+        panel.style.display = "none";
+        panel.innerHTML = "";
         return;
     }
 
+    if (!immediate) {
+        globalSearchTimer = setTimeout(() => searchPlayers(true), 700);
+        return;
+    }
+
+    const requestId = ++globalSearchRequestId;
+
     panel.style.display = "block";
-    panel.innerHTML = `<div class="lookup-empty">Searching TankTrouble...</div>`;
+    panel.innerHTML =
+        `<div class="feature-empty">Searching TankTrouble...</div>`;
 
     try {
         const response = await fetch(
-            SUBMISSION_SERVER + "/player?username=" +
+            SUBMISSION_SERVER +
+            "/player?username=" +
             encodeURIComponent(username) +
-            "&time=" + Date.now()
+            "&time=" +
+            Date.now()
         );
 
         const data = await response.json();
 
+        if (requestId !== globalSearchRequestId) return;
+
         if (!response.ok || !data.success || !data.player) {
-            panel.innerHTML = `<div class="lookup-empty">${safeName(data.message || "Player not found.")}</div>`;
+            panel.innerHTML =
+                `<div class="feature-empty">${safeName(
+                    data.message || "Player not found."
+                )}</div>`;
             return;
         }
 
         const player = data.player;
         const stats = realOnly(await getStats());
+
         const trackedPlayer = stats.find(
             p => String(p.playerId) === String(player.playerId)
         );
 
         const isOnLeaderboard = Boolean(trackedPlayer);
-        const ranks = isOnLeaderboard
-            ? await buildPlayerRanks(player.playerId)
-            : {};
 
-        panel.innerHTML = renderGlobalPlayerStats(
-            player,
-            isOnLeaderboard,
-            ranks
-        );
+        panel.innerHTML = `
+            <div class="feature-empty">
+                Found <strong>${safeName(player.username)}</strong> — opening profile...
+            </div>
+        `;
 
-        const canvas = document.getElementById("globalPlayerTankCanvas");
-        if (canvas) {
-            loadPlayerTank(player, canvas);
+        if (isOnLeaderboard) {
+            const [ranks, history] = await Promise.all([
+                buildPlayerRanks(player.playerId),
+                getHistory()
+            ]);
+
+            await showPlayerProfileData(
+                {
+                    ...trackedPlayer,
+                    ...player
+                },
+                true,
+                ranks,
+                history
+            );
+        } else {
+            await showPlayerProfileData(
+                player,
+                false,
+                {},
+                []
+            );
         }
 
-        if (!isOnLeaderboard) {
-            const button = document.getElementById("requestGlobalPlayerButton");
-            const message = document.getElementById("globalRequestMessage");
-
-            if (button) {
-                button.onclick = () =>
-                    requestGlobalPlayer(player.username, button, message);
-            }
-        }
+        // The profile is now the main result.
+        panel.style.display = "none";
+        panel.innerHTML = "";
     } catch (error) {
-        console.error("Global player lookup error:", error);
+        console.error("Global player search error:", error);
         panel.style.display = "block";
         panel.innerHTML =
-            `<div class="lookup-empty">Could not search for that player. Please try again.</div>`;
+            `<div class="feature-empty">
+                Could not search for that player. Please try again.
+            </div>`;
     }
+}
+
+function setupGlobalPlayerSearch() {
+    const input = document.getElementById("searchInput");
+    if (!input) return;
+    ensureGlobalSearchButton();
 }
 
 async function loadPlayersTools() {
@@ -2010,32 +2125,272 @@ async function drawProfileHistory(playerId) {
     } catch(e){console.error(e);}
 }
 
-async function openPlayerProfile(playerId) {
-    try {
-        const stats=await getStats();
-        const player=stats.find(p=>String(p.playerId)===String(playerId));
-        if(!player){alert("Player not found.");return;}
-        document.getElementById("profileUsername").textContent=player.username;
-        document.getElementById("profileKills").textContent=Number(player.kills).toLocaleString();
-        document.getElementById("profileDeaths").textContent=Number(player.deaths).toLocaleString();
-        document.getElementById("profileVictories").textContent=Number(player.victories).toLocaleString();
-        document.getElementById("profileSuicides").textContent=Number(player.suicides).toLocaleString();
-        document.getElementById("profileXP").textContent=Number(player.xp).toLocaleString();
-        document.getElementById("profileKD").textContent=(player.deaths?(player.kills/player.deaths):player.kills).toFixed(2);
-        document.getElementById("profileRank").textContent=player.rank ?? "—";
-        document.getElementById("profilePlayerID").textContent=player.playerId;
-        document.getElementById("profileModal").style.display="flex";
-        loadPlayerTank(player);
-        const [ranks,history]=await Promise.all([buildPlayerRanks(player.playerId),getHistory()]);
-        document.getElementById("profileRanks").innerHTML=rankChipsHtml(ranks);
-        const achievements=getAchievementList(player,ranks,history);
-        document.getElementById("profileAchievements").innerHTML=achievements.length?achievements.map(a=>`<span class="profile-achievement">${a[0]} ${a[1]}</span>`).join(""):'<span class="profile-achievement">No achievements yet</span>';
-        const playerHistory=history.filter(x=>String(x.playerId)===String(player.playerId)).sort((a,b)=>new Date(a.date.replace(" ","T"))-new Date(b.date.replace(" ","T")));
-        const last=playerHistory[playerHistory.length-1];
-        document.getElementById("profileLastRecorded").textContent=last?"Last recorded: "+new Date(last.date.replace(" ","T")).toLocaleString():"Last recorded: —";
-        drawProfileHistory(player.playerId);
-    } catch(e){console.error(e);alert("Could not load player profile.");}
+
+function formatLastLoginAgo(value) {
+    if (!value) return "Unknown";
+
+    let date = new Date(value);
+
+    if (Number.isNaN(date.getTime()) && String(value).includes(" ")) {
+        date = new Date(String(value).replace(" ", "T"));
+    }
+
+    if (Number.isNaN(date.getTime())) return "Unknown";
+
+    const diff = Math.max(0, Date.now() - date.getTime());
+
+    const minute = 60 * 1000;
+    const hour = 60 * minute;
+    const day = 24 * hour;
+    const month = 30 * day;
+    const year = 365 * day;
+
+    if (diff < minute) return "Just now";
+
+    if (diff < hour) {
+        const n = Math.floor(diff / minute);
+        return `${n} minute${n === 1 ? "" : "s"} ago`;
+    }
+
+    if (diff < day) {
+        const n = Math.floor(diff / hour);
+        return `${n} hour${n === 1 ? "" : "s"} ago`;
+    }
+
+    if (diff < month) {
+        const n = Math.floor(diff / day);
+        return `${n} day${n === 1 ? "" : "s"} ago`;
+    }
+
+    if (diff < year) {
+        const n = Math.floor(diff / month);
+        return `${n} month${n === 1 ? "" : "s"} ago`;
+    }
+
+    const n = Math.floor(diff / year);
+    return `${n} year${n === 1 ? "" : "s"} ago`;
 }
 
+function ensureProfileExtraUI() {
+    const meta = document.querySelector("#profilePlayerID")?.closest(".profile-meta");
+    if (!meta) return;
 
+    let moderator = document.getElementById("profileModerator");
+    if (!moderator) {
+        moderator = document.createElement("span");
+        moderator.id = "profileModerator";
+        moderator.innerHTML = 'Moderator <strong id="profileModeratorLevel">--</strong>';
+        meta.appendChild(moderator);
+    }
+
+    let lastLogin = document.getElementById("profileLastLogin");
+    if (!lastLogin) {
+        lastLogin = document.createElement("span");
+        lastLogin.id = "profileLastLogin";
+        lastLogin.innerHTML = 'Last Login <strong id="profileLastLoginValue">Unknown</strong>';
+        meta.appendChild(lastLogin);
+    }
+
+    let status = document.getElementById("profileLeaderboardStatus");
+    if (!status) {
+        status = document.createElement("div");
+        status.id = "profileLeaderboardStatus";
+        status.style.marginTop = "12px";
+        status.style.textAlign = "center";
+        status.style.fontWeight = "700";
+        status.style.fontSize = "16px";
+        meta.parentElement.insertBefore(status, meta.nextSibling);
+    }
+
+    let requestWrap = document.getElementById("profileRequestWrap");
+    if (!requestWrap) {
+        requestWrap = document.createElement("div");
+        requestWrap.id = "profileRequestWrap";
+        requestWrap.style.textAlign = "center";
+        requestWrap.style.marginTop = "10px";
+        status.parentElement.insertBefore(requestWrap, status.nextSibling);
+    }
+
+    return { moderator, status, requestWrap };
+}
+
+async function showPlayerProfileData(player, isOnLeaderboard, ranks = {}, history = null) {
+    if (!player) return;
+
+    ensureProfileExtraUI();
+
+    const moderator = document.getElementById("profileModerator");
+    const moderatorLevel = document.getElementById("profileModeratorLevel");
+    const lastLoginValue = document.getElementById("profileLastLoginValue");
+    const status = document.getElementById("profileLeaderboardStatus");
+    const requestWrap = document.getElementById("profileRequestWrap");
+
+    const kills = Number(player.kills || 0);
+    const deaths = Number(player.deaths || 0);
+    const kd = deaths ? kills / deaths : kills;
+    const gmLevel = Number(player.gmLevel || 0);
+
+    document.getElementById("profileUsername").textContent =
+        player.username || "Unknown";
+
+    document.getElementById("profileKills").textContent =
+        kills.toLocaleString();
+
+    document.getElementById("profileDeaths").textContent =
+        deaths.toLocaleString();
+
+    document.getElementById("profileVictories").textContent =
+        Number(player.victories || 0).toLocaleString();
+
+    document.getElementById("profileSuicides").textContent =
+        Number(player.suicides || 0).toLocaleString();
+
+    document.getElementById("profileXP").textContent =
+        Number(player.xp || 0).toLocaleString();
+
+    document.getElementById("profileKD").textContent =
+        kd.toFixed(2);
+
+    document.getElementById("profileRank").textContent =
+        player.rank ?? "—";
+
+    document.getElementById("profilePlayerID").textContent =
+        player.playerId ?? "—";
+
+    // Only show Moderator when the player actually has a moderator level.
+    if (gmLevel > 0) {
+        moderator.style.display = "inline-flex";
+        moderatorLevel.textContent = "Level " + gmLevel;
+    } else {
+        moderator.style.display = "none";
+    }
+
+    // Show the actual TankTrouble login age instead of the raw timestamp.
+    if (lastLoginValue) {
+        lastLoginValue.textContent = formatLastLoginAgo(player.lastLogin);
+    }
+
+    if (isOnLeaderboard) {
+        status.innerHTML = '<span class="global-status on">● On TTLeaderboard</span>';
+        status.style.display = "block";
+        requestWrap.style.display = "none";
+
+        document.getElementById("profileRanks").closest(".profile-extra").style.display = "";
+        document.getElementById("profileHistoryChart").closest(".profile-extra").style.display = "";
+        document.getElementById("profileAchievements").closest(".profile-extra").style.display = "";
+
+        document.getElementById("profileRanks").innerHTML =
+            rankChipsHtml(ranks);
+
+        if (!history) history = await getHistory();
+
+        const achievements = getAchievementList(player, ranks, history);
+
+        document.getElementById("profileAchievements").innerHTML =
+            achievements.length
+                ? achievements.map(a =>
+                    `<span class="profile-achievement">${a[0]} ${a[1]}</span>`
+                  ).join("")
+                : '<span class="profile-achievement">No achievements yet</span>';
+
+        const playerHistory = history
+            .filter(x => String(x.playerId) === String(player.playerId))
+            .sort((a,b) =>
+                new Date(a.date.replace(" ","T")) -
+                new Date(b.date.replace(" ","T"))
+            );
+
+        const last = playerHistory[playerHistory.length - 1];
+
+        document.getElementById("profileLastRecorded").textContent =
+            last
+                ? "Last recorded: " +
+                  new Date(last.date.replace(" ","T")).toLocaleString()
+                : "Last recorded: —";
+
+        drawProfileHistory(player.playerId);
+    } else {
+        status.innerHTML =
+            '<span class="global-status off">● Not on TTLeaderboard</span>';
+        status.style.display = "block";
+
+        document.getElementById("profileRanks").closest(".profile-extra").style.display = "none";
+        document.getElementById("profileHistoryChart").closest(".profile-extra").style.display = "none";
+        document.getElementById("profileAchievements").closest(".profile-extra").style.display = "none";
+        document.getElementById("profileLastRecorded").style.display = "none";
+
+        requestWrap.style.display = "block";
+        requestWrap.innerHTML = `
+            <button class="feature-button" id="profileRequestPlayerButton" type="button">
+                Request to Add Player
+            </button>
+            <div id="profileRequestMessage" class="global-request-message"></div>
+        `;
+
+        const button = document.getElementById("profileRequestPlayerButton");
+        const message = document.getElementById("profileRequestMessage");
+
+        button.onclick = () =>
+            requestGlobalPlayer(player.username, button, message);
+    }
+
+    document.getElementById("profileModal").style.display = "flex";
+
+    // Use the same HD TankTrouble renderer for every profile.
+    loadPlayerTank(player);
+}
+
+async function openPlayerProfile(playerId) {
+    try {
+        const stats = realOnly(await getStats());
+        const trackedPlayer = stats.find(
+            p => String(p.playerId) === String(playerId)
+        );
+
+        if (!trackedPlayer) {
+            alert("Player not found.");
+            return;
+        }
+
+        // Pull fresh TankTrouble data so moderator level is current,
+        // even if stats.json was generated before the moderator change.
+        let player = trackedPlayer;
+
+        try {
+            const response = await fetch(
+                SUBMISSION_SERVER +
+                "/player?username=" +
+                encodeURIComponent(trackedPlayer.username) +
+                "&time=" +
+                Date.now()
+            );
+
+            const data = await response.json();
+
+            if (response.ok && data.success && data.player) {
+                player = {
+                    ...trackedPlayer,
+                    ...data.player
+                };
+            }
+        } catch (lookupError) {
+            console.warn("Could not refresh player details:", lookupError);
+        }
+
+        const [ranks, history] = await Promise.all([
+            buildPlayerRanks(player.playerId),
+            getHistory()
+        ]);
+
+        await showPlayerProfileData(
+            player,
+            true,
+            ranks,
+            history
+        );
+    } catch (e) {
+        console.error(e);
+        alert("Could not load player profile.");
+    }
+}
 
