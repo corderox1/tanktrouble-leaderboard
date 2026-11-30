@@ -357,47 +357,35 @@ def get_player_by_username(username):
 
 
 # ============================================================
-# LEADERBOARD
+# GLOBAL PLAYER LOOKUP
 # ============================================================
 
-def get_leaderboard_player_ids():
+@app.route("/player", methods=["GET", "OPTIONS"])
+def player_lookup():
 
-    players = set()
+    if request.method == "OPTIONS":
+        return "", 204
 
-    try:
+    username = request.args.get("username", "").strip()
 
-        with open(
-            "players.txt",
-            "r",
-            encoding="utf-8"
-        ) as file:
+    if not username:
+        return jsonify({
+            "success": False,
+            "message": "Username is required."
+        }), 400
 
-            for line in file:
+    player = get_player_by_username(username)
 
-                line = line.strip()
+    if not player:
+        return jsonify({
+            "success": False,
+            "message": "Player not found."
+        }), 404
 
-                if line:
-
-                    players.add(line)
-
-    except FileNotFoundError:
-
-        print(
-            "players.txt was not found locally."
-        )
-
-
-    return players
-
-
-# ============================================================
-# HOME
-# ============================================================
-
-@app.route("/")
-def home():
-
-    return "TankTrouble Leaderboard backend is running!"
+    return jsonify({
+        "success": True,
+        "player": player
+    })
 
 
 # ============================================================

@@ -1166,7 +1166,7 @@ setInterval(
                 loadLifetimeLeaderboard("kills");
                 loadLaika();
             }
-            if (document.getElementById("playersPage")) loadPlayersTools();
+            if (document.getElementById("playersPage")) { setupGlobalPlayerSearch(); loadPlayersTools(); }
             if (document.getElementById("hallPage")) loadHallOfFame();
             if (document.getElementById("achievementsPage")) loadAchievementCatalog();
         });
@@ -1196,8 +1196,8 @@ function searchPlayers() {
 }
 
 
-function loadPlayerTank(player) {
-    const canvas = document.getElementById("playerTankCanvas");
+function loadPlayerTank(player, targetCanvas = null) {
+    const canvas = targetCanvas || document.getElementById("playerTankCanvas");
     if (!canvas) return;
 
     // Render internally at TankTrouble's 640px asset resolution.
@@ -1793,70 +1793,72 @@ function getAchievementList(player, ranks, history) {
     const h = (history || []).filter(x => String(x.playerId) === String(player.playerId)).sort((a,b)=>new Date(a.date.replace(" ","T"))-new Date(b.date.replace(" ","T")));
     const dailyMax = (() => {
         const byDay = {};
-        h.forEach(x => {
-            const d = x.date.slice(0, 10);
-            const kills = Number(x.kills) || 0;
-            if (!byDay[d]) {
-                byDay[d] = { min: kills, max: kills };
-            } else {
-                byDay[d].min = Math.min(byDay[d].min, kills);
-                byDay[d].max = Math.max(byDay[d].max, kills);
-            }
+        h.forEach((x,i)=>{
+            if (!i) return;
+            const prev=h[i-1]; const d=x.date.slice(0,10);
+            const gain=Math.max(0,Number(x.kills)-Number(prev.kills));
+            byDay[d]=(byDay[d]||0)+gain;
         });
-        return Math.max(
-            0,
-            ...Object.values(byDay).map(day => Math.max(0, day.max - day.min))
-        );
+        return Math.max(0,...Object.values(byDay));
     })();
     if (kills >= 1000) achievements.push(["⚔️","1K Kills","Reached 1,000 lifetime kills"]);
     if (kills >= 10000) achievements.push(["💀","10K Kills","Reached 10,000 lifetime kills"]);
     if (kills >= 50000) achievements.push(["🔥","50K Kills","Reached 50,000 lifetime kills"]);
-    if (kills >= 100000) achievements.push(["💎","100K Kills","Reached 100,000 lifetime kills"]);
-    if (kills >= 1000000) achievements.push(["🏆","1M Kills","Reached 1,000,000 lifetime kills"]);
     if (wins >= 1000) achievements.push(["🏆","1K Wins","Reached 1,000 lifetime wins"]);
     if (wins >= 10000) achievements.push(["👑","10K Wins","Reached 10,000 lifetime wins"]);
     if (kd >= 2) achievements.push(["🎯","2.0 K/D","Maintained at least a 2.00 K/D"]);
     if (kd >= 3) achievements.push(["🎯","3.0 K/D","Maintained at least a 3.00 K/D"]);
     if (dailyMax >= 100) achievements.push(["🔥","100 in a Day","Gained 100+ kills in a recorded day"]);
-    if (dailyMax >= 1000) achievements.push(["⚡","1K in a Day","Gained 1,000+ kills in a recorded day"]);
     if (ranks.daily === 1 || ranks.weekly === 1 || ranks.monthly === 1 || ranks.yearly === 1) achievements.push(["👑","#1","Currently #1 on at least one period leaderboard"]);
     if (ranks.daily && ranks.daily <= 3 || ranks.weekly && ranks.weekly <= 3 || ranks.monthly && ranks.monthly <= 3 || ranks.yearly && ranks.yearly <= 3) achievements.push(["🥇","Top 3","Currently in the top three on a period leaderboard"]);
     return achievements;
 }
 
-async function searchPlayers() {
+let globalSearchTimer = null;
+let globalSearchRequestId = 0;
+
+function ensureGlobalSearchButton() {
     const input = document.getElementById("searchInput");
-    const query = input ? input.value.trim().toLowerCase() : "";
-    const panel = document.getElementById("searchResultPanel");
-    const rows = document.querySelectorAll(".player");
+    if (!input) return null;
 
-    rows.forEach(row => {
-        const nameEl = row.querySelector(".username");
-        const name = nameEl ? nameEl.textContent.toLowerCase() : "";
-        row.style.display = !query || name.includes(query) ? "grid" : "none";
-    });
+    let button = document.getElementById("globalSearchButton");
+    if (!button) {
+        button = document.createElement("button");
+        button.id = "globalSearchButton";
+        button.className = "feature-button";
+        button.type = "button";
+        button.textContent = "Search";
+        button.style.marginTop = "10px";
+        button.onclick = () => searchPlayers(true);
+        input.parentElement.appendChild(button);
+    }
 
-    if (!panel) return;
-    if (!query) { panel.style.display="none"; panel.innerHTML=""; return; }
+    if (!input.dataset.globalSearchBound) {
+        input.dataset.globalSearchBound = "1";
+        input.addEventListener("keydown", event => {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                searchPlayers(true);
+            }
+        });
+    }
 
-    try {
-        const stats = realOnly(await getStats());
-        const matches = stats.filter(p => String(p.username).toLowerCase().includes(query)).slice(0,5);
-        if (!matches.length) {
-            panel.style.display="block";
-            panel.innerHTML=`<div class="feature-empty">No players found.</div>`;
-            return;
-        }
-        const p = matches[0];
-        const ranks = await buildPlayerRanks(p.playerId);
-        const kd = p.deaths ? (p.kills/p.deaths).toFixed(2) : p.kills.toFixed(2);
-        panel.style.display="block";
-        panel.innerHTML=`
-            <div class="search-result-head">
-                <div><div class="search-result-name">${safeName(p.username)}</div><div class="search-result-kd">K/D ${kd} • ${Number(p.kills).toLocaleString()} kills • ${Number(p.victories).toLocaleString()} wins</div></div>
-                <button class="feature-button" onclick="openPlayerProfile('${String(p.playerId)}')">View Profile</button>
-            </div>
-            <div class="search-rank-grid">
+    return button;
+}
+
+function renderGlobalPlayerStats(player, isOnLeaderboard, ranks) {
+    const kd = Number(player.deaths) > 0
+        ? Number(player.kills) / Number(player.deaths)
+        : Number(player.kills || 0);
+
+    const gmLevel = Number(player.gmLevel || 0);
+    const moderatorHtml = gmLevel > 0
+        ? `<div class="global-player-meta"><span>Moderator</span><strong>Level ${gmLevel}</strong></div>`
+        : "";
+
+    const leaderboardHtml = isOnLeaderboard
+        ? `<div class="global-status on"><span>●</span> On TTLeaderboard</div>
+           <div class="search-rank-grid">
                 <div class="search-rank-chip"><span>Daily</span><strong>${rankText(ranks.daily)}</strong></div>
                 <div class="search-rank-chip"><span>Weekly</span><strong>${rankText(ranks.weekly)}</strong></div>
                 <div class="search-rank-chip"><span>Monthly</span><strong>${rankText(ranks.monthly)}</strong></div>
@@ -1864,8 +1866,158 @@ async function searchPlayers() {
                 <div class="search-rank-chip"><span>Lifetime Kills</span><strong>${rankText(ranks.lifetimeKills)}</strong></div>
                 <div class="search-rank-chip"><span>Lifetime Wins</span><strong>${rankText(ranks.lifetimeWins)}</strong></div>
                 <div class="search-rank-chip"><span>K/D</span><strong>${rankText(ranks.kd)}</strong></div>
-            </div>`;
-    } catch(e) { console.error(e); }
+           </div>`
+        : `<div class="global-status off"><span>●</span> Not on TTLeaderboard</div>
+           <button class="feature-button" id="requestGlobalPlayerButton" type="button">Request to Add Player</button>
+           <div id="globalRequestMessage" class="global-request-message"></div>`;
+
+    return `
+        <div class="global-player-card">
+            <div class="global-player-header">
+                <div>
+                    <div class="search-result-name">${safeName(player.username || "Unknown")}</div>
+                    <div class="global-player-id">Player ID: ${safeName(player.playerId)}</div>
+                </div>
+                <div class="global-status-wrap">${leaderboardHtml}</div>
+            </div>
+
+            <div class="global-player-tank-wrap">
+                <canvas id="globalPlayerTankCanvas" width="640" height="384"></canvas>
+            </div>
+
+            <div class="global-player-meta-grid">
+                <div class="global-player-meta"><span>Kills</span><strong>${Number(player.kills || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>Deaths</span><strong>${Number(player.deaths || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>Victories</span><strong>${Number(player.victories || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>Suicides</span><strong>${Number(player.suicides || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>XP</span><strong>${Number(player.xp || 0).toLocaleString()}</strong></div>
+                <div class="global-player-meta"><span>K/D Ratio</span><strong>${kd.toFixed(2)}</strong></div>
+                ${moderatorHtml}
+            </div>
+        </div>`;
+}
+
+async function requestGlobalPlayer(username, button, message) {
+    if (!username || !button) return;
+
+    button.disabled = true;
+    button.textContent = "Submitting...";
+    if (message) message.textContent = "";
+
+    try {
+        const body = new URLSearchParams();
+        body.append("username", username);
+
+        const response = await fetch(SUBMISSION_SERVER + "/submit", {
+            method: "POST",
+            body
+        });
+
+        const text = await response.text();
+        let data;
+
+        try {
+            data = JSON.parse(text);
+        } catch {
+            throw new Error(text.substring(0, 150) || "Invalid server response.");
+        }
+
+        if (response.ok && data.success) {
+            button.textContent = "Request Submitted ✓";
+            if (message) {
+                message.textContent = "Your request is waiting for approval.";
+                message.style.color = "#d4af37";
+            }
+        } else {
+            button.disabled = false;
+            button.textContent = "Request to Add Player";
+            if (message) {
+                message.textContent = data.message || "Something went wrong. Please try again.";
+                message.style.color = "#ff5555";
+            }
+        }
+    } catch (error) {
+        console.error("Global player submission error:", error);
+        button.disabled = false;
+        button.textContent = "Request to Add Player";
+        if (message) {
+            message.textContent = "Error: " + error.message;
+            message.style.color = "#ff5555";
+        }
+    }
+}
+
+async function searchPlayers(immediate = false) {
+    const input = document.getElementById("searchInput");
+    const panel = document.getElementById("searchResultPanel");
+    if (!input || !panel) return;
+
+    ensureGlobalSearchButton();
+
+    const username = input.value.trim();
+
+    if (globalSearchTimer) clearTimeout(globalSearchTimer);
+
+    if (!username) {
+        panel.style.display = "none";
+        panel.innerHTML = "";
+        return;
+    }
+
+    if (!immediate) {
+        globalSearchTimer = setTimeout(() => searchPlayers(true), 700);
+        return;
+    }
+
+    const requestId = ++globalSearchRequestId;
+    panel.style.display = "block";
+    panel.innerHTML = `<div class="feature-empty">Searching TankTrouble...</div>`;
+
+    try {
+        const response = await fetch(
+            SUBMISSION_SERVER + "/player?username=" + encodeURIComponent(username) + "&time=" + Date.now()
+        );
+
+        const data = await response.json();
+
+        if (requestId !== globalSearchRequestId) return;
+
+        if (!response.ok || !data.success || !data.player) {
+            panel.innerHTML = `<div class="feature-empty">${safeName(data.message || "Player not found.")}</div>`;
+            return;
+        }
+
+        const player = data.player;
+        const stats = realOnly(await getStats());
+        const trackedPlayer = stats.find(p => String(p.playerId) === String(player.playerId));
+        const isOnLeaderboard = Boolean(trackedPlayer);
+        const ranks = isOnLeaderboard ? await buildPlayerRanks(player.playerId) : {};
+
+        panel.innerHTML = renderGlobalPlayerStats(player, isOnLeaderboard, ranks);
+
+        const canvas = document.getElementById("globalPlayerTankCanvas");
+        if (canvas) {
+            loadPlayerTank(player, canvas);
+        }
+
+        if (!isOnLeaderboard) {
+            const button = document.getElementById("requestGlobalPlayerButton");
+            const message = document.getElementById("globalRequestMessage");
+            if (button) {
+                button.onclick = () => requestGlobalPlayer(player.username, button, message);
+            }
+        }
+    } catch (error) {
+        console.error("Global player search error:", error);
+        panel.style.display = "block";
+        panel.innerHTML = `<div class="feature-empty">Could not search for that player. Please try again.</div>`;
+    }
+}
+
+function setupGlobalPlayerSearch() {
+    const input = document.getElementById("searchInput");
+    if (!input) return;
+    ensureGlobalSearchButton();
 }
 
 async function loadPlayersTools() {
@@ -1914,19 +2066,9 @@ async function loadHallOfFame() {
 
 async function loadAchievementCatalog() {
     const catalog=[
-        ["⚔️","1K Kills","Reach 1,000 lifetime kills"],
-        ["💀","10K Kills","Reach 10,000 lifetime kills"],
-        ["🔥","50K Kills","Reach 50,000 lifetime kills"],
-        ["💎","100K Kills","Reach 100,000 lifetime kills"],
-        ["🏆","1M Kills","Reach 1,000,000 lifetime kills"],
-        ["🏆","1K Wins","Reach 1,000 lifetime wins"],
-        ["👑","10K Wins","Reach 10,000 lifetime wins"],
-        ["🎯","2.0 K/D","Maintain a 2.00+ K/D"],
-        ["🎯","3.0 K/D","Maintain a 3.00+ K/D"],
-        ["🔥","100 in a Day","Gain 100+ kills in a recorded day"],
-        ["⚡","1K in a Day","Gain 1,000+ kills in a recorded day"],
-        ["🥇","Top 3","Finish in the current top three"],
-        ["👑","#1","Reach #1 on a period leaderboard"]
+        ["⚔️","1K Kills","Reach 1,000 lifetime kills"],["💀","10K Kills","Reach 10,000 lifetime kills"],["🔥","50K Kills","Reach 50,000 lifetime kills"],
+        ["🏆","1K Wins","Reach 1,000 lifetime wins"],["👑","10K Wins","Reach 10,000 lifetime wins"],["🎯","2.0 K/D","Maintain a 2.00+ K/D"],
+        ["🎯","3.0 K/D","Maintain a 3.00+ K/D"],["🔥","100 in a Day","Gain 100+ kills in a recorded day"],["🥇","Top 3","Finish in the current top three"],["👑","#1","Reach #1 on a period leaderboard"]
     ];
     document.getElementById("achievementCatalog").innerHTML=catalog.map(a=>`<div class="achievement-card"><div class="achievement-icon">${a[0]}</div><h4>${a[1]}</h4><p>${a[2]}</p></div>`).join("");
 }
