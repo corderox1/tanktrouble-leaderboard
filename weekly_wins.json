@@ -2,7 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3523
+    "kills": 3882
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 417
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 378
   },
   {
     "playerId": "22472796",
@@ -10,19 +20,9 @@
     "kills": 363
   },
   {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 362
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 232
-  },
-  {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 171
+    "kills": 238
   },
   {
     "playerId": "21508277",
@@ -95,14 +95,14 @@
     "kills": 29
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
+    "playerId": "11769746",
+    "username": "boogiemaster22",
     "kills": 27
   },
   {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 23
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 27
   },
   {
     "playerId": "22809750",
@@ -120,6 +120,11 @@
     "kills": 19
   },
   {
+    "playerId": "19932455",
+    "username": "MACHOSOLTERO",
+    "kills": 17
+  },
+  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 12
@@ -130,8 +135,18 @@
     "kills": 10
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 7
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
+    "kills": 7
+  },
+  {
+    "playerId": "15878197",
+    "username": "kamarov",
     "kills": 7
   },
   {
@@ -143,6 +158,11 @@
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 5
+  },
+  {
+    "playerId": "3990108",
+    "username": "Mandilindors",
+    "kills": 4
   },
   {
     "playerId": "21178768",
@@ -182,11 +202,6 @@
   {
     "playerId": "1145079",
     "username": "purup",
-    "kills": 1
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
     "kills": 1
   },
   {
@@ -375,11 +390,6 @@
     "kills": 0
   },
   {
-    "playerId": "3990108",
-    "username": "Mandilindors",
-    "kills": 0
-  },
-  {
     "playerId": "22479485",
     "username": "-_purup_-",
     "kills": 0
@@ -397,11 +407,6 @@
   {
     "playerId": "9881740",
     "username": "lichens",
-    "kills": 0
-  },
-  {
-    "playerId": "19932455",
-    "username": "MACHOSOLTERO",
     "kills": 0
   },
   {
@@ -482,11 +487,6 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "kills": 0
-  },
-  {
-    "playerId": "15878197",
-    "username": "kamarov",
     "kills": 0
   },
   {
