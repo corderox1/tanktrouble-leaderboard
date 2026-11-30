@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35441398,
-    "kills": 44598089,
-    "deaths": 42119586,
-    "suicides": 9452232,
+    "victories": 35441622,
+    "kills": 44598296,
+    "deaths": 42119794,
+    "suicides": 9452275,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 17,
+    "rank": 30,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -835,10 +835,10 @@
   {
     "playerId": "4142755",
     "username": "-Trippy-",
-    "victories": 31075,
-    "kills": 48360,
-    "deaths": 53751,
-    "suicides": 11221,
+    "victories": 31081,
+    "kills": 48384,
+    "deaths": 53788,
+    "suicides": 11229,
     "experience": 907,
     "surrenders": 0,
     "turretColour": {
@@ -1276,10 +1276,10 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "victories": 47099,
-    "kills": 69088,
-    "deaths": 78226,
-    "suicides": 18595,
+    "victories": 47115,
+    "kills": 69110,
+    "deaths": 78263,
+    "suicides": 18604,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2060,9 +2060,9 @@
   {
     "playerId": "21452912",
     "username": "x",
-    "victories": 11337,
+    "victories": 11338,
     "kills": 19399,
-    "deaths": 21567,
+    "deaths": 21571,
     "suicides": 4728,
     "experience": 0,
     "surrenders": 0,
@@ -2101,7 +2101,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765340933,
-    "lastLogin": 1795926078,
+    "lastLogin": 1795999382,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -2738,7 +2738,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1728937767,
-    "lastLogin": 1795971189,
+    "lastLogin": 1795997266,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3032,7 +3032,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765636468,
-    "lastLogin": 1795986905,
+    "lastLogin": 1795997893,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3763,11 +3763,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1795985704,
+    "lastForumPost": 1795997344,
     "guest": false,
     "gmLevel": null,
     "created": 1647780818,
-    "lastLogin": 1795994999,
+    "lastLogin": 1795997337,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 61949,
-    "kills": 105840,
-    "deaths": 107929,
-    "suicides": 28257,
+    "victories": 61952,
+    "kills": 105850,
+    "deaths": 107940,
+    "suicides": 28261,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4363,17 +4363,17 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 32494,
-    "kills": 49246,
-    "deaths": 59984,
-    "suicides": 15816,
+    "victories": 32499,
+    "kills": 49252,
+    "deaths": 59990,
+    "suicides": 15818,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
       "type": "image",
-      "rawValue": "0xddb135 43",
-      "numericValue": "0xddb135",
-      "imageValue": "43"
+      "rawValue": "0x6c6b50 165",
+      "numericValue": "0x6c6b50",
+      "imageValue": "165"
     },
     "treadColour": {
       "type": "image",
@@ -4387,7 +4387,7 @@
       "numericValue": "0x010243",
       "imageValue": ""
     },
-    "turretAccessory": "49",
+    "turretAccessory": "74",
     "barrelAccessory": "0",
     "frontAccessory": "150",
     "backAccessory": "0",
@@ -4404,7 +4404,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1620859696,
-    "lastLogin": 1795982752,
+    "lastLogin": 1795999043,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6519,10 +6519,10 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "victories": 7297,
-    "kills": 11883,
-    "deaths": 10891,
-    "suicides": 2264,
+    "victories": 7308,
+    "kills": 11907,
+    "deaths": 10985,
+    "suicides": 2278,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10439,10 +10439,10 @@
   {
     "playerId": "8870546",
     "username": "Bleed",
-    "victories": 43505,
-    "kills": 67676,
-    "deaths": 60114,
-    "suicides": 15020,
+    "victories": 43573,
+    "kills": 67778,
+    "deaths": 60172,
+    "suicides": 15037,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
