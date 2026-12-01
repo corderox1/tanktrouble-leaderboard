@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35448656,
-    "kills": 44606986,
-    "deaths": 42131485,
-    "suicides": 9454551,
+    "victories": 35448844,
+    "kills": 44607207,
+    "deaths": 42131729,
+    "suicides": 9454603,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3481,10 +3481,10 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "victories": 18074,
-    "kills": 32832,
-    "deaths": 52962,
-    "suicides": 13964,
+    "victories": 18090,
+    "kills": 32859,
+    "deaths": 52992,
+    "suicides": 13973,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1796105649,
+    "lastLogin": 1796113828,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9459,10 +9459,10 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "victories": 9531,
-    "kills": 18559,
-    "deaths": 16789,
-    "suicides": 5161,
+    "victories": 9542,
+    "kills": 18584,
+    "deaths": 16806,
+    "suicides": 5166,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9549,7 +9549,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1791878193,
-    "lastLogin": 1795776975,
+    "lastLogin": 1796113270,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10880,10 +10880,10 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "victories": 20823,
-    "kills": 44805,
-    "deaths": 40996,
-    "suicides": 11934,
+    "victories": 20828,
+    "kills": 44813,
+    "deaths": 41005,
+    "suicides": 11938,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11174,10 +11174,10 @@
   {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "victories": 932,
-    "kills": 1531,
-    "deaths": 1379,
-    "suicides": 310,
+    "victories": 954,
+    "kills": 1560,
+    "deaths": 1409,
+    "suicides": 316,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11207,7 +11207,7 @@
     "badge": "0",
     "premium": false,
     "rank": 21,
-    "xp": 61910,
+    "xp": 63300,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -11215,7 +11215,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781271885,
-    "lastLogin": 1796101172,
+    "lastLogin": 1796114928,
     "banned": false,
     "usernameApproved": true,
     "country": null
