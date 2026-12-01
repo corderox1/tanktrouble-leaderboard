@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3861,
-    "lastKill": "2026-12-01 12:23:01"
+    "kills": 4137,
+    "lastKill": "2026-12-01 13:18:25"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 350,
-    "lastKill": "2026-12-01 12:23:01"
+    "kills": 354,
+    "lastKill": "2026-12-01 13:18:25"
   },
   {
     "playerId": "14892840",
@@ -20,8 +20,8 @@
   {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "kills": 240,
-    "lastKill": "2026-12-01 12:23:01"
+    "kills": 242,
+    "lastKill": "2026-12-01 13:18:25"
   },
   {
     "playerId": "13173087",
@@ -54,22 +54,28 @@
     "lastKill": "2026-12-01 11:27:20"
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 112,
+    "lastKill": "2026-12-01 13:18:25"
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 103,
     "lastKill": "2026-12-01 11:27:20"
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 102,
-    "lastKill": "2026-12-01 09:33:57"
-  },
-  {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 100,
     "lastKill": "2026-12-01 11:27:20"
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 89,
+    "lastKill": "2026-12-01 13:18:25"
   },
   {
     "playerId": "22706369",
@@ -102,12 +108,6 @@
     "lastKill": "2026-12-01 08:33:29"
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 60,
-    "lastKill": "2026-12-01 12:23:01"
-  },
-  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 59,
@@ -124,6 +124,12 @@
     "username": "FATAI169",
     "kills": 50,
     "lastKill": "2026-12-01 12:23:01"
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 49,
+    "lastKill": "2026-12-01 13:18:25"
   },
   {
     "playerId": "21614515",
@@ -162,12 +168,6 @@
     "lastKill": "2026-12-01 06:43:22"
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 8,
-    "lastKill": "2026-12-01 12:23:01"
-  },
-  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 7,
@@ -178,6 +178,12 @@
     "username": "Preww",
     "kills": 7,
     "lastKill": "2026-12-01 04:48:42"
+  },
+  {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 4,
+    "lastKill": "2026-12-01 13:18:25"
   },
   {
     "playerId": "19726920",
@@ -806,12 +812,6 @@
   {
     "playerId": "17794648",
     "username": "Quser",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
     "kills": 0,
     "lastKill": null
   },
