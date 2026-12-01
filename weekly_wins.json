@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4845
+    "kills": 5088
   },
   {
     "playerId": "21601349",
@@ -45,6 +45,11 @@
     "kills": 79
   },
   {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 76
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 71
@@ -73,11 +78,6 @@
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 45
-  },
-  {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 44
   },
   {
     "playerId": "19726920",
@@ -155,6 +155,11 @@
     "kills": 17
   },
   {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 17
+  },
+  {
     "playerId": "17953682",
     "username": "hohi",
     "kills": 16
@@ -175,6 +180,11 @@
     "kills": 10
   },
   {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 7
+  },
+  {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 7
@@ -183,11 +193,6 @@
     "playerId": "15878197",
     "username": "kamarov",
     "kills": 7
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
-    "kills": 5
   },
   {
     "playerId": "8779272",
@@ -240,6 +245,11 @@
     "kills": 2
   },
   {
+    "playerId": "22727575",
+    "username": "Magestic",
+    "kills": 2
+  },
+  {
     "playerId": "22710399",
     "username": "Corderox1",
     "kills": 1
@@ -252,11 +262,6 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 1
-  },
-  {
-    "playerId": "4201869",
-    "username": "dvi9311",
     "kills": 1
   },
   {
@@ -1130,13 +1135,28 @@
     "kills": 0
   },
   {
-    "playerId": "22727575",
-    "username": "Magestic",
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
     "kills": 0
   },
   {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
+    "playerId": "22044303",
+    "username": "Mthrjth",
+    "kills": 0
+  },
+  {
+    "playerId": "22922068",
+    "username": "Larper",
+    "kills": 0
+  },
+  {
+    "playerId": "22915824",
+    "username": "Perfectionist",
+    "kills": 0
+  },
+  {
+    "playerId": "10653124",
+    "username": "SoulPanda",
     "kills": 0
   }
 ]

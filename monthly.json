@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 167622,
-    "lastKill": "2026-11-30 20:12:54"
+    "kills": 167900,
+    "lastKill": "2026-11-30 21:08:25"
   },
   {
     "playerId": "14892840",
@@ -80,8 +80,8 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "kills": 3416,
-    "lastKill": "2026-11-30 08:48:46"
+    "kills": 3457,
+    "lastKill": "2026-11-30 21:08:25"
   },
   {
     "playerId": "21508277",
@@ -230,8 +230,8 @@
   {
     "playerId": "4201869",
     "username": "dvi9311",
-    "kills": 1386,
-    "lastKill": "2026-11-30 20:12:54"
+    "kills": 1418,
+    "lastKill": "2026-11-30 21:08:25"
   },
   {
     "playerId": "21178768",
@@ -290,8 +290,8 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 962,
-    "lastKill": "2026-11-30 17:23:38"
+    "kills": 964,
+    "lastKill": "2026-11-30 21:08:25"
   },
   {
     "playerId": "1185396",
@@ -630,6 +630,12 @@
     "lastKill": "2026-11-29 03:43:26"
   },
   {
+    "playerId": "22727575",
+    "username": "Magestic",
+    "kills": 105,
+    "lastKill": "2026-11-30 21:08:25"
+  },
+  {
     "playerId": "19068893",
     "username": "YahyatheBest",
     "kills": 104,
@@ -646,12 +652,6 @@
     "username": "MoodyBlastGargoyle",
     "kills": 101,
     "lastKill": "2026-11-29 14:03:21"
-  },
-  {
-    "playerId": "22727575",
-    "username": "Magestic",
-    "kills": 101,
-    "lastKill": "2026-11-28 06:53:39"
   },
   {
     "playerId": "1145079",
@@ -1364,6 +1364,30 @@
   {
     "playerId": "21317975",
     "username": "NovaCore",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22044303",
+    "username": "Mthrjth",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22922068",
+    "username": "Larper",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22915824",
+    "username": "Perfectionist",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "10653124",
+    "username": "SoulPanda",
     "kills": 0,
     "lastKill": null
   }

@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 410274,
-    "lastKill": "2026-11-30 20:12:54"
+    "kills": 410552,
+    "lastKill": "2026-11-30 21:08:25"
   },
   {
     "playerId": "8590474",
@@ -128,8 +128,8 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "kills": 5268,
-    "lastKill": "2026-11-30 08:48:46"
+    "kills": 5309,
+    "lastKill": "2026-11-30 21:08:25"
   },
   {
     "playerId": "21465536",
@@ -324,16 +324,16 @@
     "lastKill": "2026-09-20 22:52:01"
   },
   {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 1948,
+    "lastKill": "2026-11-30 21:08:25"
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 1939,
     "lastKill": "2026-11-30 19:18:03"
-  },
-  {
-    "playerId": "4201869",
-    "username": "dvi9311",
-    "kills": 1916,
-    "lastKill": "2026-11-30 20:12:54"
   },
   {
     "playerId": "21940268",
@@ -380,8 +380,8 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 1577,
-    "lastKill": "2026-11-30 17:23:38"
+    "kills": 1579,
+    "lastKill": "2026-11-30 21:08:25"
   },
   {
     "playerId": "20011985",
@@ -816,6 +816,12 @@
     "lastKill": "2026-11-29 03:43:26"
   },
   {
+    "playerId": "22727575",
+    "username": "Magestic",
+    "kills": 105,
+    "lastKill": "2026-11-30 21:08:25"
+  },
+  {
     "playerId": "21231891",
     "username": "ColdFlare",
     "kills": 104,
@@ -826,12 +832,6 @@
     "username": "Sr",
     "kills": 103,
     "lastKill": "2026-11-27 19:28:28"
-  },
-  {
-    "playerId": "22727575",
-    "username": "Magestic",
-    "kills": 101,
-    "lastKill": "2026-11-28 06:53:39"
   },
   {
     "playerId": "15164705",
@@ -1388,6 +1388,30 @@
   {
     "playerId": "21317975",
     "username": "NovaCore",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22044303",
+    "username": "Mthrjth",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22922068",
+    "username": "Larper",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22915824",
+    "username": "Perfectionist",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "10653124",
+    "username": "SoulPanda",
     "kills": 0,
     "lastKill": null
   }
