@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4337,
-    "lastKill": "2026-12-01 14:17:12"
+    "kills": 4651,
+    "lastKill": "2026-12-01 15:13:54"
   },
   {
     "playerId": "20666777",
@@ -30,6 +30,12 @@
     "lastKill": "2026-12-01 11:27:20"
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 174,
+    "lastKill": "2026-12-01 15:13:54"
+  },
+  {
     "playerId": "21673346",
     "username": "KaneKalon",
     "kills": 160,
@@ -38,8 +44,8 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 148,
-    "lastKill": "2026-12-01 14:17:12"
+    "kills": 150,
+    "lastKill": "2026-12-01 15:13:54"
   },
   {
     "playerId": "19138057",
@@ -54,28 +60,22 @@
     "lastKill": "2026-12-01 07:38:30"
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 123,
+    "lastKill": "2026-12-01 15:13:54"
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 114,
     "lastKill": "2026-12-01 11:27:20"
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 112,
-    "lastKill": "2026-12-01 13:18:25"
-  },
-  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 103,
     "lastKill": "2026-12-01 11:27:20"
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 101,
-    "lastKill": "2026-12-01 14:17:12"
   },
   {
     "playerId": "8590474",
@@ -120,6 +120,12 @@
     "lastKill": "2026-12-01 07:38:30"
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 53,
+    "lastKill": "2026-12-01 15:13:54"
+  },
+  {
     "playerId": "22651240",
     "username": "WiIlyWonkaBar",
     "kills": 51,
@@ -132,16 +138,34 @@
     "lastKill": "2026-12-01 12:23:01"
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 49,
-    "lastKill": "2026-12-01 14:17:12"
-  },
-  {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 29,
-    "lastKill": "2026-12-01 14:17:12"
+    "kills": 50,
+    "lastKill": "2026-12-01 15:13:54"
+  },
+  {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 45,
+    "lastKill": "2026-12-01 15:13:54"
+  },
+  {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 36,
+    "lastKill": "2026-12-01 15:13:54"
+  },
+  {
+    "playerId": "3990108",
+    "username": "Mandilindors",
+    "kills": 35,
+    "lastKill": "2026-12-01 15:13:54"
+  },
+  {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 35,
+    "lastKill": "2026-12-01 15:13:54"
   },
   {
     "playerId": "22694251",
@@ -150,16 +174,10 @@
     "lastKill": "2026-12-01 10:28:59"
   },
   {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 25,
-    "lastKill": "2026-12-01 14:17:12"
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
+    "playerId": "22056849",
+    "username": "Preww",
     "kills": 22,
-    "lastKill": "2026-12-01 11:27:20"
+    "lastKill": "2026-12-01 15:13:54"
   },
   {
     "playerId": "22757188",
@@ -170,8 +188,8 @@
   {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 12,
-    "lastKill": "2026-12-01 14:17:12"
+    "kills": 16,
+    "lastKill": "2026-12-01 15:13:54"
   },
   {
     "playerId": "15878197",
@@ -184,12 +202,6 @@
     "username": "Trizz",
     "kills": 7,
     "lastKill": "2026-12-01 08:33:29"
-  },
-  {
-    "playerId": "22056849",
-    "username": "Preww",
-    "kills": 7,
-    "lastKill": "2026-12-01 04:48:42"
   },
   {
     "playerId": "20011985",
@@ -452,12 +464,6 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3990108",
-    "username": "Mandilindors",
     "kills": 0,
     "lastKill": null
   },
@@ -1298,12 +1304,6 @@
   {
     "playerId": "8870546",
     "username": "Bleed",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "2885724",
-    "username": "Tankyy",
     "kills": 0,
     "lastKill": null
   },
