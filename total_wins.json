@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 35449684
+    "kills": 35449989
   },
   {
     "playerId": "878689",
@@ -67,7 +67,7 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 79849
+    "kills": 79876
   },
   {
     "playerId": "19635407",
@@ -457,7 +457,7 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 20831
+    "kills": 20851
   },
   {
     "playerId": "21727981",
@@ -530,6 +530,11 @@
     "kills": 18367
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 18241
+  },
+  {
     "playerId": "21180646",
     "username": "Havamal",
     "kills": 18233
@@ -538,11 +543,6 @@
     "playerId": "10132007",
     "username": "scientistt",
     "kills": 18230
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 18213
   },
   {
     "playerId": "17149251",
@@ -622,7 +622,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 14417
+    "kills": 14418
   },
   {
     "playerId": "3808011",
@@ -727,7 +727,7 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "kills": 9571
+    "kills": 9583
   },
   {
     "playerId": "22077521",
@@ -787,7 +787,7 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "kills": 7739
+    "kills": 7740
   },
   {
     "playerId": "21508277",
@@ -832,7 +832,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 6278
+    "kills": 6281
   },
   {
     "playerId": "16874545",
@@ -852,12 +852,12 @@
   {
     "playerId": "22706369",
     "username": "soso_boy",
-    "kills": 5492
+    "kills": 5518
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 5211
+    "kills": 5215
   },
   {
     "playerId": "21956820",
@@ -1005,14 +1005,14 @@
     "kills": 2128
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 2053
+  },
+  {
     "playerId": "21109495",
     "username": "Yaghoubi",
     "kills": 2050
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 2044
   },
   {
     "playerId": "22725175",
@@ -1060,9 +1060,14 @@
     "kills": 1179
   },
   {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 1163
+  },
+  {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "kills": 1038
+    "kills": 1040
   },
   {
     "playerId": "635946",
@@ -1145,6 +1150,11 @@
     "kills": 183
   },
   {
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 160
+  },
+  {
     "playerId": "22752688",
     "username": "Corderos",
     "kills": 16
@@ -1157,6 +1167,11 @@
   {
     "playerId": "20642402",
     "username": "Scientist",
+    "kills": 0
+  },
+  {
+    "playerId": "22945539",
+    "username": "Natty",
     "kills": 0
   }
 ]
