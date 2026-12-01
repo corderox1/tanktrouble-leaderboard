@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 168087,
-    "lastKill": "2026-11-30 22:03:19"
+    "kills": 168354,
+    "lastKill": "2026-11-30 23:02:09"
   },
   {
     "playerId": "14892840",
@@ -42,16 +42,16 @@
     "lastKill": "2026-11-30 20:12:54"
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 4977,
+    "lastKill": "2026-11-30 23:02:09"
+  },
+  {
     "playerId": "17629928",
     "username": "Atomic",
     "kills": 4903,
     "lastKill": "2026-11-24 14:33:41"
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 4884,
-    "lastKill": "2026-11-30 22:03:19"
   },
   {
     "playerId": "20666777",
@@ -798,6 +798,12 @@
     "lastKill": "2026-11-21 04:12:08"
   },
   {
+    "playerId": "22044303",
+    "username": "Mthrjth",
+    "kills": 7,
+    "lastKill": "2026-11-30 23:02:09"
+  },
+  {
     "playerId": "7559374",
     "username": "Catalyst",
     "kills": 5,
@@ -1364,12 +1370,6 @@
   {
     "playerId": "21317975",
     "username": "NovaCore",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22044303",
-    "username": "Mthrjth",
     "kills": 0,
     "lastKill": null
   },
