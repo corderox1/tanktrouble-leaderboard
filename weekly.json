@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 14355,
-    "lastKill": "2026-12-02 02:43:44"
+    "kills": 14566,
+    "lastKill": "2026-12-02 03:38:27"
   },
   {
     "playerId": "14617724",
@@ -38,8 +38,8 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 523,
-    "lastKill": "2026-12-02 02:43:44"
+    "kills": 564,
+    "lastKill": "2026-12-02 03:38:27"
   },
   {
     "playerId": "22044303",
@@ -56,14 +56,20 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 407,
-    "lastKill": "2026-12-01 07:38:30"
+    "kills": 415,
+    "lastKill": "2026-12-02 03:38:27"
   },
   {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 314,
     "lastKill": "2026-12-01 07:38:30"
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 291,
+    "lastKill": "2026-12-02 03:38:27"
   },
   {
     "playerId": "13773720",
@@ -78,16 +84,16 @@
     "lastKill": "2026-12-01 21:08:13"
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 253,
-    "lastKill": "2026-12-02 02:43:44"
-  },
-  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 230,
     "lastKill": "2026-12-01 15:13:54"
+  },
+  {
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 166,
+    "lastKill": "2026-12-02 03:38:27"
   },
   {
     "playerId": "4381511",
@@ -118,12 +124,6 @@
     "username": "soso_boy",
     "kills": 140,
     "lastKill": "2026-12-01 23:53:33"
-  },
-  {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 129,
-    "lastKill": "2026-12-01 11:27:20"
   },
   {
     "playerId": "21103294",
@@ -222,16 +222,16 @@
     "lastKill": "2026-12-01 07:38:30"
   },
   {
+    "playerId": "22056849",
+    "username": "Preww",
+    "kills": 66,
+    "lastKill": "2026-12-02 03:38:27"
+  },
+  {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
     "kills": 59,
     "lastKill": "2026-12-01 04:48:42"
-  },
-  {
-    "playerId": "22056849",
-    "username": "Preww",
-    "kills": 53,
-    "lastKill": "2026-12-01 16:13:15"
   },
   {
     "playerId": "22651240",
@@ -292,6 +292,12 @@
     "username": "Crip",
     "kills": 29,
     "lastKill": "2026-11-30 20:12:54"
+  },
+  {
+    "playerId": "22845692",
+    "username": "vincible",
+    "kills": 26,
+    "lastKill": "2026-12-02 03:38:27"
   },
   {
     "playerId": "22053927",
@@ -1286,12 +1292,6 @@
   {
     "playerId": "1177269",
     "username": "Redwind",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22845692",
-    "username": "vincible",
     "kills": 0,
     "lastKill": null
   },
