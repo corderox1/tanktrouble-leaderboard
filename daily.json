@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 563,
-    "lastKill": "2026-12-02 03:38:27"
+    "kills": 848,
+    "lastKill": "2026-12-02 04:38:33"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 89,
-    "lastKill": "2026-12-02 03:38:27"
+    "kills": 138,
+    "lastKill": "2026-12-02 04:38:33"
   },
   {
     "playerId": "1185396",
@@ -20,8 +20,14 @@
   {
     "playerId": "20984454",
     "username": "Rlyc4n",
-    "kills": 37,
-    "lastKill": "2026-12-02 03:38:27"
+    "kills": 56,
+    "lastKill": "2026-12-02 04:38:33"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 53,
+    "lastKill": "2026-12-02 04:38:33"
   },
   {
     "playerId": "793356",
@@ -44,14 +50,20 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 8,
-    "lastKill": "2026-12-02 03:38:27"
+    "kills": 12,
+    "lastKill": "2026-12-02 04:38:33"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 1,
     "lastKill": "2026-12-02 02:43:44"
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 1,
+    "lastKill": "2026-12-02 04:38:33"
   },
   {
     "playerId": "22710399",
@@ -1170,12 +1182,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0,
@@ -1328,12 +1334,6 @@
   {
     "playerId": "21890228",
     "username": "tsk",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
     "kills": 0,
     "lastKill": null
   },
