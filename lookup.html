@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Player Lookup • TTLeaderboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="lookup-page-body">
+<header class="lookup-hero">
+    <h1>Player Lookup</h1>
+    <p>Search any TankTrouble player by username — leaderboard or not.</p>
+</header>
+<nav class="site-nav">
+    <a class="nav-button" href="index.html">🏆 Leaderboard</a>
+    <a class="nav-button" href="players.html">👤 Players</a>
+    <a class="nav-button active" href="lookup.html">🔎 Player Lookup</a>
+    <a class="nav-button" href="hall-of-fame.html">🏛️ Hall of Fame</a>
+    <a class="nav-button" href="achievements.html">🏅 Achievements</a>
+</nav>
+<main id="lookupPage" class="lookup-page-shell">
+    <div class="lookup-search-wrap">
+        <input type="text" id="lookupInput" placeholder="Enter a TankTrouble username..." autocomplete="off" maxlength="30">
+        <div class="lookup-hint">Press Enter to look up the player</div>
+    </div>
+    <div id="lookupResultPanel" class="lookup-result-panel">
+        <div class="feature-empty">Enter a username above and press Enter.</div>
+    </div>
+</main>
+<footer class="footer">TTLeaderboard • Player Lookup</footer>
+<script src="app.js"></script>
+</body>
+</html>
