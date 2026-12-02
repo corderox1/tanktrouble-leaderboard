@@ -2,22 +2,27 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 7433
+    "kills": 7775
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 393
+    "kills": 407
   },
   {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "kills": 202
+    "kills": 210
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 184
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 154
   },
   {
     "playerId": "19138057",
@@ -30,14 +35,19 @@
     "kills": 144
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 136
-  },
-  {
     "playerId": "13173087",
     "username": "kai-cj7",
     "kills": 117
+  },
+  {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 105
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 102
   },
   {
     "playerId": "22706369",
@@ -52,12 +62,12 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 86
+    "kills": 88
   },
   {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 85
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
+    "kills": 84
   },
   {
     "playerId": "8590474",
@@ -70,18 +80,8 @@
     "kills": 82
   },
   {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 80
-  },
-  {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 79
-  },
-  {
-    "playerId": "22694251",
-    "username": "CHITO",
     "kills": 79
   },
   {
@@ -112,7 +112,7 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "kills": 46
+    "kills": 47
   },
   {
     "playerId": "21465536",
@@ -160,9 +160,19 @@
     "kills": 19
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 19
+  },
+  {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 15
+    "kills": 18
+  },
+  {
+    "playerId": "21251653",
+    "username": "Antikure",
+    "kills": 17
   },
   {
     "playerId": "21839393",
@@ -210,23 +220,23 @@
     "kills": 6
   },
   {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 6
+  },
+  {
     "playerId": "21940268",
     "username": "nownow",
     "kills": 5
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 5
-  },
-  {
-    "playerId": "21516705",
-    "username": "AriX",
-    "kills": 4
-  },
-  {
     "playerId": "20011985",
     "username": "BroUrDed",
+    "kills": 3
+  },
+  {
+    "playerId": "22042037",
+    "username": "N-A",
     "kills": 3
   },
   {
@@ -915,11 +925,6 @@
     "kills": 0
   },
   {
-    "playerId": "21251653",
-    "username": "Antikure",
-    "kills": 0
-  },
-  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 0
@@ -1002,11 +1007,6 @@
   {
     "playerId": "21231891",
     "username": "ColdFlare",
-    "kills": 0
-  },
-  {
-    "playerId": "22042037",
-    "username": "N-A",
     "kills": 0
   },
   {
