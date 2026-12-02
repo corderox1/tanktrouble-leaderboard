@@ -356,6 +356,76 @@ def get_player_by_username(username):
         return None
 
 
+
+# ============================================================
+# KICKSTARTER BACKERS
+# ============================================================
+
+backers_cache = None
+
+
+def get_kickstarter_backers():
+    """Return TankTrouble's public Kickstarter backer data, cached in memory."""
+    global backers_cache
+
+    if backers_cache is not None:
+        return backers_cache
+
+    payload = {
+        "jsonrpc": "2.0",
+        "method": "tanktrouble.getBackers",
+        "id": 1,
+        "params": []
+    }
+
+    try:
+        response = requests.post(
+            TANK_TROUBLE_API,
+            json=payload,
+            timeout=10
+        )
+        api_response = response.json()
+        api_result = api_response.get("result") or {}
+
+        if not api_result.get("result"):
+            return []
+
+        data = api_result.get("data")
+        backers_cache = data if data is not None else []
+        return backers_cache
+
+    except Exception as e:
+        print("TankTrouble BACKERS API ERROR:", repr(e))
+        return []
+
+
+def is_kickstarter_backer(player, backers):
+    """Match a player against the flexible public getBackers() response."""
+    if not backers:
+        return False
+
+    player_id = str(player.get("playerId", "")).strip()
+    username = str(player.get("username", "")).strip().lower()
+
+    def match(value):
+        if isinstance(value, dict):
+            for key in ("playerId", "id", "userId"):
+                if key in value and str(value[key]).strip() == player_id and player_id:
+                    return True
+            for key in ("username", "name", "playerName"):
+                if key in value and str(value[key]).strip().lower() == username and username:
+                    return True
+            return any(match(v) for v in value.values())
+        if isinstance(value, (list, tuple, set)):
+            return any(match(v) for v in value)
+        if value is None:
+            return False
+        s = str(value).strip()
+        return bool((player_id and s == player_id) or (username and s.lower() == username))
+
+    return match(backers)
+
+
 # ============================================================
 # GLOBAL PLAYER LOOKUP
 # ============================================================
@@ -381,6 +451,14 @@ def player_lookup():
             "success": False,
             "message": "Player not found."
         }), 404
+
+    # getPlayerDetails exposes beta/banned/gmLevel and the other profile data.
+    # Kickstarter status comes from TankTrouble's separate public getBackers() call.
+    player = dict(player)
+    player["kickstarterBacker"] = is_kickstarter_backer(
+        player,
+        get_kickstarter_backers()
+    )
 
     return jsonify({
         "success": True,
