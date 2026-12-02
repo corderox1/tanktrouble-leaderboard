@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35452952,
-    "kills": 44612287,
-    "deaths": 42137375,
-    "suicides": 9455778,
+    "victories": 35453206,
+    "kills": 44612569,
+    "deaths": 42137770,
+    "suicides": 9455841,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 13,
+    "rank": 19,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -737,10 +737,10 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "victories": 20946,
-    "kills": 38970,
-    "deaths": 36763,
-    "suicides": 6114,
+    "victories": 20949,
+    "kills": 38978,
+    "deaths": 36775,
+    "suicides": 6116,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -837,7 +837,7 @@
     "username": "-Trippy-",
     "victories": 31187,
     "kills": 48538,
-    "deaths": 54044,
+    "deaths": 54048,
     "suicides": 11261,
     "experience": 907,
     "surrenders": 0,
@@ -876,7 +876,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1533842940,
-    "lastLogin": 1796087594,
+    "lastLogin": 1796170080,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1317,7 +1317,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1769308219,
-    "lastLogin": 1796162889,
+    "lastLogin": 1796173249,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 66744,
-    "kills": 140995,
-    "deaths": 100205,
-    "suicides": 31118,
+    "victories": 66755,
+    "kills": 141013,
+    "deaths": 100225,
+    "suicides": 31123,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3702,7 +3702,7 @@
       "imageValue": ""
     },
     "turretAccessory": "18",
-    "barrelAccessory": "0",
+    "barrelAccessory": "109",
     "frontAccessory": "113",
     "backAccessory": "160",
     "treadAccessory": "0",
@@ -3718,7 +3718,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1789068508,
-    "lastLogin": 1796129171,
+    "lastLogin": 1796170478,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4069,10 +4069,10 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "victories": 7573,
-    "kills": 11402,
-    "deaths": 9165,
-    "suicides": 1945,
+    "victories": 7584,
+    "kills": 11429,
+    "deaths": 9184,
+    "suicides": 1949,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8969,10 +8969,10 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "victories": 14494,
-    "kills": 21028,
-    "deaths": 13288,
-    "suicides": 4916,
+    "victories": 14534,
+    "kills": 21101,
+    "deaths": 13339,
+    "suicides": 4932,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
