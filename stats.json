@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35454185,
-    "kills": 44613700,
-    "deaths": 42139131,
-    "suicides": 9456117,
+    "victories": 35454296,
+    "kills": 44613857,
+    "deaths": 42139266,
+    "suicides": 9456150,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 8,
+    "rank": 16,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -974,7 +974,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1639209721,
-    "lastLogin": 1796193904,
+    "lastLogin": 1796194616,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3481,10 +3481,10 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "victories": 18297,
-    "kills": 33229,
-    "deaths": 53399,
-    "suicides": 14081,
+    "victories": 18300,
+    "kills": 33250,
+    "deaths": 53432,
+    "suicides": 14084,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1796190605,
+    "lastLogin": 1796194406,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8030,7 +8030,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1758805968,
-    "lastLogin": 1796162476,
+    "lastLogin": 1796194830,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9998,10 +9998,10 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "victories": 61934,
-    "kills": 113005,
-    "deaths": 113368,
-    "suicides": 37591,
+    "victories": 61965,
+    "kills": 113037,
+    "deaths": 113397,
+    "suicides": 37600,
     "experience": 14871,
     "surrenders": 0,
     "turretColour": {
@@ -10039,7 +10039,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1450214538,
-    "lastLogin": 1795907882,
+    "lastLogin": 1796195852,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
