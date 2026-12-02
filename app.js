@@ -1167,7 +1167,9 @@ setInterval(
                 loadLaika();
             }
             if (document.getElementById("playersPage")) loadPlayersTools();
-            if (document.getElementById("playerSearchPage")) setupPlayerLookup();
+            if (document.getElementById("playerSearchPage")) {
+                setupPlayerLookup();
+            }
             if (document.getElementById("hallPage")) loadHallOfFame();
             if (document.getElementById("achievementsPage")) loadAchievementCatalog();
         });
@@ -1572,6 +1574,18 @@ function openPlayerProfile(playerId) {
             document.getElementById("profilePlayerID").textContent =
                 player.playerId;
 
+            // Restore the profile details that belong on normal leaderboard profiles.
+            // These are intentionally separate from the Player Lookup-only badges/statuses.
+            let info = document.getElementById("profileInfoExtras");
+            if (!info) {
+                const statsBox = document.querySelector("#profileModal .profile-stats");
+                info = document.createElement("div");
+                info.id = "profileInfoExtras";
+                info.className = "profile-info-extras";
+                if (statsBox) statsBox.insertAdjacentElement("afterend", info);
+            }
+            info.innerHTML = profileInfoHtml(player, false, false);
+
             document.getElementById("profileModal").style.display =
                 "flex";
 
@@ -1928,10 +1942,22 @@ async function lookupPlayer() {
     panel.innerHTML = '<div class="lookup-empty">Searching TankTrouble...</div>';
 
     try {
-        const response = await fetch(
-            SUBMISSION_SERVER + "/player?username=" + encodeURIComponent(username) + "&time=" + Date.now()
-        );
-        const data = await response.json();
+        // /player is the public lookup route on the Cloudflare Worker.
+        // /lookup is kept as a compatibility fallback for older worker deployments.
+        const query = "?username=" + encodeURIComponent(username) + "&time=" + Date.now();
+        let response = await fetch(SUBMISSION_SERVER + "/player" + query, { cache: "no-store" });
+
+        if (response.status === 404) {
+            response = await fetch(SUBMISSION_SERVER + "/lookup" + query, { cache: "no-store" });
+        }
+
+        const text = await response.text();
+        let data = null;
+        try {
+            data = JSON.parse(text);
+        } catch {
+            throw new Error(text.slice(0, 160) || "Invalid lookup response.");
+        }
 
         if (!response.ok || !data.success || !data.player) {
             panel.innerHTML = `<div class="lookup-empty">${safeName(data.message || "Player not found.")}</div>`;

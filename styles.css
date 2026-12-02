@@ -1882,3 +1882,65 @@ body{min-height:100vh;}
 .lookup-banned-warning { display:flex; align-items:center; justify-content:center; margin:0 0 12px; padding:12px 18px; border-radius:12px; color:#fff; background:linear-gradient(90deg,#5b1616,#8b2222,#5b1616); border:1px solid #ff5555; box-shadow:0 0 18px rgba(255,70,70,.2); font-weight:900; letter-spacing:.08em; }
 .global-player-info .profile-info-grid { margin-top:10px; }
 @media (max-width:700px) { .profile-info-grid { grid-template-columns:1fr; } .profile-status-badges { flex-direction:column; } }
+
+
+/* FINAL RESTORE: normal leaderboard profile + wide leaderboard layout */
+.page-shell {
+    width: calc(100vw - 40px) !important;
+    max-width: 1500px !important;
+}
+.dashboard {
+    width: 100% !important;
+    max-width: none !important;
+}
+.lifetime-dashboard {
+    width: 100% !important;
+    max-width: none !important;
+}
+
+/* Keep the normal leaderboard/player profile in its original compact layout.
+   Player Lookup keeps its own separate full-width design. */
+#profileModal .profile-box {
+    width: min(92vw, 620px) !important;
+    max-height: 92vh !important;
+    padding: 26px !important;
+    border: 2px solid #ffd43b !important;
+    border-radius: 16px !important;
+    background: radial-gradient(circle at 50% 18%, rgba(255,212,59,.08), transparent 38%), #111 !important;
+    box-shadow: 0 0 45px rgba(255,212,59,.18), inset 0 0 35px rgba(255,255,255,.015) !important;
+}
+#profileModal .profile-title {
+    font-size: 30px !important;
+    margin: 2px 45px 16px !important;
+}
+#profileModal .profile-tank-stage {
+    min-height: 270px !important;
+    margin: 0 auto 18px !important;
+    padding: 12px 0 !important;
+}
+#profileModal #playerTankCanvas {
+    width: min(100%, 560px) !important;
+}
+#profileModal .profile-stats {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 10px !important;
+}
+#profileModal .profile-info-extras {
+    display: block !important;
+    margin: 14px 0 18px !important;
+}
+#profileModal .profile-info-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    margin-top: 10px !important;
+}
+#profileModal .profile-info-chip {
+    min-height: 62px !important;
+}
+@media (max-width: 600px) {
+    #profileModal .profile-box { width: 96vw !important; padding: 20px 14px !important; }
+    #profileModal .profile-stats { grid-template-columns: repeat(2, 1fr) !important; }
+    #profileModal .profile-info-grid { grid-template-columns: 1fr !important; }
+}
