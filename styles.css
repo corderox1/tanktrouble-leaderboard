@@ -1862,23 +1862,3 @@ body{min-height:100vh;}
 .footer{max-width:1180px;margin:30px auto;padding:20px;color:#666;text-align:center;}
 @media(max-width:900px){.dashboard,.lifetime-dashboard{grid-template-columns:repeat(2,1fr)!important}.feature-grid{grid-template-columns:1fr!important}.achievement-grid{grid-template-columns:repeat(2,1fr)!important}.record-grid{grid-template-columns:repeat(2,1fr)!important}}
 @media(max-width:600px){.dashboard,.lifetime-dashboard{grid-template-columns:1fr!important}.achievement-grid,.record-grid{grid-template-columns:1fr!important}.site-nav{justify-content:stretch}.site-nav .nav-button{flex:1 1 45%}.page-shell{width:calc(100% - 20px)}}
-
-
-/* Profile identity/status additions */
-.profile-info-extras,
-.global-player-info { margin: 12px 0 18px; }
-.profile-info-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; margin-top:10px; }
-.profile-info-chip { min-height:62px; padding:11px 14px; border:1px solid rgba(212,175,55,.28); border-radius:12px; background:rgba(255,255,255,.025); display:flex; flex-direction:column; justify-content:center; gap:4px; }
-.profile-info-chip span { color:#8e8e8e; font-size:.82rem; font-weight:700; }
-.profile-info-chip strong { color:#fff; font-size:1rem; }
-.moderator-chip { border-color:rgba(168,108,255,.55); box-shadow:0 0 12px rgba(168,108,255,.12); }
-.moderator-chip strong { color:#d8b8ff; }
-.profile-status-badges { display:flex; flex-wrap:wrap; gap:10px; margin:10px 0; }
-.profile-status-badge { display:inline-flex; align-items:center; gap:7px; padding:9px 15px; border-radius:999px; font-weight:800; border:1px solid; background:#111; }
-.beta-badge { color:#d8b8ff; border-color:#a66cff; box-shadow:0 0 14px rgba(166,108,255,.16); }
-.kickstarter-badge { color:#ffe27a; border-color:#d4af37; box-shadow:0 0 14px rgba(212,175,55,.16); }
-.classic-xp-chip { border-color:rgba(180,120,255,.45); }
-.classic-xp-chip strong { color:#dcbaff; }
-.lookup-banned-warning { display:flex; align-items:center; justify-content:center; margin:0 0 12px; padding:12px 18px; border-radius:12px; color:#fff; background:linear-gradient(90deg,#5b1616,#8b2222,#5b1616); border:1px solid #ff5555; box-shadow:0 0 18px rgba(255,70,70,.2); font-weight:900; letter-spacing:.08em; }
-.global-player-info .profile-info-grid { margin-top:10px; }
-@media (max-width:700px) { .profile-info-grid { grid-template-columns:1fr; } .profile-status-badges { flex-direction:column; } }
