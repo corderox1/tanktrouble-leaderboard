@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 8206
+    "kills": 8610
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 454
+  },
+  {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 297
   },
   {
     "playerId": "22044303",
@@ -17,7 +22,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 189
+    "kills": 201
   },
   {
     "playerId": "14892840",
@@ -35,9 +40,14 @@
     "kills": 151
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 129
+    "playerId": "21673346",
+    "username": "KaneKalon",
+    "kills": 111
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
+    "kills": 107
   },
   {
     "playerId": "22077521",
@@ -55,9 +65,24 @@
     "kills": 103
   },
   {
+    "playerId": "21103294",
+    "username": "FATAI169",
+    "kills": 99
+  },
+  {
     "playerId": "22706369",
     "username": "soso_boy",
     "kills": 99
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 97
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 96
   },
   {
     "playerId": "20984454",
@@ -65,34 +90,9 @@
     "kills": 94
   },
   {
-    "playerId": "21673346",
-    "username": "KaneKalon",
-    "kills": 94
-  },
-  {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 92
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 92
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 84
-  },
-  {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 79
-  },
-  {
-    "playerId": "21103294",
-    "username": "FATAI169",
-    "kills": 78
   },
   {
     "playerId": "6776098",
@@ -100,13 +100,13 @@
     "kills": 61
   },
   {
-    "playerId": "22710399",
-    "username": "Corderox1",
-    "kills": 54
-  },
-  {
     "playerId": "21614515",
     "username": "III__E-74__III",
+    "kills": 57
+  },
+  {
+    "playerId": "22710399",
+    "username": "Corderox1",
     "kills": 54
   },
   {
@@ -127,17 +127,32 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 41
+    "kills": 43
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 40
   },
   {
     "playerId": "21465536",
     "username": "Alternator",
-    "kills": 34
+    "kills": 38
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 37
   },
   {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 32
+  },
+  {
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
+    "kills": 31
   },
   {
     "playerId": "22056849",
@@ -158,11 +173,6 @@
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
     "kills": 28
-  },
-  {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
-    "kills": 22
   },
   {
     "playerId": "22757188",
@@ -260,6 +270,11 @@
     "kills": 1
   },
   {
+    "playerId": "8779272",
+    "username": "Reverend",
+    "kills": 1
+  },
+  {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
     "kills": 1
@@ -337,11 +352,6 @@
   {
     "playerId": "12331664",
     "username": "Reds",
-    "kills": 0
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
     "kills": 0
   },
   {
@@ -800,11 +810,6 @@
     "kills": 0
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 0
-  },
-  {
     "playerId": "18625144",
     "username": "Orc-T72",
     "kills": 0
@@ -947,11 +952,6 @@
   {
     "playerId": "1265805",
     "username": "sheep",
-    "kills": 0
-  },
-  {
-    "playerId": "8779272",
-    "username": "Reverend",
     "kills": 0
   },
   {
