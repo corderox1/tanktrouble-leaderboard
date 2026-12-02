@@ -2,14 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4538,
-    "lastKill": "2026-12-02 16:02:29"
+    "kills": 4744,
+    "lastKill": "2026-12-02 16:58:47"
   },
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 415,
-    "lastKill": "2026-12-02 16:02:29"
+    "kills": 484,
+    "lastKill": "2026-12-02 16:58:47"
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 378,
+    "lastKill": "2026-12-02 16:58:47"
   },
   {
     "playerId": "20666777",
@@ -18,28 +24,22 @@
     "lastKill": "2026-12-02 11:13:52"
   },
   {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 294,
-    "lastKill": "2026-12-02 16:02:29"
-  },
-  {
     "playerId": "22937547",
     "username": "-BigYahu-",
     "kills": 251,
     "lastKill": "2026-12-02 14:08:04"
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 207,
+    "lastKill": "2026-12-02 16:58:47"
+  },
+  {
     "playerId": "22044303",
     "username": "Mthrjth",
     "kills": 201,
     "lastKill": "2026-12-02 10:13:48"
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 194,
-    "lastKill": "2026-12-02 16:02:29"
   },
   {
     "playerId": "22694251",
@@ -60,6 +60,12 @@
     "lastKill": "2026-12-02 13:09:53"
   },
   {
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 152,
+    "lastKill": "2026-12-02 16:58:47"
+  },
+  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 150,
@@ -70,12 +76,6 @@
     "username": "Tankyy",
     "kills": 147,
     "lastKill": "2026-12-02 15:07:19"
-  },
-  {
-    "playerId": "21465536",
-    "username": "Alternator",
-    "kills": 146,
-    "lastKill": "2026-12-02 16:02:29"
   },
   {
     "playerId": "20984454",
@@ -150,10 +150,22 @@
     "lastKill": "2026-12-02 15:07:19"
   },
   {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 46,
+    "lastKill": "2026-12-02 16:58:47"
+  },
+  {
     "playerId": "21700920",
     "username": "seyi-vibez-jr",
     "kills": 45,
     "lastKill": "2026-12-02 13:09:53"
+  },
+  {
+    "playerId": "3990108",
+    "username": "Mandilindors",
+    "kills": 34,
+    "lastKill": "2026-12-02 16:58:47"
   },
   {
     "playerId": "793356",
@@ -178,12 +190,6 @@
     "username": "Master_T-54",
     "kills": 25,
     "lastKill": "2026-12-02 09:18:52"
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
-    "kills": 22,
-    "lastKill": "2026-12-02 16:02:29"
   },
   {
     "playerId": "21839393",
@@ -234,6 +240,12 @@
     "lastKill": "2026-12-02 03:38:27"
   },
   {
+    "playerId": "8502796",
+    "username": "_-YourDestruction-_",
+    "kills": 12,
+    "lastKill": "2026-12-02 16:58:47"
+  },
+  {
     "playerId": "22735235",
     "username": "wo0",
     "kills": 11,
@@ -256,6 +268,12 @@
     "username": "MoodyBlastGargoyle",
     "kills": 5,
     "lastKill": "2026-12-02 14:08:04"
+  },
+  {
+    "playerId": "1145079",
+    "username": "purup",
+    "kills": 2,
+    "lastKill": "2026-12-02 16:58:47"
   },
   {
     "playerId": "20270104",
@@ -284,12 +302,6 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "1145079",
-    "username": "purup",
     "kills": 0,
     "lastKill": null
   },
@@ -398,12 +410,6 @@
   {
     "playerId": "20621274",
     "username": "ttw",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8502796",
-    "username": "_-YourDestruction-_",
     "kills": 0,
     "lastKill": null
   },
@@ -518,12 +524,6 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3990108",
-    "username": "Mandilindors",
     "kills": 0,
     "lastKill": null
   },
