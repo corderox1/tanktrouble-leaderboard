@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 14474
+    "kills": 14531
   },
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 669
+    "kills": 707
   },
   {
     "playerId": "22472796",
@@ -22,7 +22,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 477
+    "kills": 488
   },
   {
     "playerId": "20666777",
@@ -42,7 +42,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 278
+    "kills": 291
   },
   {
     "playerId": "14892840",
@@ -62,7 +62,17 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 166
+    "kills": 174
+  },
+  {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 162
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 159
   },
   {
     "playerId": "22077521",
@@ -70,19 +80,9 @@
     "kills": 159
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 154
-  },
-  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 150
-  },
-  {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 146
   },
   {
     "playerId": "20984454",
@@ -100,24 +100,29 @@
     "kills": 135
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 132
+  },
+  {
     "playerId": "22706369",
     "username": "soso_boy",
-    "kills": 124
+    "kills": 125
   },
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 120
+    "kills": 124
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 117
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 123
   },
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 91
+    "kills": 93
   },
   {
     "playerId": "6776098",
@@ -127,7 +132,7 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 84
+    "kills": 85
   },
   {
     "playerId": "12107881",
@@ -152,16 +157,11 @@
   {
     "playerId": "21465536",
     "username": "Alternator",
-    "kills": 57
+    "kills": 67
   },
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 55
-  },
-  {
-    "playerId": "2885724",
-    "username": "Tankyy",
     "kills": 55
   },
   {
@@ -172,7 +172,7 @@
   {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
-    "kills": 45
+    "kills": 50
   },
   {
     "playerId": "19726920",
@@ -357,6 +357,11 @@
   {
     "playerId": "1145079",
     "username": "purup",
+    "kills": 1
+  },
+  {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
     "kills": 1
   },
   {
@@ -547,11 +552,6 @@
   {
     "playerId": "19068893",
     "username": "YahyatheBest",
-    "kills": 0
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
     "kills": 0
   },
   {
