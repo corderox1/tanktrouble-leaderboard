@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35458635,
-    "kills": 44619266,
-    "deaths": 42146946,
-    "suicides": 9457547,
+    "victories": 35458752,
+    "kills": 44619394,
+    "deaths": 42147066,
+    "suicides": 9457575,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 24663,
-    "kills": 36009,
-    "deaths": 29370,
-    "suicides": 7628,
+    "victories": 24732,
+    "kills": 36122,
+    "deaths": 29442,
+    "suicides": 7645,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3481,10 +3481,10 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "victories": 18498,
-    "kills": 33591,
-    "deaths": 53850,
-    "suicides": 14180,
+    "victories": 18525,
+    "kills": 33634,
+    "deaths": 53904,
+    "suicides": 14192,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 66770,
-    "kills": 141055,
-    "deaths": 100268,
-    "suicides": 31135,
+    "victories": 66773,
+    "kills": 141067,
+    "deaths": 100275,
+    "suicides": 31136,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -7989,7 +7989,7 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "victories": 10735,
+    "victories": 10736,
     "kills": 18358,
     "deaths": 21798,
     "suicides": 6356,
@@ -8030,7 +8030,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1758805968,
-    "lastLogin": 1796194830,
+    "lastLogin": 1796272044,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9010,7 +9010,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1625330278,
-    "lastLogin": 1796246228,
+    "lastLogin": 1796271078,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11125,10 +11125,10 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "victories": 234,
-    "kills": 372,
-    "deaths": 407,
-    "suicides": 90,
+    "victories": 312,
+    "kills": 501,
+    "deaths": 510,
+    "suicides": 111,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11158,7 +11158,7 @@
     "badge": "0",
     "premium": false,
     "rank": 0,
-    "xp": 15420,
+    "xp": 20610,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 9544,
-    "kills": 11926,
-    "deaths": 17151,
-    "suicides": 4842,
+    "victories": 9583,
+    "kills": 11997,
+    "deaths": 17294,
+    "suicides": 4868,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
