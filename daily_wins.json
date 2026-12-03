@@ -1,23 +1,38 @@
 [
   {
+    "playerId": "6148530",
+    "username": "Laika",
+    "kills": 225
+  },
+  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 112
   },
   {
-    "playerId": "6148530",
-    "username": "Laika",
-    "kills": 69
-  },
-  {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 56
+    "kills": 82
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
+    "kills": 58
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 42
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
     "kills": 33
+  },
+  {
+    "playerId": "22053927",
+    "username": "Cozy",
+    "kills": 8
   },
   {
     "playerId": "22780555",
@@ -25,9 +40,9 @@
     "kills": 7
   },
   {
-    "playerId": "22053927",
-    "username": "Cozy",
-    "kills": 3
+    "playerId": "21839393",
+    "username": "notnothing",
+    "kills": 1
   },
   {
     "playerId": "22710399",
@@ -725,11 +740,6 @@
     "kills": 0
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 0
-  },
-  {
     "playerId": "4128764",
     "username": "Bulletio",
     "kills": 0
@@ -870,11 +880,6 @@
     "kills": 0
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 0
-  },
-  {
     "playerId": "21739597",
     "username": "Illuminate",
     "kills": 0
@@ -987,11 +992,6 @@
   {
     "playerId": "22801100",
     "username": "NotInvincible",
-    "kills": 0
-  },
-  {
-    "playerId": "21839393",
-    "username": "notnothing",
     "kills": 0
   },
   {

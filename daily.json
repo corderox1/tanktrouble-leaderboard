@@ -1,27 +1,33 @@
 [
   {
+    "playerId": "6148530",
+    "username": "Laika",
+    "kills": 347,
+    "lastKill": "2026-12-03 02:38:30"
+  },
+  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 131,
     "lastKill": "2026-12-03 01:43:34"
   },
   {
-    "playerId": "6148530",
-    "username": "Laika",
-    "kills": 127,
-    "lastKill": "2026-12-03 01:43:34"
-  },
-  {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 62,
-    "lastKill": "2026-12-03 01:43:34"
+    "kills": 102,
+    "lastKill": "2026-12-03 02:38:30"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 48,
-    "lastKill": "2026-12-03 01:43:34"
+    "kills": 78,
+    "lastKill": "2026-12-03 02:38:30"
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 65,
+    "lastKill": "2026-12-03 02:38:30"
   },
   {
     "playerId": "22780555",
@@ -32,8 +38,20 @@
   {
     "playerId": "22053927",
     "username": "Cozy",
-    "kills": 6,
-    "lastKill": "2026-12-03 01:43:34"
+    "kills": 13,
+    "lastKill": "2026-12-03 02:38:30"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 8,
+    "lastKill": "2026-12-03 02:38:30"
+  },
+  {
+    "playerId": "21839393",
+    "username": "notnothing",
+    "kills": 3,
+    "lastKill": "2026-12-03 02:38:30"
   },
   {
     "playerId": "22044303",
@@ -876,12 +894,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "4128764",
     "username": "Bulletio",
     "kills": 0,
@@ -1050,12 +1062,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "21739597",
     "username": "Illuminate",
     "kills": 0,
@@ -1190,12 +1196,6 @@
   {
     "playerId": "22801100",
     "username": "NotInvincible",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21839393",
-    "username": "notnothing",
     "kills": 0,
     "lastKill": null
   },
