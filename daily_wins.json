@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4380
+    "kills": 4450
   },
   {
     "playerId": "13173087",
@@ -10,13 +10,13 @@
     "kills": 430
   },
   {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 327
-  },
-  {
     "playerId": "8590474",
     "username": "Novocaine",
+    "kills": 403
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
     "kills": 327
   },
   {
@@ -40,6 +40,11 @@
     "kills": 133
   },
   {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 129
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 115
@@ -58,11 +63,6 @@
     "playerId": "22105718",
     "username": "Escape",
     "kills": 106
-  },
-  {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 99
   },
   {
     "playerId": "22044303",
@@ -100,6 +100,11 @@
     "kills": 57
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 54
+  },
+  {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 51
@@ -118,6 +123,11 @@
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 31
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 28
   },
   {
     "playerId": "13773720",
@@ -153,6 +163,11 @@
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
     "kills": 17
+  },
+  {
+    "playerId": "21940268",
+    "username": "nownow",
+    "kills": 15
   },
   {
     "playerId": "22757188",
@@ -985,11 +1000,6 @@
     "kills": 0
   },
   {
-    "playerId": "21940268",
-    "username": "nownow",
-    "kills": 0
-  },
-  {
     "playerId": "10689052",
     "username": "TankDestroyah52",
     "kills": 0
@@ -1145,11 +1155,6 @@
     "kills": 0
   },
   {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 0
-  },
-  {
     "playerId": "22922068",
     "username": "Larper",
     "kills": 0
@@ -1172,6 +1177,26 @@
   {
     "playerId": "22945539",
     "username": "Natty",
+    "kills": 0
+  },
+  {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 0
+  },
+  {
+    "playerId": "3961628",
+    "username": "Mishka",
+    "kills": 0
+  },
+  {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 0
+  },
+  {
+    "playerId": "10008978",
+    "username": "FlappyBetaPhoenix",
     "kills": 0
   }
 ]

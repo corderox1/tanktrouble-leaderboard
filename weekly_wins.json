@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 15664
+    "kills": 15734
   },
   {
     "playerId": "21601349",
@@ -12,7 +12,7 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 735
+    "kills": 811
   },
   {
     "playerId": "13173087",
@@ -45,14 +45,14 @@
     "kills": 382
   },
   {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 257
+  },
+  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 235
-  },
-  {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 227
   },
   {
     "playerId": "1185396",
@@ -165,6 +165,11 @@
     "kills": 55
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 54
+  },
+  {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 53
@@ -205,6 +210,11 @@
     "kills": 37
   },
   {
+    "playerId": "21940268",
+    "username": "nownow",
+    "kills": 35
+  },
+  {
     "playerId": "8502796",
     "username": "_-YourDestruction-_",
     "kills": 34
@@ -235,6 +245,11 @@
     "kills": 31
   },
   {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 28
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 27
@@ -243,11 +258,6 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 21
-  },
-  {
-    "playerId": "21940268",
-    "username": "nownow",
-    "kills": 20
   },
   {
     "playerId": "9184666",
@@ -1145,11 +1155,6 @@
     "kills": 0
   },
   {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 0
-  },
-  {
     "playerId": "22922068",
     "username": "Larper",
     "kills": 0
@@ -1172,6 +1177,26 @@
   {
     "playerId": "22945539",
     "username": "Natty",
+    "kills": 0
+  },
+  {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 0
+  },
+  {
+    "playerId": "3961628",
+    "username": "Mishka",
+    "kills": 0
+  },
+  {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 0
+  },
+  {
+    "playerId": "10008978",
+    "username": "FlappyBetaPhoenix",
     "kills": 0
   }
 ]

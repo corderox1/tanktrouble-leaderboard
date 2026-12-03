@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 332566
+    "kills": 332636
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 12676
+    "kills": 12752
   },
   {
     "playerId": "13173087",
@@ -107,7 +107,7 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "kills": 3062
+    "kills": 3092
   },
   {
     "playerId": "20984454",
@@ -370,6 +370,11 @@
     "kills": 691
   },
   {
+    "playerId": "21940268",
+    "username": "nownow",
+    "kills": 689
+  },
+  {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 682
@@ -378,11 +383,6 @@
     "playerId": "18985660",
     "username": "volodymyr77",
     "kills": 680
-  },
-  {
-    "playerId": "21940268",
-    "username": "nownow",
-    "kills": 674
   },
   {
     "playerId": "4686507",
@@ -705,6 +705,11 @@
     "kills": 55
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 54
+  },
+  {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 53
@@ -758,6 +763,11 @@
     "playerId": "4501113",
     "username": "feed",
     "kills": 29
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 28
   },
   {
     "playerId": "9156179",
@@ -1165,11 +1175,6 @@
     "kills": 0
   },
   {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 0
-  },
-  {
     "playerId": "22922068",
     "username": "Larper",
     "kills": 0
@@ -1192,6 +1197,26 @@
   {
     "playerId": "22945539",
     "username": "Natty",
+    "kills": 0
+  },
+  {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 0
+  },
+  {
+    "playerId": "3961628",
+    "username": "Mishka",
+    "kills": 0
+  },
+  {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 0
+  },
+  {
+    "playerId": "10008978",
+    "username": "FlappyBetaPhoenix",
     "kills": 0
   }
 ]
