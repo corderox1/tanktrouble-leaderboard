@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 10328
+    "kills": 10614
   },
   {
     "playerId": "8590474",
@@ -17,7 +17,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 524
+    "kills": 542
   },
   {
     "playerId": "21601349",
@@ -30,9 +30,19 @@
     "kills": 251
   },
   {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 226
+  },
+  {
     "playerId": "22044303",
     "username": "Mthrjth",
     "kills": 221
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 204
   },
   {
     "playerId": "22472796",
@@ -53,16 +63,6 @@
     "playerId": "22937547",
     "username": "-BigYahu-",
     "kills": 164
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 158
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 155
   },
   {
     "playerId": "21465536",
@@ -125,6 +125,11 @@
     "kills": 93
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 87
+  },
+  {
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 82
@@ -143,11 +148,6 @@
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 63
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 56
   },
   {
     "playerId": "22710399",
@@ -205,6 +205,11 @@
     "kills": 30
   },
   {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 29
+  },
+  {
     "playerId": "21940268",
     "username": "nownow",
     "kills": 20
@@ -250,11 +255,6 @@
     "kills": 11
   },
   {
-    "playerId": "21516705",
-    "username": "AriX",
-    "kills": 10
-  },
-  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 9
@@ -297,6 +297,11 @@
   {
     "playerId": "4142755",
     "username": "-Trippy-",
+    "kills": 2
+  },
+  {
+    "playerId": "22053927",
+    "username": "Cozy",
     "kills": 2
   },
   {
@@ -1137,11 +1142,6 @@
   {
     "playerId": "3447584",
     "username": "Will-Men",
-    "kills": 0
-  },
-  {
-    "playerId": "22053927",
-    "username": "Cozy",
     "kills": 0
   },
   {
