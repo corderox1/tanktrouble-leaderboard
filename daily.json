@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4623,
-    "lastKill": "2026-12-03 13:09:44"
+    "kills": 4955,
+    "lastKill": "2026-12-03 14:08:21"
   },
   {
     "playerId": "22902607",
@@ -24,6 +24,12 @@
     "lastKill": "2026-12-03 10:19:47"
   },
   {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 208,
+    "lastKill": "2026-12-03 14:08:21"
+  },
+  {
     "playerId": "22044303",
     "username": "Mthrjth",
     "kills": 202,
@@ -33,12 +39,6 @@
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 189,
-    "lastKill": "2026-12-03 13:09:44"
-  },
-  {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 183,
     "lastKill": "2026-12-03 13:09:44"
   },
   {
@@ -52,6 +52,18 @@
     "username": "Novocaine",
     "kills": 147,
     "lastKill": "2026-12-03 13:09:44"
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 117,
+    "lastKill": "2026-12-03 14:08:21"
+  },
+  {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 87,
+    "lastKill": "2026-12-03 14:08:21"
   },
   {
     "playerId": "22472796",
@@ -78,10 +90,10 @@
     "lastKill": "2026-12-03 08:23:55"
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 66,
-    "lastKill": "2026-12-03 13:09:44"
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 71,
+    "lastKill": "2026-12-03 14:08:21"
   },
   {
     "playerId": "13773720",
@@ -96,21 +108,9 @@
     "lastKill": "2026-12-03 11:14:59"
   },
   {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 61,
-    "lastKill": "2026-12-03 13:09:44"
-  },
-  {
     "playerId": "20946847",
     "username": "3w0n2",
     "kills": 61,
-    "lastKill": "2026-12-03 12:14:02"
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 50,
     "lastKill": "2026-12-03 12:14:02"
   },
   {
@@ -136,6 +136,12 @@
     "username": "N-A",
     "kills": 43,
     "lastKill": "2026-12-03 10:19:47"
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 33,
+    "lastKill": "2026-12-03 14:08:21"
   },
   {
     "playerId": "22757188",
@@ -204,6 +210,12 @@
     "lastKill": "2026-12-03 02:38:30"
   },
   {
+    "playerId": "1145079",
+    "username": "purup",
+    "kills": 2,
+    "lastKill": "2026-12-03 14:08:21"
+  },
+  {
     "playerId": "8779272",
     "username": "Reverend",
     "kills": 2,
@@ -224,12 +236,6 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "1145079",
-    "username": "purup",
     "kills": 0,
     "lastKill": null
   },
@@ -620,12 +626,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0,
     "lastKill": null
   },
