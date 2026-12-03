@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 19095,
-    "lastKill": "2026-12-02 18:52:54"
+    "kills": 19269,
+    "lastKill": "2026-12-02 19:47:36"
   },
   {
     "playerId": "21601349",
@@ -16,6 +16,12 @@
     "username": "kai-cj7",
     "kills": 1065,
     "lastKill": "2026-12-02 18:52:54"
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 877,
+    "lastKill": "2026-12-02 19:47:36"
   },
   {
     "playerId": "20666777",
@@ -32,14 +38,8 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 763,
-    "lastKill": "2026-12-02 18:52:54"
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 737,
-    "lastKill": "2026-12-02 12:09:29"
+    "kills": 810,
+    "lastKill": "2026-12-02 19:47:36"
   },
   {
     "playerId": "22044303",
@@ -306,16 +306,16 @@
     "lastKill": "2026-11-30 19:18:03"
   },
   {
+    "playerId": "15878197",
+    "username": "kamarov",
+    "kills": 33,
+    "lastKill": "2026-12-02 19:47:36"
+  },
+  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 32,
     "lastKill": "2026-12-02 01:48:56"
-  },
-  {
-    "playerId": "15878197",
-    "username": "kamarov",
-    "kills": 31,
-    "lastKill": "2026-12-02 10:13:48"
   },
   {
     "playerId": "12517909",
@@ -354,10 +354,22 @@
     "lastKill": "2026-12-02 11:13:52"
   },
   {
+    "playerId": "3923647",
+    "username": "slayer",
+    "kills": 15,
+    "lastKill": "2026-12-02 19:47:36"
+  },
+  {
     "playerId": "21516705",
     "username": "AriX",
     "kills": 14,
     "lastKill": "2026-12-02 09:18:52"
+  },
+  {
+    "playerId": "8779272",
+    "username": "Reverend",
+    "kills": 13,
+    "lastKill": "2026-12-02 19:47:36"
   },
   {
     "playerId": "8899024",
@@ -376,12 +388,6 @@
     "username": "ISAH",
     "kills": 12,
     "lastKill": "2026-11-30 06:03:19"
-  },
-  {
-    "playerId": "8779272",
-    "username": "Reverend",
-    "kills": 12,
-    "lastKill": "2026-12-02 12:09:29"
   },
   {
     "playerId": "22047175",
@@ -438,16 +444,16 @@
     "lastKill": "2026-12-01 14:17:12"
   },
   {
+    "playerId": "1051525",
+    "username": "NoonooKJ",
+    "kills": 2,
+    "lastKill": "2026-12-02 19:47:36"
+  },
+  {
     "playerId": "13819102",
     "username": "Sir-Nightmare",
     "kills": 1,
     "lastKill": "2026-12-01 20:08:53"
-  },
-  {
-    "playerId": "1051525",
-    "username": "NoonooKJ",
-    "kills": 1,
-    "lastKill": "2026-12-02 16:02:29"
   },
   {
     "playerId": "3162693",
@@ -590,12 +596,6 @@
   {
     "playerId": "5134622",
     "username": "kaag",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3923647",
-    "username": "slayer",
     "kills": 0,
     "lastKill": null
   },

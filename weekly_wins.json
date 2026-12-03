@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 15313
+    "kills": 15469
   },
   {
     "playerId": "21601349",
@@ -20,6 +20,11 @@
     "kills": 566
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 543
+  },
+  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 502
@@ -30,14 +35,9 @@
     "kills": 472
   },
   {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 420
-  },
-  {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 404
+    "kills": 430
   },
   {
     "playerId": "22044303",
@@ -277,7 +277,7 @@
   {
     "playerId": "15878197",
     "username": "kamarov",
-    "kills": 14
+    "kills": 15
   },
   {
     "playerId": "21839393",
@@ -295,6 +295,16 @@
     "kills": 11
   },
   {
+    "playerId": "3923647",
+    "username": "slayer",
+    "kills": 11
+  },
+  {
+    "playerId": "8779272",
+    "username": "Reverend",
+    "kills": 11
+  },
+  {
     "playerId": "22845692",
     "username": "vincible",
     "kills": 11
@@ -303,11 +313,6 @@
     "playerId": "22651240",
     "username": "WiIlyWonkaBar",
     "kills": 11
-  },
-  {
-    "playerId": "8779272",
-    "username": "Reverend",
-    "kills": 10
   },
   {
     "playerId": "22735235",
@@ -492,11 +497,6 @@
   {
     "playerId": "5134622",
     "username": "kaag",
-    "kills": 0
-  },
-  {
-    "playerId": "3923647",
-    "username": "slayer",
     "kills": 0
   },
   {
