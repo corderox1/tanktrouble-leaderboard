@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 333182
+    "kills": 333251
   },
   {
     "playerId": "8590474",
@@ -22,7 +22,7 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 8503
+    "kills": 8615
   },
   {
     "playerId": "4142755",
@@ -32,7 +32,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 7038
+    "kills": 7071
   },
   {
     "playerId": "22710399",
@@ -340,14 +340,14 @@
     "kills": 899
   },
   {
+    "playerId": "22053927",
+    "username": "Cozy",
+    "kills": 830
+  },
+  {
     "playerId": "18625144",
     "username": "Orc-T72",
     "kills": 828
-  },
-  {
-    "playerId": "22053927",
-    "username": "Cozy",
-    "kills": 827
   },
   {
     "playerId": "21614515",
@@ -505,6 +505,11 @@
     "kills": 261
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 260
+  },
+  {
     "playerId": "21102229",
     "username": "Palestinene",
     "kills": 247
@@ -543,11 +548,6 @@
     "playerId": "22754085",
     "username": "Tuan_AZ_Tank_Gaming_VN",
     "kills": 209
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 204
   },
   {
     "playerId": "22801100",
@@ -817,6 +817,11 @@
   {
     "playerId": "29695",
     "username": "77777",
+    "kills": 7
+  },
+  {
+    "playerId": "22780555",
+    "username": "Stoic",
     "kills": 7
   },
   {
@@ -1187,11 +1192,6 @@
   {
     "playerId": "10653124",
     "username": "SoulPanda",
-    "kills": 0
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
     "kills": 0
   },
   {
