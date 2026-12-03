@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 10185
+    "kills": 10328
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 556
+    "kills": 629
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 481
+    "kills": 524
   },
   {
     "playerId": "21601349",
@@ -55,6 +55,11 @@
     "kills": 164
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 158
+  },
+  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 155
@@ -63,6 +68,11 @@
     "playerId": "21465536",
     "username": "Alternator",
     "kills": 133
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 130
   },
   {
     "playerId": "21673346",
@@ -105,11 +115,6 @@
     "kills": 106
   },
   {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 106
-  },
-  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 99
@@ -117,11 +122,6 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 93
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
     "kills": 93
   },
   {
@@ -145,6 +145,11 @@
     "kills": 63
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 56
+  },
+  {
     "playerId": "22710399",
     "username": "Corderox1",
     "kills": 54
@@ -158,11 +163,6 @@
     "playerId": "20375730",
     "username": "Dangel",
     "kills": 52
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 47
   },
   {
     "playerId": "12222122",
@@ -250,6 +250,11 @@
     "kills": 11
   },
   {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 10
+  },
+  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 9
@@ -268,11 +273,6 @@
     "playerId": "15878197",
     "username": "kamarov",
     "kills": 8
-  },
-  {
-    "playerId": "21516705",
-    "username": "AriX",
-    "kills": 6
   },
   {
     "playerId": "8502796",
@@ -295,13 +295,13 @@
     "kills": 2
   },
   {
-    "playerId": "1145079",
-    "username": "purup",
-    "kills": 1
-  },
-  {
     "playerId": "4142755",
     "username": "-Trippy-",
+    "kills": 2
+  },
+  {
+    "playerId": "1145079",
+    "username": "purup",
     "kills": 1
   },
   {
