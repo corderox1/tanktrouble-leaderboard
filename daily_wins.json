@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2442
+    "kills": 2874
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 236
+    "kills": 243
   },
   {
     "playerId": "14892840",
@@ -17,7 +17,12 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 207
+    "kills": 215
+  },
+  {
+    "playerId": "22044303",
+    "username": "Mthrjth",
+    "kills": 166
   },
   {
     "playerId": "21508277",
@@ -25,24 +30,34 @@
     "kills": 86
   },
   {
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 80
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 61
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 51
   },
   {
+    "playerId": "22651240",
+    "username": "WiIlyWonkaBar",
+    "kills": 51
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
+    "kills": 50
+  },
+  {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 41
-  },
-  {
-    "playerId": "22044303",
-    "username": "Mthrjth",
-    "kills": 40
-  },
-  {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 38
   },
   {
     "playerId": "22042037",
@@ -55,9 +70,9 @@
     "kills": 37
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 33
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 21
   },
   {
     "playerId": "22757188",
@@ -70,6 +85,16 @@
     "kills": 16
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 15
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 14
+  },
+  {
     "playerId": "22706369",
     "username": "soso_boy",
     "kills": 14
@@ -77,6 +102,11 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
+    "kills": 9
+  },
+  {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
     "kills": 9
   },
   {
@@ -90,9 +120,24 @@
     "kills": 8
   },
   {
+    "playerId": "21103294",
+    "username": "FATAI169",
+    "kills": 7
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 7
+  },
+  {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 6
+  },
+  {
+    "playerId": "20270104",
+    "username": "3w0n",
+    "kills": 4
   },
   {
     "playerId": "8502796",
@@ -105,18 +150,8 @@
     "kills": 3
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 2
-  },
-  {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 1
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
     "kills": 1
   },
   {
@@ -230,11 +265,6 @@
     "kills": 0
   },
   {
-    "playerId": "20270104",
-    "username": "3w0n",
-    "kills": 0
-  },
-  {
     "playerId": "8408190",
     "username": "Invader",
     "kills": 0
@@ -287,11 +317,6 @@
   {
     "playerId": "8146384",
     "username": "itachi",
-    "kills": 0
-  },
-  {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
     "kills": 0
   },
   {
@@ -385,11 +410,6 @@
     "kills": 0
   },
   {
-    "playerId": "21103294",
-    "username": "FATAI169",
-    "kills": 0
-  },
-  {
     "playerId": "878689",
     "username": "Gentleman",
     "kills": 0
@@ -407,16 +427,6 @@
   {
     "playerId": "16736853",
     "username": "Saucy",
-    "kills": 0
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 0
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
     "kills": 0
   },
   {
@@ -995,11 +1005,6 @@
     "kills": 0
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 0
-  },
-  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 0
@@ -1072,11 +1077,6 @@
   {
     "playerId": "22688887",
     "username": "WillyWonkaBarBodyguard",
-    "kills": 0
-  },
-  {
-    "playerId": "22651240",
-    "username": "WiIlyWonkaBar",
     "kills": 0
   },
   {
