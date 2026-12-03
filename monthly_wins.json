@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 9803
+    "kills": 9998
   },
   {
     "playerId": "13173087",
@@ -15,6 +15,11 @@
     "kills": 454
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 411
+  },
+  {
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 327
@@ -22,17 +27,12 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 249
+    "kills": 251
   },
   {
     "playerId": "22044303",
     "username": "Mthrjth",
     "kills": 221
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 219
   },
   {
     "playerId": "22472796",
@@ -215,13 +215,13 @@
     "kills": 13
   },
   {
-    "playerId": "20270104",
-    "username": "3w0n",
-    "kills": 11
-  },
-  {
     "playerId": "3923647",
     "username": "slayer",
+    "kills": 12
+  },
+  {
+    "playerId": "20270104",
+    "username": "3w0n",
     "kills": 11
   },
   {
@@ -270,6 +270,11 @@
     "kills": 5
   },
   {
+    "playerId": "8779272",
+    "username": "Reverend",
+    "kills": 3
+  },
+  {
     "playerId": "22042037",
     "username": "N-A",
     "kills": 3
@@ -277,11 +282,6 @@
   {
     "playerId": "19425584",
     "username": "_Eddie_",
-    "kills": 2
-  },
-  {
-    "playerId": "8779272",
-    "username": "Reverend",
     "kills": 2
   },
   {
