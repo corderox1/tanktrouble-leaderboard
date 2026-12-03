@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 12445
+    "kills": 12848
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 657
+    "kills": 678
   },
   {
     "playerId": "8590474",
@@ -22,12 +22,17 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 434
+    "kills": 440
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 338
+    "kills": 368
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 337
   },
   {
     "playerId": "21601349",
@@ -35,14 +40,9 @@
     "kills": 327
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 275
-  },
-  {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 249
+    "kills": 252
   },
   {
     "playerId": "22044303",
@@ -100,19 +100,24 @@
     "kills": 110
   },
   {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 107
-  },
-  {
     "playerId": "22105718",
     "username": "Escape",
+    "kills": 108
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
     "kills": 107
   },
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 107
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 101
   },
   {
     "playerId": "21103294",
@@ -123,11 +128,6 @@
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 93
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 92
   },
   {
     "playerId": "2885724",
@@ -220,6 +220,11 @@
     "kills": 20
   },
   {
+    "playerId": "22042037",
+    "username": "N-A",
+    "kills": 18
+  },
+  {
     "playerId": "21251653",
     "username": "Antikure",
     "kills": 17
@@ -297,11 +302,6 @@
   {
     "playerId": "8779272",
     "username": "Reverend",
-    "kills": 3
-  },
-  {
-    "playerId": "22042037",
-    "username": "N-A",
     "kills": 3
   },
   {
