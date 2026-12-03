@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 347,
-    "lastKill": "2026-12-03 02:38:30"
+    "kills": 598,
+    "lastKill": "2026-12-03 03:33:34"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 213,
+    "lastKill": "2026-12-03 03:33:34"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 131,
     "lastKill": "2026-12-03 01:43:34"
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 102,
-    "lastKill": "2026-12-03 02:38:30"
   },
   {
     "playerId": "20666777",
@@ -36,6 +36,12 @@
     "lastKill": "2026-12-03 01:43:34"
   },
   {
+    "playerId": "22044303",
+    "username": "Mthrjth",
+    "kills": 20,
+    "lastKill": "2026-12-03 03:33:34"
+  },
+  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 13,
@@ -54,10 +60,10 @@
     "lastKill": "2026-12-03 02:38:30"
   },
   {
-    "playerId": "22044303",
-    "username": "Mthrjth",
-    "kills": 3,
-    "lastKill": "2026-12-03 01:43:34"
+    "playerId": "22706369",
+    "username": "soso_boy",
+    "kills": 1,
+    "lastKill": "2026-12-03 03:33:34"
   },
   {
     "playerId": "22710399",
@@ -902,12 +908,6 @@
   {
     "playerId": "1623043",
     "username": "Classic",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22706369",
-    "username": "soso_boy",
     "kills": 0,
     "lastKill": null
   },
