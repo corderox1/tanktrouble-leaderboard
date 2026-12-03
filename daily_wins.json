@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1137
+    "kills": 1483
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 217
+    "kills": 224
   },
   {
     "playerId": "14892840",
@@ -17,7 +17,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 73
+    "kills": 89
   },
   {
     "playerId": "22472796",
@@ -28,6 +28,11 @@
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 33
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 19
   },
   {
     "playerId": "9066291",
@@ -42,7 +47,7 @@
   {
     "playerId": "22706369",
     "username": "soso_boy",
-    "kills": 11
+    "kills": 12
   },
   {
     "playerId": "21956820",
@@ -60,9 +65,24 @@
     "kills": 7
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 2
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 3
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 3
+  },
+  {
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
+    "kills": 1
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 1
   },
   {
     "playerId": "21839393",
@@ -325,11 +345,6 @@
     "kills": 0
   },
   {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 0
-  },
-  {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
     "kills": 0
@@ -432,11 +447,6 @@
   {
     "playerId": "15878197",
     "username": "kamarov",
-    "kills": 0
-  },
-  {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
     "kills": 0
   },
   {
@@ -712,11 +722,6 @@
   {
     "playerId": "1873422",
     "username": "Kerosene",
-    "kills": 0
-  },
-  {
-    "playerId": "22105718",
-    "username": "Escape",
     "kills": 0
   },
   {
@@ -1022,11 +1027,6 @@
   {
     "playerId": "21102229",
     "username": "Palestinene",
-    "kills": 0
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
     "kills": 0
   },
   {
