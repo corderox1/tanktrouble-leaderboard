@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2422
+    "kills": 2635
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 305
+    "kills": 307
   },
   {
     "playerId": "19138057",
@@ -37,6 +37,11 @@
   {
     "playerId": "22706369",
     "username": "soso_boy",
+    "kills": 45
+  },
+  {
+    "playerId": "20984454",
+    "username": "Rlyc4n",
     "kills": 41
   },
   {
@@ -60,6 +65,11 @@
     "kills": 28
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 27
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 20
@@ -80,9 +90,19 @@
     "kills": 15
   },
   {
+    "playerId": "21673346",
+    "username": "KaneKalon",
+    "kills": 15
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 14
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 13
   },
   {
     "playerId": "6776098",
@@ -115,9 +135,9 @@
     "kills": 4
   },
   {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 3
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 1
   },
   {
     "playerId": "3447584",
@@ -407,11 +427,6 @@
   {
     "playerId": "16736853",
     "username": "Saucy",
-    "kills": 0
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
     "kills": 0
   },
   {
@@ -995,11 +1010,6 @@
     "kills": 0
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 0
-  },
-  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 0
@@ -1042,11 +1052,6 @@
   {
     "playerId": "1177269",
     "username": "Redwind",
-    "kills": 0
-  },
-  {
-    "playerId": "21673346",
-    "username": "KaneKalon",
     "kills": 0
   },
   {
@@ -1197,6 +1202,16 @@
   {
     "playerId": "10008978",
     "username": "FlappyBetaPhoenix",
+    "kills": 0
+  },
+  {
+    "playerId": "1899675",
+    "username": "TripleStryke",
+    "kills": 0
+  },
+  {
+    "playerId": "22792785",
+    "username": "Spidertank",
     "kills": 0
   }
 ]

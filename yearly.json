@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 434933,
-    "lastKill": "2026-12-04 09:58:18"
+    "kills": 435186,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 19866,
-    "lastKill": "2026-12-03 19:58:58"
+    "kills": 19883,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "13173087",
@@ -68,8 +68,8 @@
   {
     "playerId": "22706369",
     "username": "soso_boy",
-    "kills": 8262,
-    "lastKill": "2026-12-04 09:58:18"
+    "kills": 8284,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "22716354",
@@ -128,8 +128,8 @@
   {
     "playerId": "20984454",
     "username": "Rlyc4n",
-    "kills": 5907,
-    "lastKill": "2026-12-04 09:58:18"
+    "kills": 5947,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "21465536",
@@ -434,8 +434,8 @@
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 1271,
-    "lastKill": "2026-12-02 14:08:04"
+    "kills": 1286,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "19425584",
@@ -446,8 +446,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1228,
-    "lastKill": "2026-12-04 09:58:18"
+    "kills": 1231,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "10523030",
@@ -940,6 +940,12 @@
     "username": "Catalyst",
     "kills": 47,
     "lastKill": "2026-11-04 01:18:09"
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 47,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "9156179",
@@ -1460,6 +1466,12 @@
   {
     "playerId": "10008978",
     "username": "FlappyBetaPhoenix",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22792785",
+    "username": "Spidertank",
     "kills": 0,
     "lastKill": null
   }

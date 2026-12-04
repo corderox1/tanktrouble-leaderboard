@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 340890
+    "kills": 341103
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 13171
+    "kills": 13184
   },
   {
     "playerId": "13173087",
@@ -87,7 +87,7 @@
   {
     "playerId": "22706369",
     "username": "soso_boy",
-    "kills": 3844
+    "kills": 3848
   },
   {
     "playerId": "22077521",
@@ -112,7 +112,7 @@
   {
     "playerId": "20984454",
     "username": "Rlyc4n",
-    "kills": 2958
+    "kills": 2996
   },
   {
     "playerId": "21452912",
@@ -232,7 +232,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1423
+    "kills": 1425
   },
   {
     "playerId": "8870546",
@@ -362,7 +362,7 @@
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 732
+    "kills": 747
   },
   {
     "playerId": "10502780",
@@ -412,7 +412,7 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 555
+    "kills": 556
   },
   {
     "playerId": "22047175",
@@ -778,6 +778,11 @@
     "playerId": "4501113",
     "username": "feed",
     "kills": 29
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 27
   },
   {
     "playerId": "9156179",
@@ -1217,6 +1222,11 @@
   {
     "playerId": "10008978",
     "username": "FlappyBetaPhoenix",
+    "kills": 0
+  },
+  {
+    "playerId": "22792785",
+    "username": "Spidertank",
     "kills": 0
   }
 ]

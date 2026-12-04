@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3165,
-    "lastKill": "2026-12-04 09:58:18"
+    "kills": 3418,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 413,
-    "lastKill": "2026-12-04 09:58:18"
+    "kills": 416,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "19138057",
@@ -36,6 +36,12 @@
     "lastKill": "2026-12-04 09:58:18"
   },
   {
+    "playerId": "22706369",
+    "username": "soso_boy",
+    "kills": 110,
+    "lastKill": "2026-12-04 10:54:06"
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 99,
@@ -45,12 +51,6 @@
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 97,
-    "lastKill": "2026-12-04 09:58:18"
-  },
-  {
-    "playerId": "22706369",
-    "username": "soso_boy",
-    "kills": 88,
     "lastKill": "2026-12-04 09:58:18"
   },
   {
@@ -64,6 +64,18 @@
     "username": "AriX",
     "kills": 56,
     "lastKill": "2026-12-04 07:08:44"
+  },
+  {
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 52,
+    "lastKill": "2026-12-04 10:54:06"
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 47,
+    "lastKill": "2026-12-04 10:54:06"
   },
   {
     "playerId": "22937547",
@@ -114,22 +126,28 @@
     "lastKill": "2026-12-04 02:33:59"
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 17,
+    "lastKill": "2026-12-04 10:54:06"
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 17,
     "lastKill": "2026-12-04 05:18:33"
   },
   {
+    "playerId": "21673346",
+    "username": "KaneKalon",
+    "kills": 15,
+    "lastKill": "2026-12-04 10:54:06"
+  },
+  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 14,
     "lastKill": "2026-12-04 09:03:12"
-  },
-  {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 12,
-    "lastKill": "2026-12-04 09:58:18"
   },
   {
     "playerId": "3923647",
@@ -500,12 +518,6 @@
   {
     "playerId": "16736853",
     "username": "Saucy",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
     "kills": 0,
     "lastKill": null
   },
@@ -1254,12 +1266,6 @@
     "lastKill": null
   },
   {
-    "playerId": "21673346",
-    "username": "KaneKalon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 0,
@@ -1436,6 +1442,18 @@
   {
     "playerId": "10008978",
     "username": "FlappyBetaPhoenix",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "1899675",
+    "username": "TripleStryke",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22792785",
+    "username": "Spidertank",
     "kills": 0,
     "lastKill": null
   }
