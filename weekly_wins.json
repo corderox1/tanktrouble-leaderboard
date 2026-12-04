@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 20520
+    "kills": 20570
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 1015
+    "kills": 1119
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 1020
   },
   {
     "playerId": "21601349",
@@ -15,24 +20,19 @@
     "kills": 996
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 938
-  },
-  {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 775
   },
   {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 639
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 617
-  },
-  {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 604
   },
   {
     "playerId": "22044303",
@@ -55,14 +55,14 @@
     "kills": 502
   },
   {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 299
+  },
+  {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 298
-  },
-  {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 277
   },
   {
     "playerId": "22105718",
@@ -87,7 +87,7 @@
   {
     "playerId": "21465536",
     "username": "Alternator",
-    "kills": 199
+    "kills": 206
   },
   {
     "playerId": "4381511",
@@ -160,6 +160,11 @@
     "kills": 90
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 84
+  },
+  {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 72
@@ -168,11 +173,6 @@
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 71
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 68
   },
   {
     "playerId": "20375730",
@@ -275,6 +275,11 @@
     "kills": 27
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 26
+  },
+  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 22
@@ -322,7 +327,7 @@
   {
     "playerId": "8779272",
     "username": "Reverend",
-    "kills": 14
+    "kills": 15
   },
   {
     "playerId": "21839393",
@@ -338,11 +343,6 @@
     "playerId": "22845692",
     "username": "vincible",
     "kills": 11
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
-    "kills": 9
   },
   {
     "playerId": "22735235",
