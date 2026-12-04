@@ -2,8 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 7156,
-    "lastKill": "2026-12-03 22:48:33"
+    "kills": 7270,
+    "lastKill": "2026-12-03 23:43:44"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 495,
+    "lastKill": "2026-12-03 23:43:44"
   },
   {
     "playerId": "8590474",
@@ -12,16 +18,10 @@
     "lastKill": "2026-12-03 19:58:58"
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 426,
-    "lastKill": "2026-12-03 22:48:33"
-  },
-  {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 352,
-    "lastKill": "2026-12-03 22:48:33"
+    "kills": 367,
+    "lastKill": "2026-12-03 23:43:44"
   },
   {
     "playerId": "22937547",
@@ -32,8 +32,8 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 268,
-    "lastKill": "2026-12-03 10:19:47"
+    "kills": 287,
+    "lastKill": "2026-12-03 23:43:44"
   },
   {
     "playerId": "21465536",
@@ -76,6 +76,18 @@
     "username": "Rapid",
     "kills": 117,
     "lastKill": "2026-12-03 14:08:21"
+  },
+  {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 90,
+    "lastKill": "2026-12-03 23:43:44"
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 87,
+    "lastKill": "2026-12-03 23:43:44"
   },
   {
     "playerId": "22472796",
@@ -144,12 +156,6 @@
     "lastKill": "2026-12-03 20:53:58"
   },
   {
-    "playerId": "21452912",
-    "username": "x",
-    "kills": 54,
-    "lastKill": "2026-12-03 20:53:58"
-  },
-  {
     "playerId": "21956820",
     "username": "KringeKing",
     "kills": 48,
@@ -168,16 +174,16 @@
     "lastKill": "2026-12-03 11:14:59"
   },
   {
+    "playerId": "3923647",
+    "username": "slayer",
+    "kills": 46,
+    "lastKill": "2026-12-03 23:43:44"
+  },
+  {
     "playerId": "22042037",
     "username": "N-A",
     "kills": 43,
     "lastKill": "2026-12-03 10:19:47"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 35,
-    "lastKill": "2026-12-03 22:48:33"
   },
   {
     "playerId": "9066291",
@@ -500,12 +506,6 @@
   {
     "playerId": "5134622",
     "username": "kaag",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3923647",
-    "username": "slayer",
     "kills": 0,
     "lastKill": null
   },
