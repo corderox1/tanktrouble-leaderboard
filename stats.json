@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35464047,
-    "kills": 44626515,
-    "deaths": 42156242,
-    "suicides": 9459308,
+    "victories": 35464133,
+    "kills": 44626702,
+    "deaths": 42156442,
+    "suicides": 9459356,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 3,
+    "rank": 7,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -1264,11 +1264,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": true,
-    "lastForumPost": 1796267002,
+    "lastForumPost": 1796353611,
     "guest": false,
     "gmLevel": null,
     "created": 1585761105,
-    "lastLogin": 1796266751,
+    "lastLogin": 1796353538,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -4306,7 +4306,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1608419160,
-    "lastLogin": 1795999810,
+    "lastLogin": 1796355019,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,17 +11517,17 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 10564,
-    "kills": 12520,
-    "deaths": 18074,
-    "suicides": 5056,
+    "victories": 10582,
+    "kills": 12555,
+    "deaths": 18105,
+    "suicides": 5065,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
       "type": "image",
-      "rawValue": "0x97946e 166",
-      "numericValue": "0x97946e",
-      "imageValue": "166"
+      "rawValue": "0x6c6b50 165",
+      "numericValue": "0x6c6b50",
+      "imageValue": "165"
     },
     "treadColour": {
       "type": "image",
