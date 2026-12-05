@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 437123,
-    "lastKill": "2026-12-04 17:32:54"
+    "kills": 437310,
+    "lastKill": "2026-12-04 18:27:56"
   },
   {
     "playerId": "8590474",
@@ -84,16 +84,16 @@
     "lastKill": "2026-12-03 22:48:33"
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 7267,
+    "lastKill": "2026-12-04 18:27:56"
+  },
+  {
     "playerId": "10794529",
     "username": "interstellar",
     "kills": 7246,
     "lastKill": "2026-11-08 18:08:19"
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 7215,
-    "lastKill": "2026-12-04 17:32:54"
   },
   {
     "playerId": "20297710",
@@ -714,6 +714,12 @@
     "lastKill": "2026-10-26 08:03:34"
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 272,
+    "lastKill": "2026-12-04 18:27:56"
+  },
+  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 264,
@@ -724,12 +730,6 @@
     "username": "vinus",
     "kills": 262,
     "lastKill": "2026-11-15 14:43:14"
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 240,
-    "lastKill": "2026-12-04 17:32:54"
   },
   {
     "playerId": "22899152",
@@ -958,6 +958,12 @@
     "username": "Tigers786",
     "kills": 36,
     "lastKill": "2026-11-21 04:12:08"
+  },
+  {
+    "playerId": "10653124",
+    "username": "SoulPanda",
+    "kills": 36,
+    "lastKill": "2026-12-04 18:27:56"
   },
   {
     "playerId": "3447584",
@@ -1436,12 +1442,6 @@
   {
     "playerId": "22915824",
     "username": "Perfectionist",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10653124",
-    "username": "SoulPanda",
     "kills": 0,
     "lastKill": null
   },
