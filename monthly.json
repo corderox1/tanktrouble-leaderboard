@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 27205,
-    "lastKill": "2026-12-05 00:14:41"
+    "kills": 27395,
+    "lastKill": "2026-12-05 01:12:57"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 1473,
-    "lastKill": "2026-12-05 00:14:41"
+    "kills": 1478,
+    "lastKill": "2026-12-05 01:12:57"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1368,
-    "lastKill": "2026-12-05 00:14:41"
+    "kills": 1405,
+    "lastKill": "2026-12-05 01:12:57"
   },
   {
     "playerId": "8590474",
@@ -86,8 +86,8 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 446,
-    "lastKill": "2026-12-04 02:33:59"
+    "kills": 462,
+    "lastKill": "2026-12-05 01:12:57"
   },
   {
     "playerId": "4381511",
@@ -132,6 +132,12 @@
     "lastKill": "2026-12-04 22:13:52"
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 304,
+    "lastKill": "2026-12-05 01:12:57"
+  },
+  {
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 289,
@@ -152,8 +158,8 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "kills": 278,
-    "lastKill": "2026-12-04 09:58:18"
+    "kills": 279,
+    "lastKill": "2026-12-05 01:12:57"
   },
   {
     "playerId": "21103294",
@@ -180,22 +186,16 @@
     "lastKill": "2026-12-04 23:13:47"
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 220,
+    "lastKill": "2026-12-05 01:12:57"
+  },
+  {
     "playerId": "3923647",
     "username": "slayer",
     "kills": 213,
     "lastKill": "2026-12-04 23:13:47"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 213,
-    "lastKill": "2026-12-05 00:14:41"
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 213,
-    "lastKill": "2026-12-04 13:43:38"
   },
   {
     "playerId": "21452912",
@@ -436,6 +436,12 @@
     "username": "wo0",
     "kills": 11,
     "lastKill": "2026-12-02 10:13:48"
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 10,
+    "lastKill": "2026-12-05 01:12:57"
   },
   {
     "playerId": "19425584",
@@ -1058,12 +1064,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0,
     "lastKill": null
   },

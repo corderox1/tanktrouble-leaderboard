@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 26759
+    "kills": 26885
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1601
+    "kills": 1615
   },
   {
     "playerId": "21601349",
@@ -112,7 +112,7 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 195
+    "kills": 202
   },
   {
     "playerId": "20269995",
@@ -165,6 +165,16 @@
     "kills": 130
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 130
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 111
+  },
+  {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 110
@@ -183,11 +193,6 @@
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 105
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 102
   },
   {
     "playerId": "12222122",
@@ -222,11 +227,6 @@
   {
     "playerId": "12107881",
     "username": "Jaw",
-    "kills": 71
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
     "kills": 71
   },
   {
@@ -413,6 +413,11 @@
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 5
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 2
   },
   {
     "playerId": "10689052",
@@ -902,11 +907,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0
   },
   {
