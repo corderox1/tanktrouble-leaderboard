@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 28234
+    "kills": 28429
   },
   {
     "playerId": "22902607",
@@ -27,12 +27,12 @@
   {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "kills": 850
+    "kills": 876
   },
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 763
+    "kills": 764
   },
   {
     "playerId": "22472796",
@@ -42,7 +42,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 595
+    "kills": 616
   },
   {
     "playerId": "14892840",
@@ -60,14 +60,19 @@
     "kills": 427
   },
   {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 381
-  },
-  {
     "playerId": "20984454",
     "username": "Rlyc4n",
-    "kills": 334
+    "kills": 406
+  },
+  {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 393
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
+    "kills": 339
   },
   {
     "playerId": "22105718",
@@ -75,14 +80,14 @@
     "kills": 321
   },
   {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 308
-  },
-  {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 304
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 276
   },
   {
     "playerId": "21465536",
@@ -102,7 +107,12 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 237
+    "kills": 245
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 241
   },
   {
     "playerId": "1185396",
@@ -115,19 +125,9 @@
     "kills": 230
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 229
-  },
-  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 224
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 201
   },
   {
     "playerId": "22757188",
@@ -190,6 +190,11 @@
     "kills": 109
   },
   {
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
+    "kills": 107
+  },
+  {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 105
@@ -197,7 +202,7 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 98
+    "kills": 104
   },
   {
     "playerId": "22651240",
@@ -208,11 +213,6 @@
     "playerId": "21956820",
     "username": "KringeKing",
     "kills": 95
-  },
-  {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
-    "kills": 94
   },
   {
     "playerId": "793356",
@@ -413,6 +413,11 @@
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 5
+  },
+  {
+    "playerId": "21797119",
+    "username": "SilentSpaceSergeant",
+    "kills": 2
   },
   {
     "playerId": "1341685",
@@ -642,11 +647,6 @@
   {
     "playerId": "21957440",
     "username": "JAGUNJAGUN",
-    "kills": 0
-  },
-  {
-    "playerId": "21797119",
-    "username": "SilentSpaceSergeant",
     "kills": 0
   },
   {
