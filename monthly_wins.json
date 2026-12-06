@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 25392
+    "kills": 25542
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1859
+    "kills": 1872
   },
   {
     "playerId": "8590474",
@@ -32,7 +32,7 @@
   {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "kills": 787
+    "kills": 794
   },
   {
     "playerId": "21508277",
@@ -42,7 +42,7 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 479
+    "kills": 491
   },
   {
     "playerId": "20984454",
@@ -70,14 +70,14 @@
     "kills": 347
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 306
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 296
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 294
   },
   {
     "playerId": "22472796",
@@ -87,7 +87,7 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 280
+    "kills": 286
   },
   {
     "playerId": "22105718",
@@ -110,13 +110,13 @@
     "kills": 209
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 205
-  },
-  {
     "playerId": "22809750",
     "username": "zRok",
+    "kills": 206
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
     "kills": 205
   },
   {
@@ -137,7 +137,7 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 175
+    "kills": 178
   },
   {
     "playerId": "3923647",
@@ -290,6 +290,11 @@
     "kills": 47
   },
   {
+    "playerId": "3447584",
+    "username": "Will-Men",
+    "kills": 45
+  },
+  {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
     "kills": 44
@@ -327,11 +332,6 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "kills": 30
-  },
-  {
-    "playerId": "3447584",
-    "username": "Will-Men",
     "kills": 30
   },
   {
