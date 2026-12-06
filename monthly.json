@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 35323,
-    "lastKill": "2026-12-06 10:44:28"
+    "kills": 35515,
+    "lastKill": "2026-12-06 11:42:50"
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 2054,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
     "kills": 1971,
     "lastKill": "2026-12-06 09:48:12"
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 1928,
-    "lastKill": "2026-12-06 10:44:28"
   },
   {
     "playerId": "22044303",
@@ -62,14 +62,20 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 874,
-    "lastKill": "2026-12-06 08:48:35"
+    "kills": 940,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "1185396",
     "username": "rhak",
     "kills": 819,
     "lastKill": "2026-12-06 03:53:37"
+  },
+  {
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
+    "kills": 715,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "19138057",
@@ -82,12 +88,6 @@
     "username": "Rlyc4n",
     "kills": 684,
     "lastKill": "2026-12-05 12:33:39"
-  },
-  {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
-    "kills": 659,
-    "lastKill": "2026-12-06 10:44:28"
   },
   {
     "playerId": "22077521",
@@ -120,16 +120,16 @@
     "lastKill": "2026-12-05 13:33:42"
   },
   {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 503,
+    "lastKill": "2026-12-06 11:42:50"
+  },
+  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 500,
     "lastKill": "2026-12-04 13:43:38"
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 452,
-    "lastKill": "2026-12-06 10:44:28"
   },
   {
     "playerId": "22706369",
@@ -170,8 +170,8 @@
   {
     "playerId": "22780555",
     "username": "Stoic",
-    "kills": 328,
-    "lastKill": "2026-12-06 10:44:28"
+    "kills": 331,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "6776098",
@@ -212,14 +212,14 @@
   {
     "playerId": "4201869",
     "username": "dvi9311",
-    "kills": 271,
-    "lastKill": "2026-12-05 23:58:51"
+    "kills": 279,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "20946847",
     "username": "3w0n2",
-    "kills": 245,
-    "lastKill": "2026-12-05 14:28:52"
+    "kills": 251,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "22899152",
@@ -296,14 +296,14 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "kills": 121,
-    "lastKill": "2026-12-06 10:44:28"
+    "kills": 128,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "22056849",
     "username": "Preww",
-    "kills": 118,
-    "lastKill": "2026-12-05 16:24:04"
+    "kills": 123,
+    "lastKill": "2026-12-06 11:42:50"
   },
   {
     "playerId": "4142755",
@@ -462,6 +462,12 @@
     "lastKill": "2026-12-05 23:58:51"
   },
   {
+    "playerId": "17953682",
+    "username": "hohi",
+    "kills": 29,
+    "lastKill": "2026-12-06 11:42:50"
+  },
+  {
     "playerId": "15878197",
     "username": "kamarov",
     "kills": 26,
@@ -486,6 +492,12 @@
     "lastKill": "2026-12-01 17:08:42"
   },
   {
+    "playerId": "8779272",
+    "username": "Reverend",
+    "kills": 16,
+    "lastKill": "2026-12-06 11:42:50"
+  },
+  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 15,
@@ -498,12 +510,6 @@
     "lastKill": "2026-12-04 11:52:59"
   },
   {
-    "playerId": "8779272",
-    "username": "Reverend",
-    "kills": 14,
-    "lastKill": "2026-12-06 10:44:28"
-  },
-  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 10,
@@ -514,12 +520,6 @@
     "username": "_Eddie_",
     "kills": 8,
     "lastKill": "2026-12-02 18:52:54"
-  },
-  {
-    "playerId": "17953682",
-    "username": "hohi",
-    "kills": 8,
-    "lastKill": "2026-12-05 11:38:41"
   },
   {
     "playerId": "20111777",
@@ -1454,6 +1454,24 @@
   {
     "playerId": "1899675",
     "username": "TripleStryke",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "16337341",
+    "username": "Abominable",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "20314510",
+    "username": "Tuan_Quang",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22795586",
+    "username": "S1ow",
     "kills": 0,
     "lastKill": null
   }
