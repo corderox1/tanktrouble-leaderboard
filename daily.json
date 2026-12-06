@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5361,
-    "lastKill": "2026-12-05 21:08:44"
+    "kills": 5557,
+    "lastKill": "2026-12-05 22:07:22"
   },
   {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "kills": 607,
-    "lastKill": "2026-12-05 12:33:39"
+    "kills": 627,
+    "lastKill": "2026-12-05 22:07:22"
   },
   {
     "playerId": "14752951",
@@ -20,8 +20,8 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 456,
-    "lastKill": "2026-12-05 21:08:44"
+    "kills": 483,
+    "lastKill": "2026-12-05 22:07:22"
   },
   {
     "playerId": "21508277",
@@ -34,6 +34,12 @@
     "username": "kai-cj7",
     "kills": 291,
     "lastKill": "2026-12-05 19:12:53"
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 273,
+    "lastKill": "2026-12-05 22:07:22"
   },
   {
     "playerId": "1185396",
@@ -52,12 +58,6 @@
     "username": "dvi9311",
     "kills": 195,
     "lastKill": "2026-12-05 20:09:42"
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 179,
-    "lastKill": "2026-12-05 12:33:39"
   },
   {
     "playerId": "22902607",
@@ -162,6 +162,12 @@
     "lastKill": "2026-12-05 10:42:38"
   },
   {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 62,
+    "lastKill": "2026-12-05 22:07:22"
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 62,
@@ -228,15 +234,15 @@
     "lastKill": "2026-12-05 12:33:39"
   },
   {
+    "playerId": "3660774",
+    "username": "Sc4r",
+    "kills": 32,
+    "lastKill": "2026-12-05 22:07:22"
+  },
+  {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 22,
-    "lastKill": "2026-12-05 17:19:22"
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
-    "kills": 17,
     "lastKill": "2026-12-05 17:19:22"
   },
   {
@@ -440,12 +446,6 @@
   {
     "playerId": "18969891",
     "username": "AlmaMater",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3660774",
-    "username": "Sc4r",
     "kills": 0,
     "lastKill": null
   },
