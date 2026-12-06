@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1992
+    "kills": 2189
+  },
+  {
+    "playerId": "22710399",
+    "username": "Corderox1",
+    "kills": 362
   },
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 281
+    "kills": 318
   },
   {
     "playerId": "14892840",
@@ -18,11 +23,6 @@
     "playerId": "22902607",
     "username": "Dying",
     "kills": 241
-  },
-  {
-    "playerId": "22710399",
-    "username": "Corderox1",
-    "kills": 202
   },
   {
     "playerId": "8590474",
@@ -90,13 +90,13 @@
     "kills": 64
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 57
-  },
-  {
     "playerId": "1185396",
     "username": "rhak",
+    "kills": 63
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
     "kills": 57
   },
   {
@@ -130,14 +130,19 @@
     "kills": 22
   },
   {
+    "playerId": "10689052",
+    "username": "TankDestroyah52",
+    "kills": 19
+  },
+  {
     "playerId": "17953682",
     "username": "hohi",
     "kills": 16
   },
   {
-    "playerId": "10689052",
-    "username": "TankDestroyah52",
-    "kills": 16
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 13
   },
   {
     "playerId": "20666777",
@@ -153,6 +158,16 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 8
+  },
+  {
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 7
+  },
+  {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 7
   },
   {
     "playerId": "21614515",
@@ -177,11 +192,6 @@
   {
     "playerId": "21098942",
     "username": "MoodyBlastGargoyle",
-    "kills": 2
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
     "kills": 2
   },
   {
@@ -262,11 +272,6 @@
   {
     "playerId": "19425584",
     "username": "_Eddie_",
-    "kills": 0
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
     "kills": 0
   },
   {
@@ -447,11 +452,6 @@
   {
     "playerId": "878689",
     "username": "Gentleman",
-    "kills": 0
-  },
-  {
-    "playerId": "21465536",
-    "username": "Alternator",
     "kills": 0
   },
   {
