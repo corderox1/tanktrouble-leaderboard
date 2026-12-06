@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35473348,
-    "kills": 44639220,
-    "deaths": 42172431,
-    "suicides": 9462458,
+    "victories": 35473486,
+    "kills": 44639400,
+    "deaths": 42172615,
+    "suicides": 9462497,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 8,
+    "rank": 37,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -876,7 +876,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1533842940,
-    "lastLogin": 1796510499,
+    "lastLogin": 1796522976,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1268,7 +1268,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1585761105,
-    "lastLogin": 1796445465,
+    "lastLogin": 1796523427,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -2305,9 +2305,9 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "victories": 5278,
-    "kills": 12440,
-    "deaths": 11272,
+    "victories": 5287,
+    "kills": 12441,
+    "deaths": 11281,
     "suicides": 2365,
     "experience": 0,
     "surrenders": 0,
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 25333,
-    "kills": 37023,
-    "deaths": 30024,
-    "suicides": 7795,
+    "victories": 25402,
+    "kills": 37127,
+    "deaths": 30102,
+    "suicides": 7817,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3767,7 +3767,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1647780818,
-    "lastLogin": 1796515586,
+    "lastLogin": 1796525504,
     "banned": false,
     "usernameApproved": true,
     "country": null
