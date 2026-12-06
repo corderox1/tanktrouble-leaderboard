@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 34022,
-    "lastKill": "2026-12-06 03:53:37"
+    "kills": 34135,
+    "lastKill": "2026-12-06 04:53:32"
   },
   {
     "playerId": "8590474",
@@ -44,8 +44,8 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 1121,
-    "lastKill": "2026-12-06 03:53:37"
+    "kills": 1206,
+    "lastKill": "2026-12-06 04:53:32"
   },
   {
     "playerId": "21601349",
@@ -114,6 +114,12 @@
     "lastKill": "2026-12-06 02:53:42"
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 445,
+    "lastKill": "2026-12-06 04:53:32"
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 441,
@@ -130,12 +136,6 @@
     "username": "Tankyy",
     "kills": 406,
     "lastKill": "2026-12-04 17:32:54"
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 399,
-    "lastKill": "2026-12-05 11:38:41"
   },
   {
     "playerId": "22757188",
@@ -322,6 +322,12 @@
     "username": "Etxrnity",
     "kills": 100,
     "lastKill": "2026-12-05 14:28:52"
+  },
+  {
+    "playerId": "19583686",
+    "username": "Raxlyr",
+    "kills": 100,
+    "lastKill": "2026-12-06 04:53:32"
   },
   {
     "playerId": "16736853",
@@ -1130,12 +1136,6 @@
   {
     "playerId": "10251396",
     "username": "vinus",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "19583686",
-    "username": "Raxlyr",
     "kills": 0,
     "lastKill": null
   },
