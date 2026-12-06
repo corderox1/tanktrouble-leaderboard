@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2364
+    "kills": 2521
   },
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 362
+    "kills": 368
   },
   {
     "playerId": "22077521",
@@ -25,6 +25,11 @@
     "kills": 241
   },
   {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 127
+  },
+  {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 125
@@ -33,11 +38,6 @@
     "playerId": "21700920",
     "username": "seyi-vibez-jr",
     "kills": 118
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 116
   },
   {
     "playerId": "14752951",
@@ -110,9 +110,19 @@
     "kills": 47
   },
   {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 46
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 45
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 31
   },
   {
     "playerId": "13773720",
@@ -125,19 +135,9 @@
     "kills": 27
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 25
-  },
-  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 24
-  },
-  {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 23
   },
   {
     "playerId": "19726920",
@@ -160,6 +160,16 @@
     "kills": 16
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 16
+  },
+  {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 12
+  },
+  {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 9
@@ -173,11 +183,6 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 8
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 7
   },
   {
     "playerId": "21465536",
@@ -218,6 +223,11 @@
     "playerId": "15878197",
     "username": "kamarov",
     "kills": 2
+  },
+  {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 1
   },
   {
     "playerId": "1145079",
@@ -282,11 +292,6 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 0
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
     "kills": 0
   },
   {
@@ -557,11 +562,6 @@
   {
     "playerId": "12478286",
     "username": "ANUIQUILATE",
-    "kills": 0
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
     "kills": 0
   },
   {
