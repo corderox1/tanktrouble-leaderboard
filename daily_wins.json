@@ -2,7 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1874
+    "kills": 1992
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 281
   },
   {
     "playerId": "14892840",
@@ -10,14 +15,19 @@
     "kills": 273
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 246
-  },
-  {
     "playerId": "22902607",
     "username": "Dying",
     "kills": 241
+  },
+  {
+    "playerId": "22710399",
+    "username": "Corderox1",
+    "kills": 202
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 125
   },
   {
     "playerId": "21700920",
@@ -28,11 +38,6 @@
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 116
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 111
   },
   {
     "playerId": "14752951",
@@ -48,6 +53,11 @@
     "playerId": "19583686",
     "username": "Raxlyr",
     "kills": 91
+  },
+  {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 90
   },
   {
     "playerId": "22809750",
@@ -90,11 +100,6 @@
     "kills": 57
   },
   {
-    "playerId": "20946847",
-    "username": "3w0n2",
-    "kills": 49
-  },
-  {
     "playerId": "21673346",
     "username": "KaneKalon",
     "kills": 48
@@ -108,11 +113,6 @@
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 45
-  },
-  {
-    "playerId": "22710399",
-    "username": "Corderox1",
-    "kills": 29
   },
   {
     "playerId": "13773720",
@@ -167,7 +167,7 @@
   {
     "playerId": "8779272",
     "username": "Reverend",
-    "kills": 3
+    "kills": 4
   },
   {
     "playerId": "12331664",
