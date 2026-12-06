@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 349757
+    "kills": 349834
   },
   {
     "playerId": "8590474",
@@ -17,7 +17,7 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 10119
+    "kills": 10203
   },
   {
     "playerId": "14892840",
@@ -37,7 +37,7 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 7051
+    "kills": 7065
   },
   {
     "playerId": "17629928",
@@ -82,7 +82,7 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 4084
+    "kills": 4115
   },
   {
     "playerId": "22706369",
@@ -122,7 +122,7 @@
   {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
-    "kills": 2827
+    "kills": 2853
   },
   {
     "playerId": "20269995",
@@ -315,14 +315,14 @@
     "kills": 1032
   },
   {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 1029
+  },
+  {
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 1028
-  },
-  {
-    "playerId": "4201869",
-    "username": "dvi9311",
-    "kills": 1027
   },
   {
     "playerId": "20011985",
@@ -472,7 +472,7 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 369
+    "kills": 387
   },
   {
     "playerId": "3162693",
@@ -517,7 +517,7 @@
   {
     "playerId": "12331664",
     "username": "Reds",
-    "kills": 279
+    "kills": 281
   },
   {
     "playerId": "4653977",
@@ -580,6 +580,11 @@
     "kills": 197
   },
   {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 195
+  },
+  {
     "playerId": "4191643",
     "username": "Etxrnity",
     "kills": 192
@@ -620,11 +625,6 @@
     "kills": 162
   },
   {
-    "playerId": "20946847",
-    "username": "3w0n2",
-    "kills": 149
-  },
-  {
     "playerId": "16874545",
     "username": "RDCGAMER",
     "kills": 148
@@ -632,7 +632,7 @@
   {
     "playerId": "15878197",
     "username": "kamarov",
-    "kills": 147
+    "kills": 148
   },
   {
     "playerId": "18969891",
@@ -1242,6 +1242,11 @@
   {
     "playerId": "22795586",
     "username": "S1ow",
+    "kills": 0
+  },
+  {
+    "playerId": "594011",
+    "username": "herio",
     "kills": 0
   }
 ]
