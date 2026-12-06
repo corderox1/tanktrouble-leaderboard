@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 32975,
-    "lastKill": "2026-12-05 23:03:03"
+    "kills": 33088,
+    "lastKill": "2026-12-05 23:58:51"
   },
   {
     "playerId": "8590474",
@@ -14,8 +14,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1546,
-    "lastKill": "2026-12-05 12:33:39"
+    "kills": 1561,
+    "lastKill": "2026-12-05 23:58:51"
   },
   {
     "playerId": "20666777",
@@ -152,8 +152,8 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 319,
-    "lastKill": "2026-12-05 08:52:20"
+    "kills": 330,
+    "lastKill": "2026-12-05 23:58:51"
   },
   {
     "playerId": "20269995",
@@ -204,6 +204,12 @@
     "lastKill": "2026-12-05 21:08:44"
   },
   {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 271,
+    "lastKill": "2026-12-05 23:58:51"
+  },
+  {
     "playerId": "20946847",
     "username": "3w0n2",
     "kills": 245,
@@ -224,26 +230,20 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 195,
-    "lastKill": "2026-12-05 23:03:03"
+    "kills": 208,
+    "lastKill": "2026-12-05 23:58:51"
   },
   {
-    "playerId": "4201869",
-    "username": "dvi9311",
-    "kills": 195,
-    "lastKill": "2026-12-05 20:09:42"
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 208,
+    "lastKill": "2026-12-05 23:58:51"
   },
   {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 190,
     "lastKill": "2026-12-05 13:33:42"
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
-    "kills": 182,
-    "lastKill": "2026-12-05 07:53:38"
   },
   {
     "playerId": "793356",
@@ -436,6 +436,12 @@
     "username": "Sc4r",
     "kills": 32,
     "lastKill": "2026-12-05 22:07:22"
+  },
+  {
+    "playerId": "22792785",
+    "username": "Spidertank",
+    "kills": 30,
+    "lastKill": "2026-12-05 23:58:51"
   },
   {
     "playerId": "15878197",
@@ -1448,12 +1454,6 @@
   {
     "playerId": "1899675",
     "username": "TripleStryke",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22792785",
-    "username": "Spidertank",
     "kills": 0,
     "lastKill": null
   }
