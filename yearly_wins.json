@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 350481
+    "kills": 350503
   },
   {
     "playerId": "8590474",
@@ -17,7 +17,7 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 10214
+    "kills": 10227
   },
   {
     "playerId": "14892840",
@@ -32,7 +32,7 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 7404
+    "kills": 7409
   },
   {
     "playerId": "20666777",
@@ -132,7 +132,7 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "kills": 2509
+    "kills": 2524
   },
   {
     "playerId": "2574833",
@@ -625,13 +625,13 @@
     "kills": 162
   },
   {
-    "playerId": "16874545",
-    "username": "RDCGAMER",
-    "kills": 148
-  },
-  {
     "playerId": "15878197",
     "username": "kamarov",
+    "kills": 149
+  },
+  {
+    "playerId": "16874545",
+    "username": "RDCGAMER",
     "kills": 148
   },
   {
@@ -705,6 +705,11 @@
     "kills": 73
   },
   {
+    "playerId": "8146384",
+    "username": "itachi",
+    "kills": 70
+  },
+  {
     "playerId": "8779272",
     "username": "Reverend",
     "kills": 70
@@ -733,11 +738,6 @@
     "playerId": "8084329",
     "username": "Cicada3301",
     "kills": 58
-  },
-  {
-    "playerId": "8146384",
-    "username": "itachi",
-    "kills": 57
   },
   {
     "playerId": "22727575",
