@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1608
+    "kills": 1749
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 274
+    "kills": 285
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 226
+    "kills": 232
   },
   {
     "playerId": "22915824",
@@ -25,9 +25,14 @@
     "kills": 74
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 64
+  },
+  {
     "playerId": "3447584",
     "username": "Will-Men",
-    "kills": 59
+    "kills": 61
   },
   {
     "playerId": "22937547",
@@ -55,6 +60,11 @@
     "kills": 32
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 30
+  },
+  {
     "playerId": "13173087",
     "username": "kai-cj7",
     "kills": 30
@@ -65,9 +75,19 @@
     "kills": 27
   },
   {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 21
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 26
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 23
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 22
   },
   {
     "playerId": "19138057",
@@ -80,19 +100,9 @@
     "kills": 16
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 14
-  },
-  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 14
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 12
   },
   {
     "playerId": "22735235",
@@ -102,7 +112,7 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 7
+    "kills": 9
   },
   {
     "playerId": "22757188",
@@ -110,13 +120,13 @@
     "kills": 7
   },
   {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 3
+    "playerId": "21890228",
+    "username": "tsk",
+    "kills": 7
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
     "kills": 3
   },
   {
@@ -142,11 +152,6 @@
   {
     "playerId": "1145079",
     "username": "purup",
-    "kills": 0
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
     "kills": 0
   },
   {
@@ -1142,11 +1147,6 @@
   {
     "playerId": "21317975",
     "username": "NovaCore",
-    "kills": 0
-  },
-  {
-    "playerId": "21890228",
-    "username": "tsk",
     "kills": 0
   },
   {
