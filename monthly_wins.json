@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 31544
+    "kills": 31674
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2991
+    "kills": 3296
   },
   {
     "playerId": "8590474",
@@ -17,7 +17,7 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 1073
+    "kills": 1077
   },
   {
     "playerId": "14892840",
@@ -72,7 +72,7 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 418
+    "kills": 450
   },
   {
     "playerId": "20984454",
@@ -125,13 +125,13 @@
     "kills": 262
   },
   {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
-    "kills": 236
-  },
-  {
     "playerId": "20946847",
     "username": "3w0n2",
+    "kills": 253
+  },
+  {
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
     "kills": 236
   },
   {
@@ -150,14 +150,14 @@
     "kills": 209
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 192
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 191
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 190
   },
   {
     "playerId": "22757188",
@@ -270,6 +270,11 @@
     "kills": 91
   },
   {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 86
+  },
+  {
     "playerId": "20375730",
     "username": "Dangel",
     "kills": 85
@@ -297,7 +302,7 @@
   {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
-    "kills": 69
+    "kills": 70
   },
   {
     "playerId": "3660774",
@@ -450,11 +455,6 @@
     "kills": 9
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 9
-  },
-  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 9
@@ -487,6 +487,11 @@
   {
     "playerId": "13327781",
     "username": "rickgrimes",
+    "kills": 3
+  },
+  {
+    "playerId": "21077567",
+    "username": "Runner",
     "kills": 3
   },
   {
@@ -1077,11 +1082,6 @@
   {
     "playerId": "10513943",
     "username": "GALAXYSNIPER",
-    "kills": 0
-  },
-  {
-    "playerId": "21077567",
-    "username": "Runner",
     "kills": 0
   },
   {

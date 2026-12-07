@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3407,
-    "lastKill": "2026-12-07 13:42:40"
+    "kills": 3617,
+    "lastKill": "2026-12-07 14:43:22"
   },
   {
     "playerId": "14892840",
@@ -66,22 +66,34 @@
     "lastKill": "2026-12-07 10:44:15"
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 104,
+    "lastKill": "2026-12-07 14:43:22"
+  },
+  {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 96,
     "lastKill": "2026-12-07 10:44:15"
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 91,
-    "lastKill": "2026-12-07 11:44:07"
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 93,
+    "lastKill": "2026-12-07 14:43:22"
   },
   {
     "playerId": "3961628",
     "username": "Mishka",
     "kills": 90,
     "lastKill": "2026-12-07 11:44:07"
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 89,
+    "lastKill": "2026-12-07 14:43:22"
   },
   {
     "playerId": "19726920",
@@ -108,12 +120,6 @@
     "lastKill": "2026-12-07 11:44:07"
   },
   {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 79,
-    "lastKill": "2026-12-07 12:43:23"
-  },
-  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 71,
@@ -138,6 +144,18 @@
     "lastKill": "2026-12-07 02:08:59"
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 39,
+    "lastKill": "2026-12-07 14:43:22"
+  },
+  {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 30,
+    "lastKill": "2026-12-07 14:43:22"
+  },
+  {
     "playerId": "22056849",
     "username": "Preww",
     "kills": 28,
@@ -160,12 +178,6 @@
     "username": "Hafiz-Muhammad",
     "kills": 20,
     "lastKill": "2026-12-07 12:43:23"
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 19,
-    "lastKill": "2026-12-07 13:42:40"
   },
   {
     "playerId": "1185396",
@@ -228,6 +240,12 @@
     "lastKill": "2026-12-07 11:44:07"
   },
   {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 5,
+    "lastKill": "2026-12-07 14:43:22"
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 4,
@@ -244,6 +262,24 @@
     "username": "Reverend",
     "kills": 2,
     "lastKill": "2026-12-07 11:44:07"
+  },
+  {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 1,
+    "lastKill": "2026-12-07 14:43:22"
+  },
+  {
+    "playerId": "21797119",
+    "username": "SilentSpaceSergeant",
+    "kills": 1,
+    "lastKill": "2026-12-07 14:43:22"
+  },
+  {
+    "playerId": "21077567",
+    "username": "Runner",
+    "kills": 1,
+    "lastKill": "2026-12-07 14:43:22"
   },
   {
     "playerId": "22710399",
@@ -314,12 +350,6 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
     "kills": 0,
     "lastKill": null
   },
@@ -636,20 +666,8 @@
     "lastKill": null
   },
   {
-    "playerId": "21797119",
-    "username": "SilentSpaceSergeant",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0,
     "lastKill": null
   },
@@ -854,12 +872,6 @@
   {
     "playerId": "17794648",
     "username": "Quser",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
     "kills": 0,
     "lastKill": null
   },
@@ -1188,12 +1200,6 @@
     "lastKill": null
   },
   {
-    "playerId": "21077567",
-    "username": "Runner",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "20869330",
     "username": "-Blackjack-",
     "kills": 0,
@@ -1424,12 +1430,6 @@
   {
     "playerId": "22945539",
     "username": "Natty",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20946847",
-    "username": "3w0n2",
     "kills": 0,
     "lastKill": null
   },

@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 354112
+    "kills": 354242
   },
   {
     "playerId": "8590474",
@@ -17,7 +17,7 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 10333
+    "kills": 10337
   },
   {
     "playerId": "14892840",
@@ -52,7 +52,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 5042
+    "kills": 5119
   },
   {
     "playerId": "22716354",
@@ -65,14 +65,14 @@
     "kills": 4685
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 4489
+  },
+  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 4462
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 4457
   },
   {
     "playerId": "21465536",
@@ -100,6 +100,11 @@
     "kills": 3785
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 3296
+  },
+  {
     "playerId": "20297710",
     "username": "KD419",
     "kills": 3291
@@ -113,11 +118,6 @@
     "playerId": "20984454",
     "username": "Rlyc4n",
     "kills": 3157
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 2991
   },
   {
     "playerId": "21452912",
@@ -352,7 +352,7 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 910
+    "kills": 912
   },
   {
     "playerId": "21673346",
@@ -372,7 +372,7 @@
   {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
-    "kills": 751
+    "kills": 752
   },
   {
     "playerId": "10502780",
@@ -525,6 +525,11 @@
     "kills": 263
   },
   {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 253
+  },
+  {
     "playerId": "21102229",
     "username": "Palestinene",
     "kills": 252
@@ -533,11 +538,6 @@
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 249
-  },
-  {
-    "playerId": "20946847",
-    "username": "3w0n2",
-    "kills": 236
   },
   {
     "playerId": "3447584",
@@ -885,6 +885,11 @@
     "kills": 3
   },
   {
+    "playerId": "21077567",
+    "username": "Runner",
+    "kills": 3
+  },
+  {
     "playerId": "19635407",
     "username": "Mashin",
     "kills": 2
@@ -1167,11 +1172,6 @@
   {
     "playerId": "3810608",
     "username": "Zeus",
-    "kills": 0
-  },
-  {
-    "playerId": "21077567",
-    "username": "Runner",
     "kills": 0
   },
   {
