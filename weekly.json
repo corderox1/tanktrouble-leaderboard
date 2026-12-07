@@ -2,32 +2,38 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1222,
-    "lastKill": "2026-12-07 06:53:43"
+    "kills": 1631,
+    "lastKill": "2026-12-07 07:52:52"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 278,
-    "lastKill": "2026-12-07 06:53:43"
+    "kills": 406,
+    "lastKill": "2026-12-07 07:52:52"
   },
   {
     "playerId": "22915824",
     "username": "Perfectionist",
-    "kills": 266,
-    "lastKill": "2026-12-07 04:02:21"
+    "kills": 281,
+    "lastKill": "2026-12-07 07:52:52"
   },
   {
     "playerId": "22044303",
     "username": "Mthrjth",
-    "kills": 105,
-    "lastKill": "2026-12-07 05:58:01"
+    "kills": 114,
+    "lastKill": "2026-12-07 07:52:52"
   },
   {
     "playerId": "3447584",
     "username": "Will-Men",
-    "kills": 59,
-    "lastKill": "2026-12-07 05:58:01"
+    "kills": 77,
+    "lastKill": "2026-12-07 07:52:52"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 58,
+    "lastKill": "2026-12-07 07:52:52"
   },
   {
     "playerId": "22937547",
@@ -42,16 +48,16 @@
     "lastKill": "2026-12-07 06:53:43"
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 47,
+    "lastKill": "2026-12-07 07:52:52"
+  },
+  {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
     "kills": 42,
     "lastKill": "2026-12-07 02:08:59"
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 28,
-    "lastKill": "2026-12-07 06:53:43"
   },
   {
     "playerId": "13173087",
@@ -60,10 +66,28 @@
     "lastKill": "2026-12-07 06:53:43"
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 24,
+    "lastKill": "2026-12-07 07:52:52"
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 22,
     "lastKill": "2026-12-07 04:58:45"
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 19,
+    "lastKill": "2026-12-07 07:52:52"
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 18,
+    "lastKill": "2026-12-07 07:52:52"
   },
   {
     "playerId": "793356",
@@ -78,12 +102,6 @@
     "lastKill": "2026-12-07 04:58:45"
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 12,
-    "lastKill": "2026-12-07 05:58:01"
-  },
-  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 11,
@@ -94,6 +112,12 @@
     "username": "Hafiz-Muhammad",
     "kills": 6,
     "lastKill": "2026-12-07 04:58:45"
+  },
+  {
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 4,
+    "lastKill": "2026-12-07 07:52:52"
   },
   {
     "playerId": "22710399",
@@ -990,12 +1014,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22744888",
     "username": "fester",
     "kills": 0,
@@ -1218,12 +1236,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0,
@@ -1404,12 +1416,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22780555",
-    "username": "Stoic",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22945539",
     "username": "Natty",
     "kills": 0,
@@ -1442,12 +1448,6 @@
   {
     "playerId": "1899675",
     "username": "TripleStryke",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
     "kills": 0,
     "lastKill": null
   },
