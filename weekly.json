@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6265,
-    "lastKill": "2026-12-08 03:13:23"
+    "kills": 6635,
+    "lastKill": "2026-12-08 04:09:02"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 1149,
-    "lastKill": "2026-12-08 03:13:23"
+    "kills": 1192,
+    "lastKill": "2026-12-08 04:09:02"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 419,
-    "lastKill": "2026-12-08 03:13:23"
+    "kills": 498,
+    "lastKill": "2026-12-08 04:09:02"
   },
   {
     "playerId": "22915824",
@@ -30,16 +30,16 @@
     "lastKill": "2026-12-07 22:22:38"
   },
   {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 216,
-    "lastKill": "2026-12-08 03:13:23"
-  },
-  {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 213,
-    "lastKill": "2026-12-07 12:43:23"
+    "kills": 256,
+    "lastKill": "2026-12-08 04:09:02"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 222,
+    "lastKill": "2026-12-08 04:09:02"
   },
   {
     "playerId": "13173087",
@@ -72,16 +72,16 @@
     "lastKill": "2026-12-07 15:44:06"
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 139,
+    "lastKill": "2026-12-08 04:09:02"
+  },
+  {
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 130,
     "lastKill": "2026-12-07 15:44:06"
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 123,
-    "lastKill": "2026-12-08 03:13:23"
   },
   {
     "playerId": "21508277",
@@ -256,6 +256,12 @@
     "username": "Antiserum",
     "kills": 16,
     "lastKill": "2026-12-07 04:02:21"
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 16,
+    "lastKill": "2026-12-08 04:09:02"
   },
   {
     "playerId": "20984454",
@@ -1406,12 +1412,6 @@
   {
     "playerId": "22727575",
     "username": "Magestic",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
     "kills": 0,
     "lastKill": null
   },
