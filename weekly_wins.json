@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4704
+    "kills": 4889
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2457
+    "kills": 2483
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 442
+    "kills": 532
   },
   {
     "playerId": "13173087",
@@ -50,6 +50,11 @@
     "kills": 120
   },
   {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 99
+  },
+  {
     "playerId": "3961628",
     "username": "Mishka",
     "kills": 94
@@ -58,11 +63,6 @@
     "playerId": "14752951",
     "username": "William14",
     "kills": 88
-  },
-  {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 86
   },
   {
     "playerId": "22809750",
@@ -100,6 +100,11 @@
     "kills": 64
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 61
+  },
+  {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 57
@@ -107,11 +112,6 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 51
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
     "kills": 51
   },
   {
@@ -270,13 +270,13 @@
     "kills": 3
   },
   {
-    "playerId": "1145079",
-    "username": "purup",
-    "kills": 1
-  },
-  {
     "playerId": "20269995",
     "username": "Rapid",
+    "kills": 2
+  },
+  {
+    "playerId": "1145079",
+    "username": "purup",
     "kills": 1
   },
   {
