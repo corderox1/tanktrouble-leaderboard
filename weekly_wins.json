@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4123
+    "kills": 4191
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2352
+    "kills": 2392
   },
   {
     "playerId": "13173087",
@@ -47,7 +47,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 118
+    "kills": 120
   },
   {
     "playerId": "3961628",
@@ -250,6 +250,11 @@
     "kills": 2
   },
   {
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 2
+  },
+  {
     "playerId": "1145079",
     "username": "purup",
     "kills": 1
@@ -267,11 +272,6 @@
   {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
-    "kills": 1
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
     "kills": 1
   },
   {
