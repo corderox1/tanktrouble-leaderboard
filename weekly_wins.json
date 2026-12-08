@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 7084
+    "kills": 7309
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2676
+    "kills": 2691
   },
   {
     "playerId": "14892840",
@@ -55,6 +55,11 @@
     "kills": 140
   },
   {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 127
+  },
+  {
     "playerId": "10794529",
     "username": "interstellar",
     "kills": 123
@@ -80,19 +85,19 @@
     "kills": 94
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 92
-  },
-  {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 85
+    "kills": 87
   },
   {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 82
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 80
   },
   {
     "playerId": "22044303",
@@ -115,14 +120,14 @@
     "kills": 67
   },
   {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 64
-  },
-  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 59
+  },
+  {
+    "playerId": "21251653",
+    "username": "Antikure",
+    "kills": 58
   },
   {
     "playerId": "21508277",
@@ -132,11 +137,6 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 51
-  },
-  {
-    "playerId": "21251653",
-    "username": "Antikure",
     "kills": 51
   },
   {
@@ -155,14 +155,14 @@
     "kills": 45
   },
   {
-    "playerId": "22780555",
-    "username": "Stoic",
+    "playerId": "22472796",
+    "username": "-_zenin_-",
     "kills": 40
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 39
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 40
   },
   {
     "playerId": "20946847",
@@ -193,6 +193,11 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 29
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 28
   },
   {
     "playerId": "22056849",
@@ -260,6 +265,11 @@
     "kills": 8
   },
   {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 7
+  },
+  {
     "playerId": "17149251",
     "username": "SmellMySocks",
     "kills": 7
@@ -268,11 +278,6 @@
     "playerId": "21890228",
     "username": "tsk",
     "kills": 7
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
-    "kills": 6
   },
   {
     "playerId": "12517909",
@@ -303,11 +308,6 @@
     "playerId": "21077567",
     "username": "Runner",
     "kills": 3
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 2
   },
   {
     "playerId": "15878197",
