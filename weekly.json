@@ -2,14 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5530,
-    "lastKill": "2026-12-08 00:18:48"
+    "kills": 5800,
+    "lastKill": "2026-12-08 01:19:00"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 669,
-    "lastKill": "2026-12-08 00:18:48"
+    "kills": 825,
+    "lastKill": "2026-12-08 01:19:00"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 305,
+    "lastKill": "2026-12-08 01:19:00"
   },
   {
     "playerId": "22915824",
@@ -22,12 +28,6 @@
     "username": "Astra",
     "kills": 267,
     "lastKill": "2026-12-07 22:22:38"
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 244,
-    "lastKill": "2026-12-08 00:18:48"
   },
   {
     "playerId": "14752951",
@@ -54,16 +54,16 @@
     "lastKill": "2026-12-07 16:44:03"
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 179,
+    "lastKill": "2026-12-08 01:19:00"
+  },
+  {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 176,
     "lastKill": "2026-12-07 21:24:48"
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 141,
-    "lastKill": "2026-12-08 00:18:48"
   },
   {
     "playerId": "10794529",
@@ -114,6 +114,12 @@
     "lastKill": "2026-12-07 10:44:15"
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 90,
+    "lastKill": "2026-12-08 01:19:00"
+  },
+  {
     "playerId": "3961628",
     "username": "Mishka",
     "kills": 90,
@@ -144,10 +150,22 @@
     "lastKill": "2026-12-07 16:44:03"
   },
   {
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 85,
+    "lastKill": "2026-12-08 01:19:00"
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 83,
     "lastKill": "2026-12-07 11:44:07"
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 78,
+    "lastKill": "2026-12-08 01:19:00"
   },
   {
     "playerId": "19932455",
@@ -159,12 +177,6 @@
     "playerId": "20375730",
     "username": "Dangel",
     "kills": 69,
-    "lastKill": "2026-12-07 17:42:56"
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 64,
     "lastKill": "2026-12-07 17:42:56"
   },
   {
@@ -204,18 +216,6 @@
     "lastKill": "2026-12-07 21:24:48"
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 35,
-    "lastKill": "2026-12-08 00:18:48"
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
-    "kills": 35,
-    "lastKill": "2026-12-08 00:18:48"
-  },
-  {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 28,
@@ -226,6 +226,12 @@
     "username": "Preww",
     "kills": 28,
     "lastKill": "2026-12-07 08:53:10"
+  },
+  {
+    "playerId": "12632496",
+    "username": "Volta123",
+    "kills": 24,
+    "lastKill": "2026-12-08 01:19:00"
   },
   {
     "playerId": "13773720",
@@ -286,12 +292,6 @@
     "username": "Crip",
     "kills": 8,
     "lastKill": "2026-12-07 21:24:48"
-  },
-  {
-    "playerId": "12632496",
-    "username": "Volta123",
-    "kills": 8,
-    "lastKill": "2026-12-08 00:18:48"
   },
   {
     "playerId": "3162693",
