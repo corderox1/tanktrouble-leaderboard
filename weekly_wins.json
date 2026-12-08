@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3838
+    "kills": 4023
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2323
+    "kills": 2352
   },
   {
     "playerId": "13173087",
@@ -45,6 +45,11 @@
     "kills": 123
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 107
+  },
+  {
     "playerId": "3961628",
     "username": "Mishka",
     "kills": 94
@@ -53,11 +58,6 @@
     "playerId": "14752951",
     "username": "William14",
     "kills": 88
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 79
   },
   {
     "playerId": "22044303",
@@ -160,13 +160,13 @@
     "kills": 21
   },
   {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 17
-  },
-  {
     "playerId": "19138057",
     "username": "Supernova-135",
+    "kills": 20
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
     "kills": 17
   },
   {
@@ -262,6 +262,11 @@
   {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
+    "kills": 1
+  },
+  {
+    "playerId": "12517909",
+    "username": "Crip",
     "kills": 1
   },
   {
@@ -597,11 +602,6 @@
   {
     "playerId": "12478286",
     "username": "ANUIQUILATE",
-    "kills": 0
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
     "kills": 0
   },
   {
