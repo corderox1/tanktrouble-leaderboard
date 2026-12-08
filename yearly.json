@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 457441,
-    "lastKill": "2026-12-08 08:58:59"
+    "kills": 457729,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "8590474",
@@ -20,8 +20,8 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 16983,
-    "lastKill": "2026-12-08 07:59:21"
+    "kills": 17080,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "22710399",
@@ -62,8 +62,8 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 9491,
-    "lastKill": "2026-12-07 13:42:40"
+    "kills": 9535,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "22706369",
@@ -224,8 +224,8 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 3246,
-    "lastKill": "2026-12-08 06:04:20"
+    "kills": 3256,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "19932455",
@@ -272,8 +272,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2765,
-    "lastKill": "2026-12-08 08:58:59"
+    "kills": 2807,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "3923647",
@@ -300,16 +300,16 @@
     "lastKill": "2026-12-06 21:17:59"
   },
   {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 2293,
+    "lastKill": "2026-12-08 09:54:24"
+  },
+  {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 2288,
     "lastKill": "2026-12-01 18:09:36"
-  },
-  {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 2274,
-    "lastKill": "2026-12-07 13:42:40"
   },
   {
     "playerId": "8870546",
@@ -362,8 +362,8 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 1913,
-    "lastKill": "2026-12-08 08:58:59"
+    "kills": 1919,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "2885724",
@@ -420,6 +420,12 @@
     "lastKill": "2026-12-02 09:18:52"
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 1542,
+    "lastKill": "2026-12-08 09:54:24"
+  },
+  {
     "playerId": "18625144",
     "username": "Orc-T72",
     "kills": 1515,
@@ -430,12 +436,6 @@
     "username": "citicaca",
     "kills": 1495,
     "lastKill": "2026-11-21 22:53:15"
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 1477,
-    "lastKill": "2026-12-08 08:58:59"
   },
   {
     "playerId": "19068893",
@@ -458,8 +458,8 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 1269,
-    "lastKill": "2026-12-08 08:58:59"
+    "kills": 1300,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "19425584",
@@ -668,8 +668,8 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 402,
-    "lastKill": "2026-12-08 07:04:05"
+    "kills": 403,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "18969891",
@@ -690,16 +690,16 @@
     "lastKill": "2026-12-07 04:02:21"
   },
   {
+    "playerId": "15878197",
+    "username": "kamarov",
+    "kills": 374,
+    "lastKill": "2026-12-08 09:54:24"
+  },
+  {
     "playerId": "19768925",
     "username": "Lil_May",
     "kills": 373,
     "lastKill": "2026-11-05 14:01:45"
-  },
-  {
-    "playerId": "15878197",
-    "username": "kamarov",
-    "kills": 373,
-    "lastKill": "2026-12-08 08:58:59"
   },
   {
     "playerId": "16874545",
@@ -976,6 +976,12 @@
     "username": "feed",
     "kills": 58,
     "lastKill": "2026-09-21 14:33:54"
+  },
+  {
+    "playerId": "10008978",
+    "username": "FlappyBetaPhoenix",
+    "kills": 56,
+    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "1177269",
@@ -1472,12 +1478,6 @@
   {
     "playerId": "402303",
     "username": "domo12",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10008978",
-    "username": "FlappyBetaPhoenix",
     "kills": 0,
     "lastKill": null
   },

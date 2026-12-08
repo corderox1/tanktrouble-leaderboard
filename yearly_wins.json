@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 358092
+    "kills": 358278
   },
   {
     "playerId": "8590474",
@@ -12,7 +12,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 12540
+    "kills": 12636
   },
   {
     "playerId": "21601349",
@@ -55,14 +55,14 @@
     "kills": 5156
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 4786
+  },
+  {
     "playerId": "22716354",
     "username": "Alrighty_",
     "kills": 4775
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 4762
   },
   {
     "playerId": "14617724",
@@ -92,7 +92,7 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 4135
+    "kills": 4154
   },
   {
     "playerId": "22706369",
@@ -182,7 +182,7 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 1922
+    "kills": 1928
   },
   {
     "playerId": "11769746",
@@ -257,7 +257,7 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 1350
+    "kills": 1355
   },
   {
     "playerId": "19173281",
@@ -347,7 +347,7 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 933
+    "kills": 937
   },
   {
     "playerId": "21109495",
@@ -395,14 +395,14 @@
     "kills": 680
   },
   {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 674
+  },
+  {
     "playerId": "4686507",
     "username": "playboi",
     "kills": 670
-  },
-  {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 663
   },
   {
     "playerId": "20843843",
@@ -420,14 +420,14 @@
     "kills": 598
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 564
+  },
+  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 541
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 533
   },
   {
     "playerId": "15931599",
@@ -560,13 +560,13 @@
     "kills": 229
   },
   {
-    "playerId": "20869330",
-    "username": "-Blackjack-",
-    "kills": 228
-  },
-  {
     "playerId": "22899152",
     "username": "Mithrajeeth",
+    "kills": 229
+  },
+  {
+    "playerId": "20869330",
+    "username": "-Blackjack-",
     "kills": 228
   },
   {
@@ -818,6 +818,11 @@
     "playerId": "4501113",
     "username": "feed",
     "kills": 29
+  },
+  {
+    "playerId": "10008978",
+    "username": "FlappyBetaPhoenix",
+    "kills": 24
   },
   {
     "playerId": "9156179",
@@ -1227,11 +1232,6 @@
   {
     "playerId": "402303",
     "username": "domo12",
-    "kills": 0
-  },
-  {
-    "playerId": "10008978",
-    "username": "FlappyBetaPhoenix",
     "kills": 0
   },
   {
