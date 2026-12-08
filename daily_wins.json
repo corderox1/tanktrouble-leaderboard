@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4126
+    "kills": 4285
   },
   {
     "playerId": "22902607",
@@ -50,6 +50,11 @@
     "kills": 99
   },
   {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 92
+  },
+  {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 83
@@ -57,11 +62,6 @@
   {
     "playerId": "21251653",
     "username": "Antikure",
-    "kills": 74
-  },
-  {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
     "kills": 74
   },
   {
@@ -77,17 +77,32 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 50
+    "kills": 66
   },
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 49
+    "kills": 50
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 48
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 47
   },
   {
     "playerId": "12632496",
     "username": "Volta123",
     "kills": 42
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 41
   },
   {
     "playerId": "20269995",
@@ -100,11 +115,6 @@
     "kills": 34
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 34
-  },
-  {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 33
@@ -113,11 +123,6 @@
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 31
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 27
   },
   {
     "playerId": "22694251",
@@ -190,6 +195,11 @@
     "kills": 9
   },
   {
+    "playerId": "19425584",
+    "username": "_Eddie_",
+    "kills": 7
+  },
+  {
     "playerId": "17149251",
     "username": "SmellMySocks",
     "kills": 7
@@ -200,13 +210,13 @@
     "kills": 4
   },
   {
-    "playerId": "19425584",
-    "username": "_Eddie_",
-    "kills": 3
-  },
-  {
     "playerId": "20011985",
     "username": "BroUrDed",
+    "kills": 2
+  },
+  {
+    "playerId": "793356",
+    "username": "Antiserum",
     "kills": 2
   },
   {
@@ -547,11 +557,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0
   },
   {
@@ -1072,11 +1077,6 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 0
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
     "kills": 0
   },
   {

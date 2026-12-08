@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 37446
+    "kills": 37605
   },
   {
     "playerId": "22902607",
@@ -42,12 +42,12 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 812
+    "kills": 819
   },
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 714
+    "kills": 732
   },
   {
     "playerId": "22077521",
@@ -60,6 +60,11 @@
     "kills": 607
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 538
+  },
+  {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 536
@@ -68,11 +73,6 @@
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 493
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 491
   },
   {
     "playerId": "22105718",
@@ -97,7 +97,7 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 427
+    "kills": 428
   },
   {
     "playerId": "21465536",
@@ -170,14 +170,14 @@
     "kills": 209
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 197
+  },
+  {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 191
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 181
   },
   {
     "playerId": "4142755",
@@ -195,9 +195,19 @@
     "kills": 177
   },
   {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 171
+  },
+  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 167
+  },
+  {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 165
   },
   {
     "playerId": "22915824",
@@ -205,19 +215,9 @@
     "kills": 165
   },
   {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 163
-  },
-  {
     "playerId": "3923647",
     "username": "slayer",
     "kills": 156
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 150
   },
   {
     "playerId": "19726920",
@@ -470,6 +470,11 @@
     "kills": 10
   },
   {
+    "playerId": "19425584",
+    "username": "_Eddie_",
+    "kills": 9
+  },
+  {
     "playerId": "8502796",
     "username": "_-YourDestruction-_",
     "kills": 9
@@ -503,11 +508,6 @@
     "playerId": "21890228",
     "username": "tsk",
     "kills": 7
-  },
-  {
-    "playerId": "19425584",
-    "username": "_Eddie_",
-    "kills": 5
   },
   {
     "playerId": "21102229",
