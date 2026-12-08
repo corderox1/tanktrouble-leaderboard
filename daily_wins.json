@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 770
+    "kills": 1193
   },
   {
     "playerId": "14892840",
@@ -12,7 +12,12 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 114
+    "kills": 119
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 90
   },
   {
     "playerId": "1185396",
@@ -20,9 +25,19 @@
     "kills": 46
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 37
+  },
+  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 31
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 26
   },
   {
     "playerId": "22780555",
@@ -30,14 +45,14 @@
     "kills": 26
   },
   {
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 22
+  },
+  {
     "playerId": "14752951",
     "username": "William14",
     "kills": 16
-  },
-  {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 15
   },
   {
     "playerId": "19138057",
@@ -50,18 +65,18 @@
     "kills": 11
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 10
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 8
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 5
   },
   {
     "playerId": "12632496",
     "username": "Volta123",
+    "kills": 4
+  },
+  {
+    "playerId": "22044303",
+    "username": "Mthrjth",
     "kills": 4
   },
   {
@@ -320,11 +335,6 @@
     "kills": 0
   },
   {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 0
-  },
-  {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
     "kills": 0
@@ -402,11 +412,6 @@
   {
     "playerId": "21967085",
     "username": "Studdxr",
-    "kills": 0
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
     "kills": 0
   },
   {
@@ -1152,11 +1157,6 @@
   {
     "playerId": "22727575",
     "username": "Magestic",
-    "kills": 0
-  },
-  {
-    "playerId": "22044303",
-    "username": "Mthrjth",
     "kills": 0
   },
   {
