@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3108,
-    "lastKill": "2026-12-08 09:54:24"
+    "kills": 3463,
+    "lastKill": "2026-12-08 10:53:52"
   },
   {
     "playerId": "14892840",
@@ -14,26 +14,26 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 509,
-    "lastKill": "2026-12-08 09:54:24"
+    "kills": 514,
+    "lastKill": "2026-12-08 10:53:52"
   },
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 264,
-    "lastKill": "2026-12-08 09:54:24"
+    "kills": 313,
+    "lastKill": "2026-12-08 10:53:52"
+  },
+  {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 203,
+    "lastKill": "2026-12-08 10:53:52"
   },
   {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 203,
     "lastKill": "2026-12-08 07:59:21"
-  },
-  {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 175,
-    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "22809750",
@@ -48,10 +48,22 @@
     "lastKill": "2026-12-08 09:54:24"
   },
   {
+    "playerId": "21251653",
+    "username": "Antikure",
+    "kills": 124,
+    "lastKill": "2026-12-08 10:53:52"
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 120,
+    "lastKill": "2026-12-08 10:53:52"
+  },
+  {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 87,
-    "lastKill": "2026-12-08 09:54:24"
+    "kills": 95,
+    "lastKill": "2026-12-08 10:53:52"
   },
   {
     "playerId": "1185396",
@@ -72,6 +84,12 @@
     "lastKill": "2026-12-08 08:58:59"
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 63,
+    "lastKill": "2026-12-08 10:53:52"
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 62,
@@ -84,10 +102,10 @@
     "lastKill": "2026-12-08 07:59:21"
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 56,
-    "lastKill": "2026-12-08 09:54:24"
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 61,
+    "lastKill": "2026-12-08 10:53:52"
   },
   {
     "playerId": "10008978",
@@ -100,12 +118,6 @@
     "username": "Trizz",
     "kills": 51,
     "lastKill": "2026-12-08 07:59:21"
-  },
-  {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 44,
-    "lastKill": "2026-12-08 09:54:24"
   },
   {
     "playerId": "1341685",
@@ -138,16 +150,28 @@
     "lastKill": "2026-12-08 06:04:20"
   },
   {
+    "playerId": "22688887",
+    "username": "WillyWonkaBarBodyguard",
+    "kills": 21,
+    "lastKill": "2026-12-08 10:53:52"
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 20,
+    "lastKill": "2026-12-08 10:53:52"
+  },
+  {
     "playerId": "20984454",
     "username": "Rlyc4n",
     "kills": 19,
     "lastKill": "2026-12-08 05:08:41"
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 19,
-    "lastKill": "2026-12-08 09:54:24"
+    "playerId": "17149251",
+    "username": "SmellMySocks",
+    "kills": 10,
+    "lastKill": "2026-12-08 10:53:52"
   },
   {
     "playerId": "19425584",
@@ -165,12 +189,6 @@
     "playerId": "22735235",
     "username": "wo0",
     "kills": 4,
-    "lastKill": "2026-12-08 07:59:21"
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 3,
     "lastKill": "2026-12-08 07:59:21"
   },
   {
@@ -888,12 +906,6 @@
     "lastKill": null
   },
   {
-    "playerId": "17149251",
-    "username": "SmellMySocks",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "1720586",
     "username": "draculous",
     "kills": 0,
@@ -1058,12 +1070,6 @@
   {
     "playerId": "17629928",
     "username": "Atomic",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21251653",
-    "username": "Antikure",
     "kills": 0,
     "lastKill": null
   },
@@ -1304,12 +1310,6 @@
   {
     "playerId": "9156179",
     "username": "EHS",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22688887",
-    "username": "WillyWonkaBarBodyguard",
     "kills": 0,
     "lastKill": null
   },
