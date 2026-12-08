@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4316
+    "kills": 4442
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2399
+    "kills": 2419
   },
   {
     "playerId": "13173087",
@@ -15,14 +15,14 @@
     "kills": 312
   },
   {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 298
+  },
+  {
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 261
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 242
   },
   {
     "playerId": "22915824",
@@ -65,6 +65,11 @@
     "kills": 86
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 75
+  },
+  {
     "playerId": "22044303",
     "username": "Mthrjth",
     "kills": 74
@@ -90,11 +95,6 @@
     "kills": 69
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 66
-  },
-  {
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 64
@@ -117,7 +117,12 @@
   {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
-    "kills": 43
+    "kills": 46
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 39
   },
   {
     "playerId": "20946847",
@@ -127,11 +132,6 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 37
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
     "kills": 37
   },
   {
@@ -175,6 +175,11 @@
     "kills": 17
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 17
+  },
+  {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 16
@@ -182,6 +187,11 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
+    "kills": 14
+  },
+  {
+    "playerId": "22780555",
+    "username": "Stoic",
     "kills": 14
   },
   {
@@ -197,6 +207,11 @@
   {
     "playerId": "22735235",
     "username": "wo0",
+    "kills": 10
+  },
+  {
+    "playerId": "21673346",
+    "username": "KaneKalon",
     "kills": 10
   },
   {
@@ -230,6 +245,11 @@
     "kills": 5
   },
   {
+    "playerId": "12632496",
+    "username": "Volta123",
+    "kills": 3
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 3
@@ -243,16 +263,6 @@
     "playerId": "21077567",
     "username": "Runner",
     "kills": 3
-  },
-  {
-    "playerId": "21673346",
-    "username": "KaneKalon",
-    "kills": 2
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
-    "kills": 2
   },
   {
     "playerId": "1145079",
@@ -800,11 +810,6 @@
     "kills": 0
   },
   {
-    "playerId": "12632496",
-    "username": "Volta123",
-    "kills": 0
-  },
-  {
     "playerId": "29725",
     "username": "5am",
     "kills": 0
@@ -832,11 +837,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0
   },
   {
