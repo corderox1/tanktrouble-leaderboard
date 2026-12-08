@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 34513
+    "kills": 34611
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 4663
+    "kills": 4704
   },
   {
     "playerId": "8590474",
@@ -55,14 +55,19 @@
     "kills": 604
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 524
+  },
+  {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 491
   },
   {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 491
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 489
   },
   {
     "playerId": "22694251",
@@ -75,23 +80,18 @@
     "kills": 458
   },
   {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 451
-  },
-  {
     "playerId": "20984454",
     "username": "Rlyc4n",
     "kills": 436
   },
   {
-    "playerId": "21465536",
-    "username": "Alternator",
-    "kills": 425
-  },
-  {
     "playerId": "22809750",
     "username": "zRok",
+    "kills": 430
+  },
+  {
+    "playerId": "21465536",
+    "username": "Alternator",
     "kills": 425
   },
   {
@@ -147,7 +147,7 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 220
+    "kills": 223
   },
   {
     "playerId": "2885724",
@@ -160,14 +160,14 @@
     "kills": 209
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 206
+  },
+  {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 192
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 190
   },
   {
     "playerId": "4142755",
@@ -187,7 +187,7 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 168
+    "kills": 177
   },
   {
     "playerId": "14617724",
@@ -430,6 +430,11 @@
     "kills": 17
   },
   {
+    "playerId": "20111777",
+    "username": "Trizz",
+    "kills": 14
+  },
+  {
     "playerId": "20621274",
     "username": "ttw",
     "kills": 13
@@ -463,11 +468,6 @@
     "playerId": "9184666",
     "username": "-I-",
     "kills": 9
-  },
-  {
-    "playerId": "20111777",
-    "username": "Trizz",
-    "kills": 8
   },
   {
     "playerId": "3162693",
