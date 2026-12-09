@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3146,
-    "lastKill": "2026-12-09 11:04:07"
+    "kills": 3393,
+    "lastKill": "2026-12-09 12:03:24"
   },
   {
     "playerId": "22899152",
@@ -44,8 +44,20 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 90,
-    "lastKill": "2026-12-09 11:04:07"
+    "kills": 100,
+    "lastKill": "2026-12-09 12:03:24"
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 85,
+    "lastKill": "2026-12-09 12:03:24"
+  },
+  {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 79,
+    "lastKill": "2026-12-09 12:03:24"
   },
   {
     "playerId": "19726920",
@@ -78,10 +90,10 @@
     "lastKill": "2026-12-09 11:04:07"
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
+    "playerId": "4126899",
+    "username": "Tankerous",
     "kills": 40,
-    "lastKill": "2026-12-09 11:04:07"
+    "lastKill": "2026-12-09 12:03:24"
   },
   {
     "playerId": "21508277",
@@ -93,12 +105,6 @@
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 28,
-    "lastKill": "2026-12-09 11:04:07"
-  },
-  {
-    "playerId": "4126899",
-    "username": "Tankerous",
-    "kills": 24,
     "lastKill": "2026-12-09 11:04:07"
   },
   {
@@ -118,6 +124,12 @@
     "username": "The_Mayank",
     "kills": 18,
     "lastKill": "2026-12-09 02:23:19"
+  },
+  {
+    "playerId": "19583686",
+    "username": "Raxlyr",
+    "kills": 15,
+    "lastKill": "2026-12-09 12:03:24"
   },
   {
     "playerId": "21178768",
@@ -900,12 +912,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "18625144",
     "username": "Orc-T72",
     "kills": 0,
@@ -998,12 +1004,6 @@
   {
     "playerId": "10251396",
     "username": "vinus",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "19583686",
-    "username": "Raxlyr",
     "kills": 0,
     "lastKill": null
   },

@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2689
+    "kills": 2932
   },
   {
     "playerId": "22899152",
@@ -12,7 +12,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 184
+    "kills": 249
   },
   {
     "playerId": "14892840",
@@ -20,14 +20,14 @@
     "kills": 110
   },
   {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 58
+  },
+  {
     "playerId": "19138057",
     "username": "Supernova-135",
     "kills": 56
-  },
-  {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 53
   },
   {
     "playerId": "14752951",
@@ -45,6 +45,11 @@
     "kills": 47
   },
   {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 42
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 33
@@ -60,9 +65,19 @@
     "kills": 29
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 28
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 21
+  },
+  {
+    "playerId": "4126899",
+    "username": "Tankerous",
+    "kills": 18
   },
   {
     "playerId": "21103294",
@@ -85,14 +100,9 @@
     "kills": 12
   },
   {
-    "playerId": "4126899",
-    "username": "Tankerous",
+    "playerId": "19583686",
+    "username": "Raxlyr",
     "kills": 11
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 10
   },
   {
     "playerId": "22780555",
@@ -750,11 +760,6 @@
     "kills": 0
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 0
-  },
-  {
     "playerId": "18625144",
     "username": "Orc-T72",
     "kills": 0
@@ -832,11 +837,6 @@
   {
     "playerId": "10251396",
     "username": "vinus",
-    "kills": 0
-  },
-  {
-    "playerId": "19583686",
-    "username": "Raxlyr",
     "kills": 0
   },
   {
