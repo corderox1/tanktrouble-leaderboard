@@ -21,14 +21,14 @@
       "imageValue": "43"
     },
     "baseColour": {
-      "type": "numeric",
-      "rawValue": "0x760000",
-      "numericValue": "0x760000",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0x5fa5d1 163",
+      "numericValue": "0x5fa5d1",
+      "imageValue": "163"
     },
-    "turretAccessory": "20",
+    "turretAccessory": "161",
     "barrelAccessory": "107",
-    "frontAccessory": "34",
+    "frontAccessory": "107",
     "backAccessory": "43",
     "treadAccessory": "0",
     "backgroundAccessory": "0",
@@ -39,7 +39,7 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1796766025,
+    "lastForumPost": 1796791879,
     "guest": false,
     "gmLevel": null,
     "created": 1788876266,
@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35487110,
-    "kills": 44656607,
-    "deaths": 42194120,
-    "suicides": 9466664,
+    "victories": 35487315,
+    "kills": 44656885,
+    "deaths": 42194609,
+    "suicides": 9466750,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -149,31 +149,31 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 142051,
-    "kills": 196375,
-    "deaths": 193717,
-    "suicides": 49461,
+    "victories": 142173,
+    "kills": 196497,
+    "deaths": 193769,
+    "suicides": 49471,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "image",
-      "rawValue": "0x333333 42",
-      "numericValue": "0x333333",
-      "imageValue": "42"
+      "type": "numeric",
+      "rawValue": "0x010243",
+      "numericValue": "0x010243",
+      "imageValue": ""
     },
     "treadColour": {
-      "type": "image",
-      "rawValue": "0x333333 42",
-      "numericValue": "0x333333",
-      "imageValue": "42"
+      "type": "numeric",
+      "rawValue": "0x010243",
+      "numericValue": "0x010243",
+      "imageValue": ""
     },
     "baseColour": {
-      "type": "image",
-      "rawValue": "0x333333 42",
-      "numericValue": "0x333333",
-      "imageValue": "42"
+      "type": "numeric",
+      "rawValue": "0x010243",
+      "numericValue": "0x010243",
+      "imageValue": ""
     },
-    "turretAccessory": "33",
+    "turretAccessory": "76",
     "barrelAccessory": "102",
     "frontAccessory": "162",
     "backAccessory": "22",
@@ -4363,10 +4363,10 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 33281,
-    "kills": 50180,
-    "deaths": 60870,
-    "suicides": 16004,
+    "victories": 33294,
+    "kills": 50202,
+    "deaths": 60880,
+    "suicides": 16006,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4404,7 +4404,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1620859696,
-    "lastLogin": 1796783206,
+    "lastLogin": 1796793226,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9753,10 +9753,10 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "victories": 2504,
-    "kills": 4693,
-    "deaths": 4853,
-    "suicides": 1308,
+    "victories": 2545,
+    "kills": 4735,
+    "deaths": 4875,
+    "suicides": 1315,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9786,7 +9786,7 @@
     "badge": "0",
     "premium": false,
     "rank": 30,
-    "xp": 178230,
+    "xp": 180700,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -9794,7 +9794,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1792070136,
-    "lastLogin": 1796730025,
+    "lastLogin": 1796793214,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9941,7 +9941,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1771181198,
-    "lastLogin": 1796709350,
+    "lastLogin": 1796793995,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9986,11 +9986,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1796710910,
+    "lastForumPost": 1796794055,
     "guest": false,
     "gmLevel": null,
     "created": 1749562476,
-    "lastLogin": 1796710558,
+    "lastLogin": 1796792064,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10047,10 +10047,10 @@
   {
     "playerId": "4201869",
     "username": "dvi9311",
-    "victories": 50890,
-    "kills": 72773,
-    "deaths": 63340,
-    "suicides": 20248,
+    "victories": 50895,
+    "kills": 72782,
+    "deaths": 63349,
+    "suicides": 20252,
     "experience": 4775,
     "surrenders": 0,
     "turretColour": {
@@ -11019,7 +11019,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781623317,
-    "lastLogin": 1796725599,
+    "lastLogin": 1796792752,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11125,10 +11125,10 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "victories": 525,
-    "kills": 897,
-    "deaths": 606,
-    "suicides": 141,
+    "victories": 608,
+    "kills": 1055,
+    "deaths": 629,
+    "suicides": 147,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11157,8 +11157,8 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 1392,
-    "xp": 35620,
+    "rank": 1531,
+    "xp": 41350,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -11166,7 +11166,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794452102,
-    "lastLogin": 1796788703,
+    "lastLogin": 1796793090,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11215,7 +11215,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781271885,
-    "lastLogin": 1796725612,
+    "lastLogin": 1796792780,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 14921,
-    "kills": 14767,
-    "deaths": 21770,
-    "suicides": 5952,
+    "victories": 14932,
+    "kills": 14795,
+    "deaths": 21835,
+    "suicides": 5962,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
