@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 50736,
-    "lastKill": "2026-12-09 02:23:19"
+    "kills": 50959,
+    "lastKill": "2026-12-09 03:22:51"
   },
   {
     "playerId": "14892840",
@@ -14,8 +14,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2940,
-    "lastKill": "2026-12-08 23:29:10"
+    "kills": 2992,
+    "lastKill": "2026-12-09 03:22:51"
   },
   {
     "playerId": "8590474",
@@ -80,8 +80,8 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 992,
-    "lastKill": "2026-12-09 02:23:19"
+    "kills": 1009,
+    "lastKill": "2026-12-09 03:22:51"
   },
   {
     "playerId": "22809750",
@@ -252,6 +252,12 @@
     "lastKill": "2026-12-05 21:08:44"
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 282,
+    "lastKill": "2026-12-09 03:22:51"
+  },
+  {
     "playerId": "20375730",
     "username": "Dangel",
     "kills": 279,
@@ -262,12 +268,6 @@
     "username": "The_Mayank",
     "kills": 275,
     "lastKill": "2026-12-09 02:23:19"
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 271,
-    "lastKill": "2026-12-07 10:44:15"
   },
   {
     "playerId": "10794529",
@@ -598,6 +598,12 @@
     "username": "tsk",
     "kills": 13,
     "lastKill": "2026-12-07 09:49:01"
+  },
+  {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 11,
+    "lastKill": "2026-12-09 03:22:51"
   },
   {
     "playerId": "17149251",
@@ -1448,12 +1454,6 @@
   {
     "playerId": "22945539",
     "username": "Natty",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "402303",
-    "username": "domo12",
     "kills": 0,
     "lastKill": null
   },

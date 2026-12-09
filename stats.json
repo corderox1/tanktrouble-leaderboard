@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35487966,
-    "kills": 44657570,
-    "deaths": 42195313,
-    "suicides": 9466888,
+    "victories": 35488196,
+    "kills": 44657793,
+    "deaths": 42195597,
+    "suicides": 9466940,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 7,
+    "rank": 12,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -9312,10 +9312,10 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "victories": 13863,
-    "kills": 24746,
-    "deaths": 27139,
-    "suicides": 7844,
+    "victories": 13866,
+    "kills": 24757,
+    "deaths": 27149,
+    "suicides": 7850,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9353,7 +9353,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1722406568,
-    "lastLogin": 1796726504,
+    "lastLogin": 1796807768,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10333,7 +10333,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1786718811,
-    "lastLogin": 1796726515,
+    "lastLogin": 1796806110,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11125,10 +11125,10 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "victories": 699,
-    "kills": 1302,
-    "deaths": 643,
-    "suicides": 154,
+    "victories": 713,
+    "kills": 1319,
+    "deaths": 654,
+    "suicides": 155,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11158,7 +11158,7 @@
     "badge": "0",
     "premium": false,
     "rank": 1578,
-    "xp": 49870,
+    "xp": 50740,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 14932,
-    "kills": 14795,
-    "deaths": 21835,
-    "suicides": 5962,
+    "victories": 14951,
+    "kills": 14847,
+    "deaths": 21891,
+    "suicides": 5972,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11541,7 +11541,7 @@
       "numericValue": "0xbcd4d6",
       "imageValue": "164"
     },
-    "turretAccessory": "22",
+    "turretAccessory": "161",
     "barrelAccessory": "107",
     "frontAccessory": "107",
     "backAccessory": "12",
@@ -11558,7 +11558,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794555582,
-    "lastLogin": 1796725420,
+    "lastLogin": 1796804851,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11664,10 +11664,10 @@
   {
     "playerId": "402303",
     "username": "domo12",
-    "victories": 21508,
-    "kills": 26048,
-    "deaths": 26527,
-    "suicides": 5773,
+    "victories": 21514,
+    "kills": 26059,
+    "deaths": 26541,
+    "suicides": 5776,
     "experience": 35094,
     "surrenders": 0,
     "turretColour": {
@@ -11705,7 +11705,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1427891183,
-    "lastLogin": 1796253946,
+    "lastLogin": 1796805044,
     "banned": false,
     "usernameApproved": true,
     "country": "SK"
