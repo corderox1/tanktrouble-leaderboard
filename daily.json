@@ -2,20 +2,26 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 837,
-    "lastKill": "2026-12-09 04:18:44"
+    "kills": 1209,
+    "lastKill": "2026-12-09 05:14:03"
   },
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 264,
-    "lastKill": "2026-12-09 03:22:51"
+    "kills": 452,
+    "lastKill": "2026-12-09 05:14:03"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 90,
+    "lastKill": "2026-12-09 05:14:03"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 72,
-    "lastKill": "2026-12-09 04:18:44"
+    "kills": 86,
+    "lastKill": "2026-12-09 05:14:03"
   },
   {
     "playerId": "19726920",
@@ -24,10 +30,10 @@
     "lastKill": "2026-12-09 04:18:44"
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 68,
-    "lastKill": "2026-12-09 04:18:44"
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 46,
+    "lastKill": "2026-12-09 05:14:03"
   },
   {
     "playerId": "9066291",
@@ -40,6 +46,12 @@
     "username": "domo12",
     "kills": 11,
     "lastKill": "2026-12-09 03:22:51"
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 7,
+    "lastKill": "2026-12-09 05:14:03"
   },
   {
     "playerId": "16874545",
@@ -1260,12 +1272,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22845692",
     "username": "vincible",
     "kills": 0,
@@ -1442,12 +1448,6 @@
   {
     "playerId": "1899675",
     "username": "TripleStryke",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
     "kills": 0,
     "lastKill": null
   },
