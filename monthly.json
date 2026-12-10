@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 56892,
-    "lastKill": "2026-12-10 03:23:58"
+    "kills": 57188,
+    "lastKill": "2026-12-10 04:23:47"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 3642,
-    "lastKill": "2026-12-10 03:23:58"
+    "kills": 3702,
+    "lastKill": "2026-12-10 04:23:47"
   },
   {
     "playerId": "14892840",
@@ -122,8 +122,8 @@
   {
     "playerId": "20984454",
     "username": "Rlyc4n",
-    "kills": 725,
-    "lastKill": "2026-12-09 09:04:17"
+    "kills": 729,
+    "lastKill": "2026-12-10 04:23:47"
   },
   {
     "playerId": "21700920",
@@ -254,8 +254,8 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "kills": 288,
-    "lastKill": "2026-12-10 00:32:53"
+    "kills": 294,
+    "lastKill": "2026-12-10 04:23:47"
   },
   {
     "playerId": "22915824",
@@ -468,6 +468,12 @@
     "lastKill": "2026-12-08 07:59:21"
   },
   {
+    "playerId": "22845692",
+    "username": "vincible",
+    "kills": 79,
+    "lastKill": "2026-12-10 04:23:47"
+  },
+  {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 77,
@@ -552,16 +558,16 @@
     "lastKill": "2026-12-06 11:42:50"
   },
   {
+    "playerId": "8084329",
+    "username": "Cicada3301",
+    "kills": 28,
+    "lastKill": "2026-12-10 04:23:47"
+  },
+  {
     "playerId": "8870546",
     "username": "Bleed",
     "kills": 27,
     "lastKill": "2026-12-06 20:18:42"
-  },
-  {
-    "playerId": "22845692",
-    "username": "vincible",
-    "kills": 26,
-    "lastKill": "2026-12-02 03:38:27"
   },
   {
     "playerId": "8502796",
@@ -576,6 +582,12 @@
     "lastKill": "2026-12-09 20:48:19"
   },
   {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 22,
+    "lastKill": "2026-12-10 04:23:47"
+  },
+  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 21,
@@ -586,12 +598,6 @@
     "username": "WillyWonkaBarBodyguard",
     "kills": 21,
     "lastKill": "2026-12-08 10:53:52"
-  },
-  {
-    "playerId": "402303",
-    "username": "domo12",
-    "kills": 21,
-    "lastKill": "2026-12-10 03:23:58"
   },
   {
     "playerId": "22053927",
@@ -1160,12 +1166,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8084329",
-    "username": "Cicada3301",
     "kills": 0,
     "lastKill": null
   },

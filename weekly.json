@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 19186,
-    "lastKill": "2026-12-10 03:23:58"
+    "kills": 19482,
+    "lastKill": "2026-12-10 04:23:47"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 1648,
+    "lastKill": "2026-12-10 04:23:47"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 1619,
     "lastKill": "2026-12-10 00:32:53"
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 1588,
-    "lastKill": "2026-12-10 03:23:58"
   },
   {
     "playerId": "22899152",
@@ -282,6 +282,12 @@
     "lastKill": "2026-12-09 20:48:19"
   },
   {
+    "playerId": "22845692",
+    "username": "vincible",
+    "kills": 53,
+    "lastKill": "2026-12-10 04:23:47"
+  },
+  {
     "playerId": "22056849",
     "username": "Preww",
     "kills": 50,
@@ -298,6 +304,12 @@
     "username": "Jaw",
     "kills": 48,
     "lastKill": "2026-12-08 19:34:08"
+  },
+  {
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 45,
+    "lastKill": "2026-12-10 04:23:47"
   },
   {
     "playerId": "20011985",
@@ -324,16 +336,16 @@
     "lastKill": "2026-12-09 15:04:23"
   },
   {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
-    "kills": 41,
-    "lastKill": "2026-12-09 09:04:17"
-  },
-  {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
     "kills": 36,
     "lastKill": "2026-12-07 17:42:56"
+  },
+  {
+    "playerId": "8084329",
+    "username": "Cicada3301",
+    "kills": 28,
+    "lastKill": "2026-12-10 04:23:47"
   },
   {
     "playerId": "15878197",
@@ -348,16 +360,16 @@
     "lastKill": "2026-12-08 23:29:10"
   },
   {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 22,
+    "lastKill": "2026-12-10 04:23:47"
+  },
+  {
     "playerId": "22688887",
     "username": "WillyWonkaBarBodyguard",
     "kills": 21,
     "lastKill": "2026-12-08 10:53:52"
-  },
-  {
-    "playerId": "402303",
-    "username": "domo12",
-    "kills": 21,
-    "lastKill": "2026-12-10 03:23:58"
   },
   {
     "playerId": "13773720",
@@ -390,6 +402,12 @@
     "lastKill": "2026-12-07 09:49:01"
   },
   {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 12,
+    "lastKill": "2026-12-10 04:23:47"
+  },
+  {
     "playerId": "22042037",
     "username": "N-A",
     "kills": 12,
@@ -412,12 +430,6 @@
     "username": "commander",
     "kills": 7,
     "lastKill": "2026-12-07 12:43:23"
-  },
-  {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 6,
-    "lastKill": "2026-12-10 00:32:53"
   },
   {
     "playerId": "21797119",
@@ -1062,12 +1074,6 @@
     "lastKill": null
   },
   {
-    "playerId": "8084329",
-    "username": "Cicada3301",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "20101050",
     "username": "Brainrot",
     "kills": 0,
@@ -1334,12 +1340,6 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22845692",
-    "username": "vincible",
     "kills": 0,
     "lastKill": null
   },

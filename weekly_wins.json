@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 15610
+    "kills": 15863
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 4247
+    "kills": 4268
   },
   {
     "playerId": "14892840",
@@ -242,7 +242,7 @@
   {
     "playerId": "20984454",
     "username": "Rlyc4n",
-    "kills": 33
+    "kills": 34
   },
   {
     "playerId": "4142755",
@@ -270,6 +270,11 @@
     "kills": 21
   },
   {
+    "playerId": "22845692",
+    "username": "vincible",
+    "kills": 20
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 18
@@ -283,6 +288,11 @@
     "playerId": "15878197",
     "username": "kamarov",
     "kills": 16
+  },
+  {
+    "playerId": "8084329",
+    "username": "Cicada3301",
+    "kills": 14
   },
   {
     "playerId": "22042037",
@@ -370,13 +380,13 @@
     "kills": 3
   },
   {
-    "playerId": "1145079",
-    "username": "purup",
-    "kills": 1
-  },
-  {
     "playerId": "21956820",
     "username": "KringeKing",
+    "kills": 2
+  },
+  {
+    "playerId": "1145079",
+    "username": "purup",
     "kills": 1
   },
   {
@@ -890,11 +900,6 @@
     "kills": 0
   },
   {
-    "playerId": "8084329",
-    "username": "Cicada3301",
-    "kills": 0
-  },
-  {
     "playerId": "20101050",
     "username": "Brainrot",
     "kills": 0
@@ -1112,11 +1117,6 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 0
-  },
-  {
-    "playerId": "22845692",
-    "username": "vincible",
     "kills": 0
   },
   {
