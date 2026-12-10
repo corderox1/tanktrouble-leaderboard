@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 43301
+    "kills": 43556
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 6122
+    "kills": 6128
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 1690
+    "kills": 1715
   },
   {
     "playerId": "13173087",
@@ -42,7 +42,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 901
+    "kills": 921
   },
   {
     "playerId": "22937547",
@@ -60,6 +60,11 @@
     "kills": 697
   },
   {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 677
+  },
+  {
     "playerId": "14752951",
     "username": "William14",
     "kills": 669
@@ -67,12 +72,7 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "kills": 592
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 587
+    "kills": 621
   },
   {
     "playerId": "22105718",
@@ -200,6 +200,11 @@
     "kills": 191
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 187
+  },
+  {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 185
@@ -238,11 +243,6 @@
     "playerId": "22056849",
     "username": "Preww",
     "kills": 131
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
-    "kills": 128
   },
   {
     "playerId": "20375730",
@@ -450,13 +450,13 @@
     "kills": 23
   },
   {
-    "playerId": "17953682",
-    "username": "hohi",
-    "kills": 21
-  },
-  {
     "playerId": "8779272",
     "username": "Reverend",
+    "kills": 22
+  },
+  {
+    "playerId": "17953682",
+    "username": "hohi",
     "kills": 21
   },
   {
@@ -547,6 +547,11 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
+    "kills": 1
+  },
+  {
+    "playerId": "10523030",
+    "username": "DIMIG0D",
     "kills": 1
   },
   {
@@ -737,11 +742,6 @@
   {
     "playerId": "14677783",
     "username": "GGGGG1706",
-    "kills": 0
-  },
-  {
-    "playerId": "10523030",
-    "username": "DIMIG0D",
     "kills": 0
   },
   {
