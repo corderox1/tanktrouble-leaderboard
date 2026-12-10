@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 47307
+    "kills": 47567
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 6696
+    "kills": 6752
   },
   {
     "playerId": "8590474",
@@ -32,7 +32,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 1054
+    "kills": 1064
   },
   {
     "playerId": "20666777",
@@ -85,14 +85,14 @@
     "kills": 571
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 570
+  },
+  {
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 566
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 549
   },
   {
     "playerId": "22472796",
@@ -105,24 +105,24 @@
     "kills": 496
   },
   {
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 479
+  },
+  {
     "playerId": "22710399",
     "username": "Corderox1",
     "kills": 458
   },
   {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 450
+  },
+  {
     "playerId": "1185396",
     "username": "rhak",
     "kills": 428
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 426
-  },
-  {
-    "playerId": "21465536",
-    "username": "Alternator",
-    "kills": 425
   },
   {
     "playerId": "13773720",
@@ -132,7 +132,7 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 317
+    "kills": 323
   },
   {
     "playerId": "14617724",
@@ -152,12 +152,22 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 266
+    "kills": 268
   },
   {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 251
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 250
+  },
+  {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 242
   },
   {
     "playerId": "22757188",
@@ -175,11 +185,6 @@
     "kills": 240
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 236
-  },
-  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 231
@@ -193,11 +198,6 @@
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 211
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 209
   },
   {
     "playerId": "22706369",
@@ -325,6 +325,11 @@
     "kills": 72
   },
   {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 65
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 64
@@ -332,11 +337,6 @@
   {
     "playerId": "3660774",
     "username": "Sc4r",
-    "kills": 63
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
     "kills": 63
   },
   {
@@ -415,6 +415,11 @@
     "kills": 37
   },
   {
+    "playerId": "19425584",
+    "username": "_Eddie_",
+    "kills": 31
+  },
+  {
     "playerId": "15878197",
     "username": "kamarov",
     "kills": 29
@@ -443,11 +448,6 @@
     "playerId": "10008978",
     "username": "FlappyBetaPhoenix",
     "kills": 25
-  },
-  {
-    "playerId": "19425584",
-    "username": "_Eddie_",
-    "kills": 24
   },
   {
     "playerId": "21462355",
