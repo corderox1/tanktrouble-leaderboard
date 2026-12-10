@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35491742,
-    "kills": 44662026,
-    "deaths": 42200826,
-    "suicides": 9468000,
+    "victories": 35491868,
+    "kills": 44662194,
+    "deaths": 42201051,
+    "suicides": 9468036,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 12,
+    "rank": 14,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -1913,10 +1913,10 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "victories": 30837,
-    "kills": 30825,
-    "deaths": 49299,
-    "suicides": 14739,
+    "victories": 30842,
+    "kills": 30827,
+    "deaths": 49307,
+    "suicides": 14741,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1954,7 +1954,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1619054415,
-    "lastLogin": 1796862704,
+    "lastLogin": 1796864235,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3481,10 +3481,10 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "victories": 18944,
-    "kills": 34306,
-    "deaths": 54871,
-    "suicides": 14447,
+    "victories": 18945,
+    "kills": 34308,
+    "deaths": 54874,
+    "suicides": 14448,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8871,10 +8871,10 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "victories": 5972,
-    "kills": 11916,
-    "deaths": 18307,
-    "suicides": 3462,
+    "victories": 5974,
+    "kills": 11921,
+    "deaths": 18315,
+    "suicides": 3465,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
