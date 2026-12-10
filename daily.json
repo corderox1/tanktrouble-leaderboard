@@ -2,20 +2,32 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 327,
-    "lastKill": "2026-12-10 02:28:13"
+    "kills": 673,
+    "lastKill": "2026-12-10 03:23:58"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 83,
-    "lastKill": "2026-12-10 02:28:13"
+    "kills": 224,
+    "lastKill": "2026-12-10 03:23:58"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 19,
     "lastKill": "2026-12-10 01:32:59"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 13,
+    "lastKill": "2026-12-10 03:23:58"
+  },
+  {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 10,
+    "lastKill": "2026-12-10 03:23:58"
   },
   {
     "playerId": "22710399",
@@ -1164,12 +1176,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0,
@@ -1286,12 +1292,6 @@
   {
     "playerId": "3961628",
     "username": "Mishka",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "402303",
-    "username": "domo12",
     "kills": 0,
     "lastKill": null
   },
