@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4492
+    "kills": 4608
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 686
+    "kills": 717
   },
   {
     "playerId": "22899152",
@@ -47,7 +47,12 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "kills": 85
+    "kills": 87
+  },
+  {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 67
   },
   {
     "playerId": "14752951",
@@ -82,7 +87,7 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 35
+    "kills": 41
   },
   {
     "playerId": "19726920",
@@ -95,9 +100,9 @@
     "kills": 27
   },
   {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 21
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 22
   },
   {
     "playerId": "22472796",
@@ -165,11 +170,6 @@
     "kills": 7
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 7
-  },
-  {
     "playerId": "402303",
     "username": "domo12",
     "kills": 6
@@ -192,6 +192,11 @@
   {
     "playerId": "8779272",
     "username": "Reverend",
+    "kills": 2
+  },
+  {
+    "playerId": "21077567",
+    "username": "Runner",
     "kills": 2
   },
   {
@@ -962,11 +967,6 @@
   {
     "playerId": "10513943",
     "username": "GALAXYSNIPER",
-    "kills": 0
-  },
-  {
-    "playerId": "21077567",
-    "username": "Runner",
     "kills": 0
   },
   {
