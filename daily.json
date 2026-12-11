@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1939,
-    "lastKill": "2026-12-11 06:23:05"
+    "kills": 2194,
+    "lastKill": "2026-12-11 07:19:00"
   },
   {
     "playerId": "14892840",
@@ -14,20 +14,32 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 269,
-    "lastKill": "2026-12-11 06:23:05"
+    "kills": 275,
+    "lastKill": "2026-12-11 07:19:00"
   },
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 249,
-    "lastKill": "2026-12-11 05:27:21"
+    "kills": 251,
+    "lastKill": "2026-12-11 07:19:00"
+  },
+  {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 210,
+    "lastKill": "2026-12-11 07:19:00"
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 193,
-    "lastKill": "2026-12-11 06:23:05"
+    "kills": 194,
+    "lastKill": "2026-12-11 07:19:00"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Supernova-135",
+    "kills": 176,
+    "lastKill": "2026-12-11 07:19:00"
   },
   {
     "playerId": "20666777",
@@ -36,28 +48,16 @@
     "lastKill": "2026-12-11 05:27:21"
   },
   {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 147,
-    "lastKill": "2026-12-11 06:23:05"
-  },
-  {
-    "playerId": "19138057",
-    "username": "Supernova-135",
-    "kills": 122,
-    "lastKill": "2026-12-11 06:23:05"
+    "playerId": "20270104",
+    "username": "3w0n",
+    "kills": 46,
+    "lastKill": "2026-12-11 07:19:00"
   },
   {
     "playerId": "10794529",
     "username": "interstellar",
     "kills": 44,
     "lastKill": "2026-12-11 04:29:47"
-  },
-  {
-    "playerId": "20270104",
-    "username": "3w0n",
-    "kills": 33,
-    "lastKill": "2026-12-11 06:23:05"
   },
   {
     "playerId": "3447584",
@@ -88,6 +88,12 @@
     "username": "zRok",
     "kills": 2,
     "lastKill": "2026-12-11 05:27:21"
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 1,
+    "lastKill": "2026-12-11 07:19:00"
   },
   {
     "playerId": "22710399",
@@ -1070,12 +1076,6 @@
   {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
     "kills": 0,
     "lastKill": null
   },
