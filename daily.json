@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2194,
-    "lastKill": "2026-12-11 07:19:00"
+    "kills": 2420,
+    "lastKill": "2026-12-11 08:18:13"
   },
   {
     "playerId": "14892840",
@@ -14,19 +14,19 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 275,
-    "lastKill": "2026-12-11 07:19:00"
+    "kills": 314,
+    "lastKill": "2026-12-11 08:18:13"
+  },
+  {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 267,
+    "lastKill": "2026-12-11 08:18:13"
   },
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
     "kills": 251,
-    "lastKill": "2026-12-11 07:19:00"
-  },
-  {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 210,
     "lastKill": "2026-12-11 07:19:00"
   },
   {
@@ -60,6 +60,12 @@
     "lastKill": "2026-12-11 04:29:47"
   },
   {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 37,
+    "lastKill": "2026-12-11 08:18:13"
+  },
+  {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 24,
@@ -80,8 +86,14 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 5,
-    "lastKill": "2026-12-11 05:27:21"
+    "kills": 10,
+    "lastKill": "2026-12-11 08:18:13"
+  },
+  {
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
+    "kills": 6,
+    "lastKill": "2026-12-11 08:18:13"
   },
   {
     "playerId": "22809750",
@@ -90,10 +102,16 @@
     "lastKill": "2026-12-11 05:27:21"
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
     "kills": 1,
-    "lastKill": "2026-12-11 07:19:00"
+    "lastKill": "2026-12-11 08:18:13"
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 1,
+    "lastKill": "2026-12-11 08:18:13"
   },
   {
     "playerId": "22710399",
@@ -284,12 +302,6 @@
   {
     "playerId": "8146384",
     "username": "itachi",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
     "kills": 0,
     "lastKill": null
   },
@@ -522,12 +534,6 @@
     "lastKill": null
   },
   {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "21012136",
     "username": "small-li",
     "kills": 0,
@@ -554,12 +560,6 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
     "kills": 0,
     "lastKill": null
   },
