@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6378,
-    "lastKill": "2026-12-10 21:43:12"
+    "kills": 6559,
+    "lastKill": "2026-12-10 22:39:47"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 641,
-    "lastKill": "2026-12-10 12:03:26"
+    "kills": 697,
+    "lastKill": "2026-12-10 22:39:47"
   },
   {
     "playerId": "22694251",
@@ -24,6 +24,12 @@
     "lastKill": "2026-12-10 20:47:43"
   },
   {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 241,
+    "lastKill": "2026-12-10 22:39:47"
+  },
+  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 194,
@@ -34,12 +40,6 @@
     "username": "Mithrajeeth",
     "kills": 187,
     "lastKill": "2026-12-10 20:47:43"
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 165,
-    "lastKill": "2026-12-10 21:43:12"
   },
   {
     "playerId": "20984454",
@@ -198,6 +198,12 @@
     "lastKill": "2026-12-10 12:03:26"
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 33,
+    "lastKill": "2026-12-10 22:39:47"
+  },
+  {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 33,
@@ -214,6 +220,12 @@
     "username": "S1ow",
     "kills": 21,
     "lastKill": "2026-12-10 08:09:11"
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 20,
+    "lastKill": "2026-12-10 22:39:47"
   },
   {
     "playerId": "22809750",
@@ -306,12 +318,6 @@
     "lastKill": null
   },
   {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "10132007",
     "username": "scientistt",
     "kills": 0,
@@ -356,12 +362,6 @@
   {
     "playerId": "13783887",
     "username": "EPIC_GIRL",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "12107881",
-    "username": "Jaw",
     "kills": 0,
     "lastKill": null
   },
