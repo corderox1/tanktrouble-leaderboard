@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35498284,
-    "kills": 44670074,
-    "deaths": 42210950,
-    "suicides": 9469965,
+    "victories": 35498463,
+    "kills": 44670306,
+    "deaths": 42211132,
+    "suicides": 9469999,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -933,10 +933,10 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "victories": 81422,
-    "kills": 144896,
-    "deaths": 114210,
-    "suicides": 26264,
+    "victories": 81437,
+    "kills": 144928,
+    "deaths": 114257,
+    "suicides": 26269,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1264,7 +1264,7 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": true,
-    "lastForumPost": 1796946889,
+    "lastForumPost": 1796972241,
     "guest": false,
     "gmLevel": null,
     "created": 1585761105,
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1796921314,
+    "lastLogin": 1796971238,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6560,7 +6560,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1783540811,
-    "lastLogin": 1796938888,
+    "lastLogin": 1796973755,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8030,7 +8030,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1758805968,
-    "lastLogin": 1796943719,
+    "lastLogin": 1796973458,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9459,10 +9459,10 @@
   {
     "playerId": "19138057",
     "username": "Supernova-135",
-    "victories": 10184,
-    "kills": 19848,
-    "deaths": 17910,
-    "suicides": 5501,
+    "victories": 10194,
+    "kills": 19873,
+    "deaths": 17938,
+    "suicides": 5511,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9549,7 +9549,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1791878193,
-    "lastLogin": 1796874552,
+    "lastLogin": 1796971767,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11125,10 +11125,10 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "victories": 1034,
-    "kills": 1893,
-    "deaths": 967,
-    "suicides": 221,
+    "victories": 1080,
+    "kills": 1981,
+    "deaths": 1041,
+    "suicides": 244,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11158,7 +11158,7 @@
     "badge": "0",
     "premium": false,
     "rank": 1760,
-    "xp": 72630,
+    "xp": 75810,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -11166,7 +11166,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794452102,
-    "lastLogin": 1796968918,
+    "lastLogin": 1796971934,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 16809,
-    "kills": 16015,
-    "deaths": 23349,
-    "suicides": 6326,
+    "victories": 16845,
+    "kills": 16078,
+    "deaths": 23481,
+    "suicides": 6355,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
