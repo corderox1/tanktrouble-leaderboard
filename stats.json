@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35497588,
-    "kills": 44669227,
-    "deaths": 42209727,
-    "suicides": 9469758,
+    "victories": 35497712,
+    "kills": 44669431,
+    "deaths": 42210030,
+    "suicides": 9469808,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1472,10 +1472,10 @@
   {
     "playerId": "3660774",
     "username": "Sc4r",
-    "victories": 69688,
-    "kills": 115491,
-    "deaths": 120992,
-    "suicides": 26587,
+    "victories": 69694,
+    "kills": 115501,
+    "deaths": 120998,
+    "suicides": 26588,
     "experience": 11078,
     "surrenders": 0,
     "turretColour": {
@@ -1513,7 +1513,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1526083311,
-    "lastLogin": 1796956412,
+    "lastLogin": 1796958154,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 25891,
-    "kills": 37908,
-    "deaths": 30592,
-    "suicides": 7914,
+    "victories": 25895,
+    "kills": 37913,
+    "deaths": 30598,
+    "suicides": 7917,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3179,7 +3179,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1587585065,
-    "lastLogin": 1796869966,
+    "lastLogin": 1796959537,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4363,10 +4363,10 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 33582,
-    "kills": 50525,
-    "deaths": 61109,
-    "suicides": 16053,
+    "victories": 33585,
+    "kills": 50532,
+    "deaths": 61114,
+    "suicides": 16056,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8185,10 +8185,10 @@
   {
     "playerId": "8779272",
     "username": "Reverend",
-    "victories": 19341,
-    "kills": 36508,
-    "deaths": 40688,
-    "suicides": 12092,
+    "victories": 19342,
+    "kills": 36510,
+    "deaths": 40689,
+    "suicides": 12093,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8226,7 +8226,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1589476617,
-    "lastLogin": 1796870012,
+    "lastLogin": 1796959559,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8873,7 +8873,7 @@
     "username": "III__E-74__III",
     "victories": 6015,
     "kills": 11987,
-    "deaths": 18452,
+    "deaths": 18454,
     "suicides": 3492,
     "experience": 0,
     "surrenders": 0,
@@ -8912,7 +8912,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1769621620,
-    "lastLogin": 1796922060,
+    "lastLogin": 1796958276,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11166,7 +11166,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794452102,
-    "lastLogin": 1796955551,
+    "lastLogin": 1796957338,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,7 +11517,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 16695,
+    "victories": 16733,
     "kills": 15914,
     "deaths": 23239,
     "suicides": 6295,
@@ -11549,7 +11549,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": true,
-    "rank": 13457,
+    "rank": 13533,
     "xp": 190000,
     "beta": false,
     "verified": true,
