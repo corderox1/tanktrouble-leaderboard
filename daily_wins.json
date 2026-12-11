@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3399
+    "kills": 3466
   },
   {
     "playerId": "14892840",
@@ -12,7 +12,7 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 249
+    "kills": 266
   },
   {
     "playerId": "22902607",
@@ -32,7 +32,12 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 128
+    "kills": 132
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 124
   },
   {
     "playerId": "20666777",
@@ -40,19 +45,14 @@
     "kills": 113
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
+    "playerId": "10794529",
+    "username": "interstellar",
     "kills": 108
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 101
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 92
   },
   {
     "playerId": "20269995",
@@ -75,14 +75,24 @@
     "kills": 53
   },
   {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 50
+  },
+  {
+    "playerId": "2574833",
+    "username": "voloding",
+    "kills": 48
+  },
+  {
     "playerId": "13173087",
     "username": "kai-cj7",
     "kills": 47
   },
   {
-    "playerId": "2574833",
-    "username": "voloding",
-    "kills": 43
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 37
   },
   {
     "playerId": "21103294",
@@ -105,16 +115,6 @@
     "kills": 25
   },
   {
-    "playerId": "20946847",
-    "username": "3w0n2",
-    "kills": 25
-  },
-  {
-    "playerId": "21465536",
-    "username": "Alternator",
-    "kills": 24
-  },
-  {
     "playerId": "21700920",
     "username": "seyi-vibez-jr",
     "kills": 22
@@ -128,6 +128,11 @@
     "playerId": "22809750",
     "username": "zRok",
     "kills": 20
+  },
+  {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 18
   },
   {
     "playerId": "14617724",
@@ -145,6 +150,11 @@
     "kills": 10
   },
   {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 9
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 7
@@ -160,19 +170,14 @@
     "kills": 6
   },
   {
-    "playerId": "2885724",
-    "username": "Tankyy",
-    "kills": 5
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 4
-  },
-  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 4
+  },
+  {
+    "playerId": "706234",
+    "username": "yxngdebz",
+    "kills": 2
   },
   {
     "playerId": "1145079",
@@ -817,11 +822,6 @@
   {
     "playerId": "8427337",
     "username": "Iichen",
-    "kills": 0
-  },
-  {
-    "playerId": "706234",
-    "username": "yxngdebz",
     "kills": 0
   },
   {
