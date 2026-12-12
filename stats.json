@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35502674,
-    "kills": 44675703,
-    "deaths": 42217157,
-    "suicides": 9471253,
+    "victories": 35502926,
+    "kills": 44675985,
+    "deaths": 42217452,
+    "suicides": 9471318,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 16,
+    "rank": 15,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -835,10 +835,10 @@
   {
     "playerId": "4142755",
     "username": "-Trippy-",
-    "victories": 31438,
-    "kills": 48888,
-    "deaths": 54483,
-    "suicides": 11336,
+    "victories": 31447,
+    "kills": 48900,
+    "deaths": 54503,
+    "suicides": 11338,
     "experience": 907,
     "surrenders": 0,
     "turretColour": {
@@ -876,7 +876,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1533842940,
-    "lastLogin": 1796938860,
+    "lastLogin": 1797036954,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 66947,
-    "kills": 141503,
-    "deaths": 100676,
-    "suicides": 31235,
+    "victories": 66952,
+    "kills": 141512,
+    "deaths": 100690,
+    "suicides": 31239,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 62602,
-    "kills": 106942,
-    "deaths": 108951,
-    "suicides": 28559,
+    "victories": 62649,
+    "kills": 107018,
+    "deaths": 109023,
+    "suicides": 28584,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4110,7 +4110,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1766801701,
-    "lastLogin": 1797023312,
+    "lastLogin": 1797036944,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4363,10 +4363,10 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 33708,
-    "kills": 50729,
-    "deaths": 61256,
-    "suicides": 16098,
+    "victories": 33711,
+    "kills": 50732,
+    "deaths": 61263,
+    "suicides": 16099,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10970,7 +10970,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1523403335,
-    "lastLogin": 1796987358,
+    "lastLogin": 1797037196,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -11370,17 +11370,17 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "victories": 2335,
-    "kills": 4204,
-    "deaths": 5420,
-    "suicides": 917,
+    "victories": 2350,
+    "kills": 4233,
+    "deaths": 5452,
+    "suicides": 923,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "numeric",
-      "rawValue": "0xffff99",
-      "numericValue": "0xffff99",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xfff5ee 108",
+      "numericValue": "0xfff5ee",
+      "imageValue": "108"
     },
     "treadColour": {
       "type": "numeric",
@@ -11390,11 +11390,11 @@
     },
     "baseColour": {
       "type": "numeric",
-      "rawValue": "0x760000",
-      "numericValue": "0x760000",
+      "rawValue": "0xff1000",
+      "numericValue": "0xff1000",
       "imageValue": ""
     },
-    "turretAccessory": "22",
+    "turretAccessory": "8",
     "barrelAccessory": "107",
     "frontAccessory": "107",
     "backAccessory": "0",
@@ -11403,7 +11403,7 @@
     "badge": "0",
     "premium": false,
     "rank": 576,
-    "xp": 159090,
+    "xp": 160130,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -11411,7 +11411,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1795530711,
-    "lastLogin": 1797025014,
+    "lastLogin": 1797036795,
     "banned": false,
     "usernameApproved": true,
     "country": null
