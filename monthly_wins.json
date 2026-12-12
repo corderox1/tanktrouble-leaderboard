@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 55268
+    "kills": 55471
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 7599
+    "kills": 7620
   },
   {
     "playerId": "13173087",
@@ -172,12 +172,12 @@
   {
     "playerId": "3447584",
     "username": "Will-Men",
-    "kills": 287
+    "kills": 290
   },
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 271
+    "kills": 274
   },
   {
     "playerId": "4201869",
@@ -280,6 +280,11 @@
     "kills": 110
   },
   {
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 109
+  },
+  {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 108
@@ -337,11 +342,6 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 78
-  },
-  {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
     "kills": 78
   },
   {
@@ -498,6 +498,11 @@
     "playerId": "21077567",
     "username": "Runner",
     "kills": 13
+  },
+  {
+    "playerId": "20314510",
+    "username": "Tuan_Quang",
+    "kills": 12
   },
   {
     "playerId": "22053927",
@@ -1222,11 +1227,6 @@
   {
     "playerId": "16337341",
     "username": "Abominable",
-    "kills": 0
-  },
-  {
-    "playerId": "20314510",
-    "username": "Tuan_Quang",
     "kills": 0
   },
   {
