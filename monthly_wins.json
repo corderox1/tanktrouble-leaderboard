@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 55671
+    "kills": 55829
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 7680
+    "kills": 7734
   },
   {
     "playerId": "13173087",
@@ -22,7 +22,7 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 1780
+    "kills": 1804
   },
   {
     "playerId": "21601349",
@@ -35,14 +35,14 @@
     "kills": 1262
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 1196
+  },
+  {
     "playerId": "22937547",
     "username": "-BigYahu-",
     "kills": 1187
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 1164
   },
   {
     "playerId": "12517909",
@@ -57,7 +57,7 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 961
+    "kills": 982
   },
   {
     "playerId": "22105718",
@@ -172,7 +172,7 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 292
+    "kills": 297
   },
   {
     "playerId": "3447584",
@@ -272,7 +272,7 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "kills": 113
+    "kills": 114
   },
   {
     "playerId": "20843843",
@@ -503,6 +503,11 @@
     "playerId": "21077567",
     "username": "Runner",
     "kills": 13
+  },
+  {
+    "playerId": "14891464",
+    "username": "onion",
+    "kills": 10
   },
   {
     "playerId": "22053927",
@@ -1007,11 +1012,6 @@
   {
     "playerId": "10251396",
     "username": "vinus",
-    "kills": 0
-  },
-  {
-    "playerId": "14891464",
-    "username": "onion",
     "kills": 0
   },
   {
