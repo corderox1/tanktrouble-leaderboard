@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 32755,
-    "lastKill": "2026-12-12 00:48:41"
+    "kills": 32915,
+    "lastKill": "2026-12-12 01:44:09"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 2717,
-    "lastKill": "2026-12-12 00:48:41"
+    "kills": 2753,
+    "lastKill": "2026-12-12 01:44:09"
   },
   {
     "playerId": "14892840",
@@ -68,8 +68,8 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "kills": 673,
-    "lastKill": "2026-12-11 10:14:16"
+    "kills": 750,
+    "lastKill": "2026-12-12 01:44:09"
   },
   {
     "playerId": "10794529",
@@ -114,6 +114,12 @@
     "lastKill": "2026-12-11 19:58:15"
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 442,
+    "lastKill": "2026-12-12 01:44:09"
+  },
+  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 423,
@@ -124,12 +130,6 @@
     "username": "Invincible",
     "kills": 399,
     "lastKill": "2026-12-11 05:27:21"
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 392,
-    "lastKill": "2026-12-10 21:43:12"
   },
   {
     "playerId": "6776098",
@@ -236,8 +236,8 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 152,
-    "lastKill": "2026-12-12 00:48:41"
+    "kills": 162,
+    "lastKill": "2026-12-12 01:44:09"
   },
   {
     "playerId": "1185396",
@@ -330,6 +330,12 @@
     "lastKill": "2026-12-08 01:19:00"
   },
   {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 77,
+    "lastKill": "2026-12-12 01:44:09"
+  },
+  {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
     "kills": 72,
@@ -354,12 +360,6 @@
     "lastKill": "2026-12-10 13:59:31"
   },
   {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 58,
-    "lastKill": "2026-12-10 05:23:53"
-  },
-  {
     "playerId": "10008978",
     "username": "FlappyBetaPhoenix",
     "kills": 57,
@@ -370,6 +370,12 @@
     "username": "x",
     "kills": 53,
     "lastKill": "2026-12-09 20:48:19"
+  },
+  {
+    "playerId": "20314510",
+    "username": "Tuan_Quang",
+    "kills": 52,
+    "lastKill": "2026-12-12 01:44:09"
   },
   {
     "playerId": "19425584",
@@ -412,12 +418,6 @@
     "username": "SilentSpaceSergeant",
     "kills": 39,
     "lastKill": "2026-12-10 20:47:43"
-  },
-  {
-    "playerId": "20314510",
-    "username": "Tuan_Quang",
-    "kills": 39,
-    "lastKill": "2026-12-12 00:48:41"
   },
   {
     "playerId": "706234",
@@ -486,22 +486,28 @@
     "lastKill": "2026-12-10 21:43:12"
   },
   {
+    "playerId": "8779272",
+    "username": "Reverend",
+    "kills": 10,
+    "lastKill": "2026-12-12 01:44:09"
+  },
+  {
     "playerId": "21102229",
     "username": "Palestinene",
     "kills": 10,
     "lastKill": "2026-12-07 12:43:23"
   },
   {
-    "playerId": "8779272",
-    "username": "Reverend",
-    "kills": 8,
-    "lastKill": "2026-12-10 21:43:12"
-  },
-  {
     "playerId": "3162693",
     "username": "commander",
     "kills": 7,
     "lastKill": "2026-12-07 12:43:23"
+  },
+  {
+    "playerId": "7559374",
+    "username": "Catalyst",
+    "kills": 5,
+    "lastKill": "2026-12-12 01:44:09"
   },
   {
     "playerId": "499659",
@@ -956,12 +962,6 @@
   {
     "playerId": "255912",
     "username": "captainahvong",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "7559374",
-    "username": "Catalyst",
     "kills": 0,
     "lastKill": null
   },
