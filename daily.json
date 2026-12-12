@@ -2,14 +2,26 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1939,
-    "lastKill": "2026-12-12 07:29:05"
+    "kills": 2206,
+    "lastKill": "2026-12-12 08:28:02"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 304,
-    "lastKill": "2026-12-12 07:29:05"
+    "kills": 373,
+    "lastKill": "2026-12-12 08:28:02"
+  },
+  {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 238,
+    "lastKill": "2026-12-12 08:28:02"
+  },
+  {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 212,
+    "lastKill": "2026-12-12 08:28:02"
   },
   {
     "playerId": "20666777",
@@ -42,18 +54,6 @@
     "lastKill": "2026-12-12 05:33:43"
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 125,
-    "lastKill": "2026-12-12 07:29:05"
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 104,
-    "lastKill": "2026-12-12 07:29:05"
-  },
-  {
     "playerId": "22937547",
     "username": "-BigYahu-",
     "kills": 100,
@@ -68,8 +68,20 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 74,
-    "lastKill": "2026-12-12 07:29:05"
+    "kills": 77,
+    "lastKill": "2026-12-12 08:28:02"
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 61,
+    "lastKill": "2026-12-12 08:28:02"
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 42,
+    "lastKill": "2026-12-12 08:28:02"
   },
   {
     "playerId": "22077521",
@@ -94,6 +106,12 @@
     "username": "onion",
     "kills": 25,
     "lastKill": "2026-12-12 03:38:38"
+  },
+  {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 25,
+    "lastKill": "2026-12-12 08:28:02"
   },
   {
     "playerId": "13825931",
@@ -124,12 +142,6 @@
     "username": "AriX",
     "kills": 5,
     "lastKill": "2026-12-12 04:38:46"
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 4,
-    "lastKill": "2026-12-12 07:29:05"
   },
   {
     "playerId": "22915824",
@@ -1224,12 +1236,6 @@
     "lastKill": null
   },
   {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22792785",
     "username": "Spidertank",
     "kills": 0,
@@ -1448,12 +1454,6 @@
   {
     "playerId": "21967085",
     "username": "Studdxr",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
     "kills": 0,
     "lastKill": null
   },
