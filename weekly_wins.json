@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 33197
+    "kills": 33456
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 6669
+    "kills": 6710
   },
   {
     "playerId": "13173087",
@@ -27,22 +27,22 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "kills": 1010
+    "kills": 1020
   },
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 835
+    "kills": 864
   },
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 751
+    "kills": 768
   },
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 682
+    "kills": 712
   },
   {
     "playerId": "22710399",
@@ -50,14 +50,14 @@
     "kills": 585
   },
   {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 579
+  },
+  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 574
-  },
-  {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 524
   },
   {
     "playerId": "19138057",
@@ -102,7 +102,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 371
+    "kills": 373
   },
   {
     "playerId": "21601349",
@@ -128,6 +128,11 @@
     "playerId": "20270104",
     "username": "3w0n",
     "kills": 253
+  },
+  {
+    "playerId": "2574833",
+    "username": "voloding",
+    "kills": 242
   },
   {
     "playerId": "22757188",
@@ -160,9 +165,9 @@
     "kills": 185
   },
   {
-    "playerId": "2574833",
-    "username": "voloding",
-    "kills": 169
+    "playerId": "8870546",
+    "username": "Bleed",
+    "kills": 183
   },
   {
     "playerId": "22915824",
@@ -212,7 +217,7 @@
   {
     "playerId": "20946847",
     "username": "3w0n2",
-    "kills": 96
+    "kills": 98
   },
   {
     "playerId": "3961628",
@@ -250,11 +255,6 @@
     "kills": 77
   },
   {
-    "playerId": "8870546",
-    "username": "Bleed",
-    "kills": 72
-  },
-  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 70
@@ -265,14 +265,14 @@
     "kills": 65
   },
   {
+    "playerId": "22845692",
+    "username": "vincible",
+    "kills": 63
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 62
-  },
-  {
-    "playerId": "22845692",
-    "username": "vincible",
-    "kills": 56
   },
   {
     "playerId": "21178768",
@@ -405,6 +405,11 @@
     "kills": 10
   },
   {
+    "playerId": "17629928",
+    "username": "Atomic",
+    "kills": 10
+  },
+  {
     "playerId": "21673346",
     "username": "KaneKalon",
     "kills": 10
@@ -417,11 +422,6 @@
   {
     "playerId": "3162693",
     "username": "commander",
-    "kills": 8
-  },
-  {
-    "playerId": "17629928",
-    "username": "Atomic",
     "kills": 8
   },
   {
