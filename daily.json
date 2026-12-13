@@ -2,20 +2,26 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1770,
-    "lastKill": "2026-12-13 06:33:43"
+    "kills": 2102,
+    "lastKill": "2026-12-13 07:28:49"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 231,
-    "lastKill": "2026-12-13 06:33:43"
+    "kills": 265,
+    "lastKill": "2026-12-13 07:28:49"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 114,
-    "lastKill": "2026-12-13 05:38:18"
+    "kills": 154,
+    "lastKill": "2026-12-13 07:28:49"
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 108,
+    "lastKill": "2026-12-13 07:28:49"
   },
   {
     "playerId": "19138057",
@@ -42,10 +48,22 @@
     "lastKill": "2026-12-13 02:43:14"
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 65,
+    "lastKill": "2026-12-13 07:28:49"
+  },
+  {
     "playerId": "22937547",
     "username": "-BigYahu-",
     "kills": 58,
     "lastKill": "2026-12-13 06:33:43"
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 55,
+    "lastKill": "2026-12-13 07:28:49"
   },
   {
     "playerId": "22899152",
@@ -54,40 +72,46 @@
     "lastKill": "2026-12-13 04:38:58"
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 44,
+    "lastKill": "2026-12-13 07:28:49"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 44,
+    "lastKill": "2026-12-13 07:28:49"
+  },
+  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 40,
     "lastKill": "2026-12-13 06:33:43"
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 35,
-    "lastKill": "2026-12-13 06:33:43"
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
+    "kills": 32,
+    "lastKill": "2026-12-13 07:28:49"
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 28,
-    "lastKill": "2026-12-13 06:33:43"
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 28,
-    "lastKill": "2026-12-13 06:33:43"
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 24,
-    "lastKill": "2026-12-13 04:38:58"
+    "playerId": "20984454",
+    "username": "Rlyc4n",
+    "kills": 25,
+    "lastKill": "2026-12-13 07:28:49"
   },
   {
     "playerId": "20946847",
     "username": "3w0n2",
     "kills": 23,
     "lastKill": "2026-12-13 05:38:18"
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 20,
+    "lastKill": "2026-12-13 07:28:49"
   },
   {
     "playerId": "14752951",
@@ -252,12 +276,6 @@
     "lastKill": null
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "18969891",
     "username": "AlmaMater",
     "kills": 0,
@@ -296,12 +314,6 @@
   {
     "playerId": "8146384",
     "username": "itachi",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
     "kills": 0,
     "lastKill": null
   },
@@ -398,12 +410,6 @@
   {
     "playerId": "9881740",
     "username": "lichens",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20984454",
-    "username": "Rlyc4n",
     "kills": 0,
     "lastKill": null
   },
@@ -566,12 +572,6 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
     "kills": 0,
     "lastKill": null
   },
