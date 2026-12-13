@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 384902
+    "kills": 385054
   },
   {
     "playerId": "8590474",
@@ -27,7 +27,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 8835
+    "kills": 8883
   },
   {
     "playerId": "4142755",
@@ -37,17 +37,17 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 8022
+    "kills": 8033
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 7758
+    "kills": 7760
   },
   {
     "playerId": "17629928",
     "username": "Atomic",
-    "kills": 6494
+    "kills": 6495
   },
   {
     "playerId": "22472796",
@@ -57,7 +57,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 5801
+    "kills": 5823
   },
   {
     "playerId": "14617724",
@@ -82,7 +82,7 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 4669
+    "kills": 4688
   },
   {
     "playerId": "21465536",
@@ -92,7 +92,7 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 4453
+    "kills": 4529
   },
   {
     "playerId": "22706369",
@@ -112,7 +112,7 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "kills": 3701
+    "kills": 3712
   },
   {
     "playerId": "20297710",
@@ -142,7 +142,7 @@
   {
     "playerId": "2574833",
     "username": "voloding",
-    "kills": 2676
+    "kills": 2702
   },
   {
     "playerId": "22809750",
@@ -162,7 +162,7 @@
   {
     "playerId": "706234",
     "username": "yxngdebz",
-    "kills": 2292
+    "kills": 2302
   },
   {
     "playerId": "8408190",
@@ -187,7 +187,7 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 2029
+    "kills": 2039
   },
   {
     "playerId": "11769746",
@@ -215,6 +215,11 @@
     "kills": 1758
   },
   {
+    "playerId": "8870546",
+    "username": "Bleed",
+    "kills": 1756
+  },
+  {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
     "kills": 1737
@@ -227,17 +232,12 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 1664
+    "kills": 1674
   },
   {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 1634
-  },
-  {
-    "playerId": "8870546",
-    "username": "Bleed",
-    "kills": 1627
   },
   {
     "playerId": "21178768",
@@ -260,14 +260,14 @@
     "kills": 1446
   },
   {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 1382
+  },
+  {
     "playerId": "21956820",
     "username": "KringeKing",
     "kills": 1379
-  },
-  {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 1369
   },
   {
     "playerId": "2885724",
@@ -295,6 +295,11 @@
     "kills": 1226
   },
   {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 1219
+  },
+  {
     "playerId": "21012136",
     "username": "small-li",
     "kills": 1204
@@ -303,11 +308,6 @@
     "playerId": "22744888",
     "username": "fester",
     "kills": 1197
-  },
-  {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 1192
   },
   {
     "playerId": "4201869",
@@ -505,14 +505,14 @@
     "kills": 355
   },
   {
+    "playerId": "20946847",
+    "username": "3w0n2",
+    "kills": 348
+  },
+  {
     "playerId": "21462355",
     "username": "PrehistoricPyroGhost",
     "kills": 339
-  },
-  {
-    "playerId": "20946847",
-    "username": "3w0n2",
-    "kills": 334
   },
   {
     "playerId": "22042037",
@@ -775,6 +775,11 @@
     "kills": 53
   },
   {
+    "playerId": "10008978",
+    "username": "FlappyBetaPhoenix",
+    "kills": 47
+  },
+  {
     "playerId": "12632496",
     "username": "Volta123",
     "kills": 45
@@ -818,11 +823,6 @@
     "playerId": "4501113",
     "username": "feed",
     "kills": 29
-  },
-  {
-    "playerId": "10008978",
-    "username": "FlappyBetaPhoenix",
-    "kills": 25
   },
   {
     "playerId": "13825931",
