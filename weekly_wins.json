@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 33039
+    "kills": 33197
   },
   {
     "playerId": "22902607",
@@ -27,12 +27,12 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "kills": 993
+    "kills": 1010
   },
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 797
+    "kills": 835
   },
   {
     "playerId": "10794529",
@@ -42,7 +42,7 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 625
+    "kills": 682
   },
   {
     "playerId": "22710399",
@@ -67,7 +67,12 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 478
+    "kills": 481
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 462
   },
   {
     "playerId": "22809750",
@@ -75,9 +80,9 @@
     "kills": 457
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 456
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 393
   },
   {
     "playerId": "14617724",
@@ -88,11 +93,6 @@
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 380
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 379
   },
   {
     "playerId": "4381511",
@@ -152,7 +152,7 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 199
+    "kills": 200
   },
   {
     "playerId": "21465536",
@@ -250,6 +250,11 @@
     "kills": 77
   },
   {
+    "playerId": "8870546",
+    "username": "Bleed",
+    "kills": 72
+  },
+  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 70
@@ -272,7 +277,7 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "kills": 49
+    "kills": 51
   },
   {
     "playerId": "1341685",
@@ -308,11 +313,6 @@
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 39
-  },
-  {
-    "playerId": "8870546",
-    "username": "Bleed",
-    "kills": 33
   },
   {
     "playerId": "19425584",
@@ -417,6 +417,11 @@
   {
     "playerId": "3162693",
     "username": "commander",
+    "kills": 8
+  },
+  {
+    "playerId": "17629928",
+    "username": "Atomic",
     "kills": 8
   },
   {
@@ -1017,11 +1022,6 @@
   {
     "playerId": "635946",
     "username": "iNf4MouS",
-    "kills": 0
-  },
-  {
-    "playerId": "17629928",
-    "username": "Atomic",
     "kills": 0
   },
   {
