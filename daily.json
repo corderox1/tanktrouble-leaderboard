@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1530,
-    "lastKill": "2026-12-13 05:38:18"
+    "kills": 1770,
+    "lastKill": "2026-12-13 06:33:43"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 210,
-    "lastKill": "2026-12-13 05:38:18"
+    "kills": 231,
+    "lastKill": "2026-12-13 06:33:43"
   },
   {
     "playerId": "14892840",
@@ -42,22 +42,40 @@
     "lastKill": "2026-12-13 02:43:14"
   },
   {
+    "playerId": "22937547",
+    "username": "-BigYahu-",
+    "kills": 58,
+    "lastKill": "2026-12-13 06:33:43"
+  },
+  {
     "playerId": "22899152",
     "username": "Mithrajeeth",
     "kills": 55,
     "lastKill": "2026-12-13 04:38:58"
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 32,
-    "lastKill": "2026-12-13 01:44:39"
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 40,
+    "lastKill": "2026-12-13 06:33:43"
   },
   {
-    "playerId": "22937547",
-    "username": "-BigYahu-",
-    "kills": 26,
-    "lastKill": "2026-12-13 05:38:18"
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 35,
+    "lastKill": "2026-12-13 06:33:43"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 28,
+    "lastKill": "2026-12-13 06:33:43"
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 28,
+    "lastKill": "2026-12-13 06:33:43"
   },
   {
     "playerId": "1185396",
@@ -72,28 +90,16 @@
     "lastKill": "2026-12-13 05:38:18"
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 12,
-    "lastKill": "2026-12-13 05:38:18"
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 17,
+    "lastKill": "2026-12-13 06:33:43"
   },
   {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 11,
     "lastKill": "2026-12-13 02:43:14"
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 9,
-    "lastKill": "2026-12-13 05:38:18"
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 6,
-    "lastKill": "2026-12-13 05:38:18"
   },
   {
     "playerId": "21098942",
@@ -860,12 +866,6 @@
   {
     "playerId": "1873422",
     "username": "Kerosene",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22105718",
-    "username": "Escape",
     "kills": 0,
     "lastKill": null
   },
