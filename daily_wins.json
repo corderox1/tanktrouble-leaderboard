@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2857
+    "kills": 2959
   },
   {
     "playerId": "22902607",
@@ -60,6 +60,11 @@
     "kills": 86
   },
   {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 82
+  },
+  {
     "playerId": "2574833",
     "username": "voloding",
     "kills": 79
@@ -95,14 +100,19 @@
     "kills": 38
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 38
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 38
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 33
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 36
   },
   {
     "playerId": "22694251",
@@ -115,19 +125,9 @@
     "kills": 29
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 28
-  },
-  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 27
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 25
   },
   {
     "playerId": "12222122",
@@ -143,6 +143,11 @@
     "playerId": "14891464",
     "username": "onion",
     "kills": 10
+  },
+  {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 9
   },
   {
     "playerId": "3447584",
@@ -277,11 +282,6 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 0
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
     "kills": 0
   },
   {

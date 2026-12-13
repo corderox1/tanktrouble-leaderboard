@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3792,
-    "lastKill": "2026-12-12 17:07:58"
+    "kills": 4020,
+    "lastKill": "2026-12-12 18:03:17"
   },
   {
     "playerId": "22710399",
@@ -90,6 +90,12 @@
     "lastKill": "2026-12-12 12:19:57"
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 102,
+    "lastKill": "2026-12-12 18:03:17"
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 94,
@@ -100,6 +106,12 @@
     "username": "Hafiz-Muhammad",
     "kills": 90,
     "lastKill": "2026-12-12 14:14:40"
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 89,
+    "lastKill": "2026-12-12 18:03:17"
   },
   {
     "playerId": "22694251",
@@ -120,6 +132,12 @@
     "lastKill": "2026-12-12 16:08:46"
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 71,
+    "lastKill": "2026-12-12 18:03:17"
+  },
+  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 56,
@@ -130,12 +148,6 @@
     "username": "-_zenin_-",
     "kills": 51,
     "lastKill": "2026-12-12 13:18:01"
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 50,
-    "lastKill": "2026-12-12 16:08:46"
   },
   {
     "playerId": "20269995",
@@ -150,22 +162,10 @@
     "lastKill": "2026-12-12 05:33:43"
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 31,
-    "lastKill": "2026-12-12 11:22:24"
-  },
-  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 26,
     "lastKill": "2026-12-12 11:22:24"
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 25,
-    "lastKill": "2026-12-12 17:07:58"
   },
   {
     "playerId": "14891464",
@@ -208,6 +208,12 @@
     "username": "Tuan_Quang",
     "kills": 13,
     "lastKill": "2026-12-12 01:44:09"
+  },
+  {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 10,
+    "lastKill": "2026-12-12 18:03:17"
   },
   {
     "playerId": "20984454",
@@ -356,12 +362,6 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
     "kills": 0,
     "lastKill": null
   },

@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35506895,
-    "kills": 44681087,
-    "deaths": 42223921,
-    "suicides": 9472533,
+    "victories": 35506997,
+    "kills": 44681315,
+    "deaths": 42224281,
+    "suicides": 9472607,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 46,
+    "rank": 14,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -631,7 +631,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1618340623,
-    "lastLogin": 1797115735,
+    "lastLogin": 1797116845,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -737,10 +737,10 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "victories": 21068,
-    "kills": 39249,
-    "deaths": 37153,
-    "suicides": 6160,
+    "victories": 21077,
+    "kills": 39259,
+    "deaths": 37197,
+    "suicides": 6166,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -778,7 +778,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1739056728,
-    "lastLogin": 1797107455,
+    "lastLogin": 1797118660,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -925,7 +925,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1682896010,
-    "lastLogin": 1796441178,
+    "lastLogin": 1797117700,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1215,11 +1215,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797008730,
+    "lastForumPost": 1797118078,
     "guest": false,
     "gmLevel": null,
     "created": 1586688568,
-    "lastLogin": 1797008723,
+    "lastLogin": 1797117566,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1374,10 +1374,10 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "victories": 79851,
-    "kills": 147222,
-    "deaths": 90917,
-    "suicides": 25414,
+    "victories": 79905,
+    "kills": 147286,
+    "deaths": 90945,
+    "suicides": 25428,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1415,7 +1415,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1610558160,
-    "lastLogin": 1797116519,
+    "lastLogin": 1797116994,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67066,
-    "kills": 141646,
-    "deaths": 100770,
-    "suicides": 31264,
+    "victories": 67077,
+    "kills": 141717,
+    "deaths": 100814,
+    "suicides": 31276,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 62718,
-    "kills": 107113,
-    "deaths": 109113,
-    "suicides": 28611,
+    "victories": 62723,
+    "kills": 107134,
+    "deaths": 109137,
+    "suicides": 28614,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4061,7 +4061,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1538257271,
-    "lastLogin": 1797110544,
+    "lastLogin": 1797118909,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9941,7 +9941,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1771181198,
-    "lastLogin": 1797101595,
+    "lastLogin": 1797119955,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9986,11 +9986,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797011834,
+    "lastForumPost": 1797118590,
     "guest": false,
     "gmLevel": null,
     "created": 1749562476,
-    "lastLogin": 1797088761,
+    "lastLogin": 1797120068,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10137,7 +10137,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1790519714,
-    "lastLogin": 1797085984,
+    "lastLogin": 1797118843,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11950,7 +11950,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1655685718,
-    "lastLogin": 1797112296,
+    "lastLogin": 1797117856,
     "banned": false,
     "usernameApproved": true,
     "country": null
