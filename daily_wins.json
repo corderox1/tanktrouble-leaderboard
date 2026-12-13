@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3948
+    "kills": 4133
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 854
+    "kills": 878
   },
   {
     "playerId": "22710399",
@@ -30,6 +30,11 @@
     "kills": 180
   },
   {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 153
+  },
+  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 145
@@ -43,11 +48,6 @@
     "playerId": "20270104",
     "username": "3w0n",
     "kills": 114
-  },
-  {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 111
   },
   {
     "playerId": "4381511",
@@ -97,17 +97,17 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
+    "kills": 55
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
     "kills": 53
   },
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 52
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 44
   },
   {
     "playerId": "4142755",
@@ -120,6 +120,11 @@
     "kills": 42
   },
   {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 41
+  },
+  {
     "playerId": "20375730",
     "username": "Dangel",
     "kills": 40
@@ -127,11 +132,6 @@
   {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
-    "kills": 38
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
     "kills": 38
   },
   {
@@ -153,6 +153,11 @@
     "playerId": "8408190",
     "username": "Invader",
     "kills": 30
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 22
   },
   {
     "playerId": "3447584",
@@ -247,11 +252,6 @@
   {
     "playerId": "1145079",
     "username": "purup",
-    "kills": 0
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
     "kills": 0
   },
   {
