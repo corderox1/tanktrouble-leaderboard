@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 886,
-    "lastKill": "2026-12-14 05:32:53"
+    "kills": 1049,
+    "lastKill": "2026-12-14 06:28:45"
   },
   {
     "playerId": "19726920",
@@ -14,20 +14,26 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 137,
-    "lastKill": "2026-12-14 02:42:10"
+    "kills": 141,
+    "lastKill": "2026-12-14 06:28:45"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 73,
-    "lastKill": "2026-12-14 04:34:48"
+    "kills": 82,
+    "lastKill": "2026-12-14 06:28:45"
   },
   {
     "playerId": "12517909",
     "username": "Crip",
     "kills": 72,
     "lastKill": "2026-12-14 04:34:48"
+  },
+  {
+    "playerId": "17629928",
+    "username": "Atomic",
+    "kills": 72,
+    "lastKill": "2026-12-14 06:28:45"
   },
   {
     "playerId": "19583686",
@@ -38,14 +44,26 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 45,
-    "lastKill": "2026-12-14 05:32:53"
+    "kills": 52,
+    "lastKill": "2026-12-14 06:28:45"
   },
   {
-    "playerId": "17629928",
-    "username": "Atomic",
-    "kills": 37,
-    "lastKill": "2026-12-14 05:32:53"
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 49,
+    "lastKill": "2026-12-14 06:28:45"
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 46,
+    "lastKill": "2026-12-14 06:28:45"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 45,
+    "lastKill": "2026-12-14 06:28:45"
   },
   {
     "playerId": "6776098",
@@ -54,10 +72,10 @@
     "lastKill": "2026-12-14 05:32:53"
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 32,
-    "lastKill": "2026-12-14 05:32:53"
+    "playerId": "22053927",
+    "username": "Cozy",
+    "kills": 29,
+    "lastKill": "2026-12-14 06:28:45"
   },
   {
     "playerId": "402303",
@@ -66,22 +84,16 @@
     "lastKill": "2026-12-14 05:32:53"
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 20,
+    "lastKill": "2026-12-14 06:28:45"
+  },
+  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 17,
     "lastKill": "2026-12-14 04:34:48"
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 17,
-    "lastKill": "2026-12-14 04:34:48"
-  },
-  {
-    "playerId": "22053927",
-    "username": "Cozy",
-    "kills": 1,
-    "lastKill": "2026-12-14 05:32:53"
   },
   {
     "playerId": "22710399",
@@ -1380,12 +1392,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22044303",
     "username": "Mthrjth",
     "kills": 0,
@@ -1442,12 +1448,6 @@
   {
     "playerId": "1899675",
     "username": "TripleStryke",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
     "kills": 0,
     "lastKill": null
   },

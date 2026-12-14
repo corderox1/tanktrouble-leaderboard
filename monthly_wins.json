@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 64732
+    "kills": 64829
   },
   {
     "playerId": "22902607",
@@ -17,7 +17,7 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 2152
+    "kills": 2154
   },
   {
     "playerId": "8590474",
@@ -32,7 +32,7 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 1473
+    "kills": 1476
   },
   {
     "playerId": "21601349",
@@ -52,7 +52,7 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 1246
+    "kills": 1261
   },
   {
     "playerId": "22105718",
@@ -77,7 +77,12 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 946
+    "kills": 949
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 880
   },
   {
     "playerId": "10794529",
@@ -87,12 +92,7 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 870
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 868
+    "kills": 874
   },
   {
     "playerId": "4381511",
@@ -300,6 +300,11 @@
     "kills": 126
   },
   {
+    "playerId": "17629928",
+    "username": "Atomic",
+    "kills": 119
+  },
+  {
     "playerId": "706234",
     "username": "yxngdebz",
     "kills": 117
@@ -317,11 +322,6 @@
   {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
-    "kills": 108
-  },
-  {
-    "playerId": "17629928",
-    "username": "Atomic",
     "kills": 108
   },
   {
@@ -455,6 +455,11 @@
     "kills": 27
   },
   {
+    "playerId": "22053927",
+    "username": "Cozy",
+    "kills": 26
+  },
+  {
     "playerId": "8779272",
     "username": "Reverend",
     "kills": 25
@@ -537,11 +542,6 @@
   {
     "playerId": "14891464",
     "username": "onion",
-    "kills": 10
-  },
-  {
-    "playerId": "22053927",
-    "username": "Cozy",
     "kills": 10
   },
   {
