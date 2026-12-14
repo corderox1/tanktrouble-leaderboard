@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35512173,
-    "kills": 44687955,
-    "deaths": 42233094,
-    "suicides": 9474276,
+    "victories": 35512282,
+    "kills": 44688062,
+    "deaths": 42233225,
+    "suicides": 9474307,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67138,
-    "kills": 141843,
-    "deaths": 100927,
-    "suicides": 31311,
+    "victories": 67145,
+    "kills": 141857,
+    "deaths": 100937,
+    "suicides": 31314,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9941,7 +9941,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1771181198,
-    "lastLogin": 1797202971,
+    "lastLogin": 1797223640,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 18710,
-    "kills": 17728,
-    "deaths": 25967,
-    "suicides": 6946,
+    "victories": 18713,
+    "kills": 17742,
+    "deaths": 25989,
+    "suicides": 6949,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
