@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 43133,
-    "lastKill": "2026-12-13 20:02:26"
+    "kills": 43254,
+    "lastKill": "2026-12-13 20:58:18"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 3791,
-    "lastKill": "2026-12-13 10:23:02"
+    "kills": 3795,
+    "lastKill": "2026-12-13 20:58:18"
   },
   {
     "playerId": "14892840",
@@ -20,8 +20,8 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 2125,
-    "lastKill": "2026-12-13 20:02:26"
+    "kills": 2127,
+    "lastKill": "2026-12-13 20:58:18"
   },
   {
     "playerId": "13173087",
@@ -120,6 +120,12 @@
     "lastKill": "2026-12-13 13:14:48"
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 559,
+    "lastKill": "2026-12-13 20:58:18"
+  },
+  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 558,
@@ -130,12 +136,6 @@
     "username": "Lokirss",
     "kills": 558,
     "lastKill": "2026-12-13 15:14:13"
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 533,
-    "lastKill": "2026-12-13 09:27:58"
   },
   {
     "playerId": "20270104",
@@ -234,6 +234,12 @@
     "lastKill": "2026-12-13 14:13:26"
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 243,
+    "lastKill": "2026-12-13 20:58:18"
+  },
+  {
     "playerId": "21452912",
     "username": "x",
     "kills": 236,
@@ -244,12 +250,6 @@
     "username": "Alternator",
     "kills": 234,
     "lastKill": "2026-12-11 14:09:27"
-  },
-  {
-    "playerId": "12107881",
-    "username": "Jaw",
-    "kills": 229,
-    "lastKill": "2026-12-13 20:02:26"
   },
   {
     "playerId": "8408190",
@@ -442,6 +442,12 @@
     "username": "SmellMySocks",
     "kills": 48,
     "lastKill": "2026-12-10 10:04:37"
+  },
+  {
+    "playerId": "22922068",
+    "username": "Larper",
+    "kills": 43,
+    "lastKill": "2026-12-13 20:58:18"
   },
   {
     "playerId": "21797119",
@@ -1442,12 +1448,6 @@
   {
     "playerId": "20962476",
     "username": "Mittu",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22922068",
-    "username": "Larper",
     "kills": 0,
     "lastKill": null
   },
