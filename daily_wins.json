@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1603
+    "kills": 1742
   },
   {
     "playerId": "19138057",
@@ -40,6 +40,11 @@
     "kills": 69
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 61
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 57
@@ -47,16 +52,11 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 44
+    "kills": 50
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 41
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
     "kills": 41
   },
   {
@@ -67,7 +67,7 @@
   {
     "playerId": "22899152",
     "username": "Mithrajeeth",
-    "kills": 30
+    "kills": 32
   },
   {
     "playerId": "4201869",
@@ -110,9 +110,14 @@
     "kills": 7
   },
   {
+    "playerId": "8084329",
+    "username": "Cicada3301",
+    "kills": 5
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
-    "kills": 3
+    "kills": 4
   },
   {
     "playerId": "22809750",
@@ -782,11 +787,6 @@
   {
     "playerId": "13327781",
     "username": "rickgrimes",
-    "kills": 0
-  },
-  {
-    "playerId": "8084329",
-    "username": "Cicada3301",
     "kills": 0
   },
   {
