@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 69368
+    "kills": 69568
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 9319
+    "kills": 9325
   },
   {
     "playerId": "13173087",
@@ -87,7 +87,7 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 959
+    "kills": 978
   },
   {
     "playerId": "10794529",
@@ -130,14 +130,14 @@
     "kills": 539
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 485
+  },
+  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 483
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 473
   },
   {
     "playerId": "13773720",
@@ -152,12 +152,22 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 425
+    "kills": 446
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 401
   },
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 398
+  },
+  {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 393
   },
   {
     "playerId": "12222122",
@@ -173,16 +183,6 @@
     "playerId": "21700920",
     "username": "seyi-vibez-jr",
     "kills": 380
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 378
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 364
   },
   {
     "playerId": "12107881",
@@ -607,6 +607,11 @@
   {
     "playerId": "499659",
     "username": "foxter",
+    "kills": 2
+  },
+  {
+    "playerId": "7936247",
+    "username": "98Flow",
     "kills": 2
   },
   {
@@ -1057,11 +1062,6 @@
   {
     "playerId": "4653977",
     "username": "MAGATRON",
-    "kills": 0
-  },
-  {
-    "playerId": "7936247",
-    "username": "98Flow",
     "kills": 0
   },
   {
