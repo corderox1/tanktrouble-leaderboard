@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 7872
+    "kills": 8110
   },
   {
     "playerId": "12517909",
@@ -50,6 +50,16 @@
     "kills": 184
   },
   {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 157
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 150
+  },
+  {
     "playerId": "22795586",
     "username": "S1ow",
     "kills": 133
@@ -58,11 +68,6 @@
     "playerId": "2574833",
     "username": "voloding",
     "kills": 129
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 127
   },
   {
     "playerId": "8590474",
@@ -77,12 +82,17 @@
   {
     "playerId": "8084329",
     "username": "Cicada3301",
-    "kills": 93
+    "kills": 107
   },
   {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 91
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 82
   },
   {
     "playerId": "22105718",
@@ -113,11 +123,6 @@
     "playerId": "6919151",
     "username": "SavageSmokie",
     "kills": 72
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 67
   },
   {
     "playerId": "21103294",
@@ -190,6 +195,11 @@
     "kills": 35
   },
   {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 35
+  },
+  {
     "playerId": "17629928",
     "username": "Atomic",
     "kills": 33
@@ -210,11 +220,6 @@
     "kills": 27
   },
   {
-    "playerId": "2885724",
-    "username": "Tankyy",
-    "kills": 27
-  },
-  {
     "playerId": "21516705",
     "username": "AriX",
     "kills": 26
@@ -230,13 +235,13 @@
     "kills": 22
   },
   {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 20
-  },
-  {
     "playerId": "21465536",
     "username": "Alternator",
+    "kills": 21
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
     "kills": 20
   },
   {
@@ -333,11 +338,6 @@
     "playerId": "6522800",
     "username": "Bowtie",
     "kills": 3
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 2
   },
   {
     "playerId": "8779272",

@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3040
+    "kills": 3278
   },
   {
     "playerId": "22902607",
     "username": "Dying",
     "kills": 170
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 157
   },
   {
     "playerId": "22795586",
@@ -50,9 +55,19 @@
     "kills": 57
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 56
+  },
+  {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 55
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 53
   },
   {
     "playerId": "2574833",
@@ -60,19 +75,9 @@
     "kills": 51
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 38
-  },
-  {
     "playerId": "8084329",
     "username": "Cicada3301",
-    "kills": 37
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 33
+    "kills": 51
   },
   {
     "playerId": "12222122",
@@ -95,13 +100,13 @@
     "kills": 26
   },
   {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 20
-  },
-  {
     "playerId": "21465536",
     "username": "Alternator",
+    "kills": 21
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
     "kills": 20
   },
   {
@@ -165,6 +170,11 @@
     "kills": 9
   },
   {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 8
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 8
@@ -218,11 +228,6 @@
     "playerId": "6919151",
     "username": "SavageSmokie",
     "kills": 3
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 2
   },
   {
     "playerId": "8779272",
@@ -1102,11 +1107,6 @@
   {
     "playerId": "8870546",
     "username": "Bleed",
-    "kills": 0
-  },
-  {
-    "playerId": "2885724",
-    "username": "Tankyy",
     "kills": 0
   },
   {

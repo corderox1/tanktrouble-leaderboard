@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35520418,
-    "kills": 44698586,
-    "deaths": 42246953,
-    "suicides": 9476965,
+    "victories": 35520656,
+    "kills": 44698891,
+    "deaths": 42247334,
+    "suicides": 9477034,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 36,
+    "rank": 29,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -778,7 +778,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1739056728,
-    "lastLogin": 1797311301,
+    "lastLogin": 1797366653,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1072,7 +1072,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1736517443,
-    "lastLogin": 1797354584,
+    "lastLogin": 1797368564,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1166,11 +1166,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797277497,
+    "lastForumPost": 1797368207,
     "guest": false,
     "gmLevel": null,
     "created": 1736519234,
-    "lastLogin": 1797356871,
+    "lastLogin": 1797368195,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1276,10 +1276,10 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "victories": 49273,
-    "kills": 71852,
-    "deaths": 81245,
-    "suicides": 19196,
+    "victories": 49428,
+    "kills": 72022,
+    "deaths": 81346,
+    "suicides": 19229,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1415,7 +1415,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1610558160,
-    "lastLogin": 1797357427,
+    "lastLogin": 1797365595,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1914,9 +1914,9 @@
     "playerId": "12222122",
     "username": "--Eddie--",
     "victories": 31031,
-    "kills": 31159,
-    "deaths": 49870,
-    "suicides": 14854,
+    "kills": 31160,
+    "deaths": 49872,
+    "suicides": 14855,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2991,10 +2991,10 @@
   {
     "playerId": "21465536",
     "username": "Alternator",
-    "victories": 12154,
-    "kills": 15395,
-    "deaths": 26117,
-    "suicides": 5286,
+    "victories": 12155,
+    "kills": 15400,
+    "deaths": 26129,
+    "suicides": 5288,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3032,7 +3032,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765636468,
-    "lastLogin": 1797361006,
+    "lastLogin": 1797366091,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 62876,
-    "kills": 107367,
-    "deaths": 109324,
-    "suicides": 28675,
+    "victories": 62891,
+    "kills": 107396,
+    "deaths": 109332,
+    "suicides": 28678,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -6862,10 +6862,10 @@
   {
     "playerId": "8084329",
     "username": "Cicada3301",
-    "victories": 575179,
-    "kills": 589239,
-    "deaths": 50300,
-    "suicides": 10801,
+    "victories": 575193,
+    "kills": 589265,
+    "deaths": 50307,
+    "suicides": 10804,
     "experience": 499527,
     "surrenders": 0,
     "turretColour": {
@@ -7548,10 +7548,10 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "victories": 10718,
-    "kills": 18065,
-    "deaths": 20388,
-    "suicides": 4742,
+    "victories": 10741,
+    "kills": 18101,
+    "deaths": 20423,
+    "suicides": 4755,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -7589,7 +7589,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1782462061,
-    "lastLogin": 1797357375,
+    "lastLogin": 1797367772,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10488,10 +10488,10 @@
   {
     "playerId": "2885724",
     "username": "Tankyy",
-    "victories": 61300,
-    "kills": 88104,
-    "deaths": 68486,
-    "suicides": 24656,
+    "victories": 61308,
+    "kills": 88122,
+    "deaths": 68496,
+    "suicides": 24657,
     "experience": 71485,
     "surrenders": 0,
     "turretColour": {
@@ -10529,7 +10529,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1511583932,
-    "lastLogin": 1797289345,
+    "lastLogin": 1797368052,
     "banned": false,
     "usernameApproved": true,
     "country": "MX"
@@ -11411,7 +11411,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1795530711,
-    "lastLogin": 1797269579,
+    "lastLogin": 1797368755,
     "banned": false,
     "usernameApproved": true,
     "country": null
