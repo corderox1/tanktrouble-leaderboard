@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1910
+    "kills": 2239
   },
   {
     "playerId": "22795586",
     "username": "S1ow",
     "kills": 129
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 125
   },
   {
     "playerId": "13173087",
@@ -20,29 +25,29 @@
     "kills": 112
   },
   {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
+    "playerId": "22902607",
+    "username": "Dying",
     "kills": 108
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 70
+    "kills": 74
   },
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 58
+    "kills": 64
+  },
+  {
+    "playerId": "21251653",
+    "username": "Antikure",
+    "kills": 57
   },
   {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 55
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 54
   },
   {
     "playerId": "19138057",
@@ -70,14 +75,9 @@
     "kills": 18
   },
   {
-    "playerId": "21251653",
-    "username": "Antikure",
-    "kills": 16
-  },
-  {
     "playerId": "19425584",
     "username": "_Eddie_",
-    "kills": 12
+    "kills": 14
   },
   {
     "playerId": "14892840",
@@ -110,6 +110,16 @@
     "kills": 9
   },
   {
+    "playerId": "21077567",
+    "username": "Runner",
+    "kills": 9
+  },
+  {
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 8
+  },
+  {
     "playerId": "4201869",
     "username": "dvi9311",
     "kills": 7
@@ -122,6 +132,11 @@
   {
     "playerId": "1185396",
     "username": "rhak",
+    "kills": 6
+  },
+  {
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
     "kills": 6
   },
   {
@@ -143,11 +158,6 @@
     "playerId": "22651240",
     "username": "WiIlyWonkaBar",
     "kills": 4
-  },
-  {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
-    "kills": 1
   },
   {
     "playerId": "22710399",
@@ -965,11 +975,6 @@
     "kills": 0
   },
   {
-    "playerId": "21077567",
-    "username": "Runner",
-    "kills": 0
-  },
-  {
     "playerId": "20869330",
     "username": "-Blackjack-",
     "kills": 0
@@ -1177,11 +1182,6 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 0
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
     "kills": 0
   },
   {
