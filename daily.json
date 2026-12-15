@@ -2,8 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 153,
-    "lastKill": "2026-12-15 01:43:21"
+    "kills": 293,
+    "lastKill": "2026-12-15 02:38:51"
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 69,
+    "lastKill": "2026-12-15 02:38:51"
   },
   {
     "playerId": "22899152",
@@ -14,19 +20,13 @@
   {
     "playerId": "22795586",
     "username": "S1ow",
-    "kills": 35,
-    "lastKill": "2026-12-15 01:43:21"
+    "kills": 52,
+    "lastKill": "2026-12-15 02:38:51"
   },
   {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 31,
-    "lastKill": "2026-12-15 01:43:21"
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 20,
     "lastKill": "2026-12-15 01:43:21"
   },
   {
@@ -40,6 +40,12 @@
     "username": "The_Mayank",
     "kills": 9,
     "lastKill": "2026-12-15 01:43:21"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 7,
+    "lastKill": "2026-12-15 02:38:51"
   },
   {
     "playerId": "22710399",
@@ -1178,12 +1184,6 @@
   {
     "playerId": "19173281",
     "username": "citicaca",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "19138057",
-    "username": "Flamescion",
     "kills": 0,
     "lastKill": null
   },
