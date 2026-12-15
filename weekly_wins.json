@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4832
+    "kills": 4968
   },
   {
     "playerId": "12517909",
     "username": "Crip",
     "kills": 285
+  },
+  {
+    "playerId": "22899152",
+    "username": "Mithrajeeth",
+    "kills": 191
   },
   {
     "playerId": "21251653",
@@ -18,11 +23,6 @@
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 176
-  },
-  {
-    "playerId": "22899152",
-    "username": "Mithrajeeth",
-    "kills": 149
   },
   {
     "playerId": "19726920",
@@ -37,7 +37,7 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 100
+    "kills": 106
   },
   {
     "playerId": "22077521",
@@ -195,6 +195,16 @@
     "kills": 23
   },
   {
+    "playerId": "22795586",
+    "username": "S1ow",
+    "kills": 22
+  },
+  {
+    "playerId": "22047175",
+    "username": "biscuit",
+    "kills": 20
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 17
@@ -235,6 +245,11 @@
     "kills": 11
   },
   {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 10
+  },
+  {
     "playerId": "10653124",
     "username": "SoulPanda",
     "kills": 10
@@ -250,14 +265,14 @@
     "kills": 8
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 6
+  },
+  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 5
-  },
-  {
-    "playerId": "22795586",
-    "username": "S1ow",
-    "kills": 4
   },
   {
     "playerId": "6522800",
@@ -447,11 +462,6 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "kills": 0
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
     "kills": 0
   },
   {
@@ -965,11 +975,6 @@
     "kills": 0
   },
   {
-    "playerId": "22047175",
-    "username": "biscuit",
-    "kills": 0
-  },
-  {
     "playerId": "22056849",
     "username": "Preww",
     "kills": 0
@@ -1152,11 +1157,6 @@
   {
     "playerId": "21890228",
     "username": "tsk",
-    "kills": 0
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
     "kills": 0
   },
   {
