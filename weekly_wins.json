@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 7706
+    "kills": 7872
   },
   {
     "playerId": "12517909",
@@ -30,14 +30,14 @@
     "kills": 233
   },
   {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 209
+  },
+  {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 205
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
-    "kills": 204
   },
   {
     "playerId": "13173087",
@@ -47,7 +47,7 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 178
+    "kills": 184
   },
   {
     "playerId": "22795586",
@@ -62,7 +62,12 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 118
+    "kills": 127
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 116
   },
   {
     "playerId": "22937547",
@@ -70,9 +75,9 @@
     "kills": 116
   },
   {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 99
+    "playerId": "8084329",
+    "username": "Cicada3301",
+    "kills": 93
   },
   {
     "playerId": "12107881",
@@ -102,7 +107,7 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 74
+    "kills": 75
   },
   {
     "playerId": "6919151",
@@ -110,8 +115,8 @@
     "kills": 72
   },
   {
-    "playerId": "8084329",
-    "username": "Cicada3301",
+    "playerId": "4381511",
+    "username": "interpreneur",
     "kills": 67
   },
   {
@@ -190,9 +195,9 @@
     "kills": 33
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 29
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 31
   },
   {
     "playerId": "21508277",
@@ -230,6 +235,11 @@
     "kills": 20
   },
   {
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 20
+  },
+  {
     "playerId": "20011985",
     "username": "BroUrDed",
     "kills": 20
@@ -238,11 +248,6 @@
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 20
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 19
   },
   {
     "playerId": "22053927",
@@ -310,11 +315,6 @@
     "kills": 6
   },
   {
-    "playerId": "21465536",
-    "username": "Alternator",
-    "kills": 6
-  },
-  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 5
@@ -333,6 +333,11 @@
     "playerId": "6522800",
     "username": "Bowtie",
     "kills": 3
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 2
   },
   {
     "playerId": "8779272",
@@ -422,11 +427,6 @@
   {
     "playerId": "8502796",
     "username": "_-YourDestruction-_",
-    "kills": 0
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
     "kills": 0
   },
   {

@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 71685
+    "kills": 71851
   },
   {
     "playerId": "22902607",
@@ -22,7 +22,7 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 2066
+    "kills": 2083
   },
   {
     "playerId": "12517909",
@@ -42,7 +42,7 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 1430
+    "kills": 1432
   },
   {
     "playerId": "21508277",
@@ -55,14 +55,14 @@
     "kills": 1264
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 1171
+  },
+  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 1166
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 1162
   },
   {
     "playerId": "22710399",
@@ -72,17 +72,17 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 1072
+    "kills": 1077
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 1046
   },
   {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 1043
-  },
-  {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 1040
   },
   {
     "playerId": "22044303",
@@ -97,7 +97,7 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 848
+    "kills": 886
   },
   {
     "playerId": "22809750",
@@ -127,7 +127,7 @@
   {
     "playerId": "21465536",
     "username": "Alternator",
-    "kills": 545
+    "kills": 559
   },
   {
     "playerId": "6776098",
@@ -165,19 +165,19 @@
     "kills": 437
   },
   {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 417
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 418
   },
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 417
+    "kills": 418
   },
   {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 406
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 417
   },
   {
     "playerId": "21251653",
@@ -340,6 +340,11 @@
     "kills": 108
   },
   {
+    "playerId": "8084329",
+    "username": "Cicada3301",
+    "kills": 107
+  },
+  {
     "playerId": "22651240",
     "username": "WiIlyWonkaBar",
     "kills": 105
@@ -368,11 +373,6 @@
     "playerId": "21839393",
     "username": "notnothing",
     "kills": 83
-  },
-  {
-    "playerId": "8084329",
-    "username": "Cicada3301",
-    "kills": 81
   },
   {
     "playerId": "20111777",
