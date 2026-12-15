@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35516172,
-    "kills": 44692985,
-    "deaths": 42239725,
-    "suicides": 9475548,
+    "victories": 35516355,
+    "kills": 44693190,
+    "deaths": 42240011,
+    "suicides": 9475606,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 0,
+    "rank": 7,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -1227,10 +1227,10 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "victories": 82821,
-    "kills": 124336,
-    "deaths": 144019,
-    "suicides": 30851,
+    "victories": 82831,
+    "kills": 124345,
+    "deaths": 144027,
+    "suicides": 30852,
     "experience": 1222,
     "surrenders": 0,
     "turretColour": {
@@ -1472,10 +1472,10 @@
   {
     "playerId": "3660774",
     "username": "Sc4r",
-    "victories": 69694,
-    "kills": 115501,
-    "deaths": 120998,
-    "suicides": 26588,
+    "victories": 69700,
+    "kills": 115506,
+    "deaths": 121008,
+    "suicides": 26589,
     "experience": 11078,
     "surrenders": 0,
     "turretColour": {
@@ -1513,7 +1513,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1526083311,
-    "lastLogin": 1796958154,
+    "lastLogin": 1797299022,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -2738,7 +2738,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1728937767,
-    "lastLogin": 1796969347,
+    "lastLogin": 1797297776,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3628,10 +3628,10 @@
   {
     "playerId": "21796745",
     "username": "Sleeze",
-    "victories": 3266,
-    "kills": 3709,
-    "deaths": 3200,
-    "suicides": 658,
+    "victories": 3267,
+    "kills": 3714,
+    "deaths": 3205,
+    "suicides": 661,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3669,7 +3669,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1774380918,
-    "lastLogin": 1794804685,
+    "lastLogin": 1797298663,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4363,17 +4363,17 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 34424,
-    "kills": 51588,
-    "deaths": 62046,
-    "suicides": 16267,
+    "victories": 34429,
+    "kills": 51601,
+    "deaths": 62055,
+    "suicides": 16268,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "image",
-      "rawValue": "0xddb135 43",
-      "numericValue": "0xddb135",
-      "imageValue": "43"
+      "type": "numeric",
+      "rawValue": "0x999999",
+      "numericValue": "0x999999",
+      "imageValue": ""
     },
     "treadColour": {
       "type": "image",
@@ -4383,8 +4383,8 @@
     },
     "baseColour": {
       "type": "numeric",
-      "rawValue": "0xa2c4ff",
-      "numericValue": "0xa2c4ff",
+      "rawValue": "0x666666",
+      "numericValue": "0x666666",
       "imageValue": ""
     },
     "turretAccessory": "166",
@@ -8969,10 +8969,10 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "victories": 16953,
-    "kills": 24417,
-    "deaths": 15534,
-    "suicides": 5841,
+    "victories": 16959,
+    "kills": 24428,
+    "deaths": 15541,
+    "suicides": 5845,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
