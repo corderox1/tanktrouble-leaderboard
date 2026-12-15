@@ -2,8 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 293,
-    "lastKill": "2026-12-15 02:38:51"
+    "kills": 514,
+    "lastKill": "2026-12-15 03:37:21"
+  },
+  {
+    "playerId": "22795586",
+    "username": "S1ow",
+    "kills": 150,
+    "lastKill": "2026-12-15 03:37:21"
   },
   {
     "playerId": "14752951",
@@ -18,12 +24,6 @@
     "lastKill": "2026-12-15 01:43:21"
   },
   {
-    "playerId": "22795586",
-    "username": "S1ow",
-    "kills": 52,
-    "lastKill": "2026-12-15 02:38:51"
-  },
-  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 31,
@@ -36,6 +36,12 @@
     "lastKill": "2026-12-15 01:43:21"
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 10,
+    "lastKill": "2026-12-15 03:37:21"
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 9,
@@ -46,6 +52,12 @@
     "username": "Flamescion",
     "kills": 7,
     "lastKill": "2026-12-15 02:38:51"
+  },
+  {
+    "playerId": "3447584",
+    "username": "Will-Men",
+    "kills": 1,
+    "lastKill": "2026-12-15 03:37:21"
   },
   {
     "playerId": "22710399",
@@ -1356,12 +1368,6 @@
     "lastKill": null
   },
   {
-    "playerId": "3447584",
-    "username": "Will-Men",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 0,
@@ -1418,12 +1424,6 @@
   {
     "playerId": "22945539",
     "username": "Natty",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
     "kills": 0,
     "lastKill": null
   },

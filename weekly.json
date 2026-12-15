@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6325,
-    "lastKill": "2026-12-15 02:38:51"
+    "kills": 6546,
+    "lastKill": "2026-12-15 03:37:21"
   },
   {
     "playerId": "14752951",
@@ -54,6 +54,12 @@
     "lastKill": "2026-12-14 16:08:14"
   },
   {
+    "playerId": "22795586",
+    "username": "S1ow",
+    "kills": 161,
+    "lastKill": "2026-12-15 03:37:21"
+  },
+  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 159,
@@ -90,6 +96,12 @@
     "lastKill": "2026-12-14 09:23:16"
   },
   {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 111,
+    "lastKill": "2026-12-15 03:37:21"
+  },
+  {
     "playerId": "2574833",
     "username": "voloding",
     "kills": 110,
@@ -112,12 +124,6 @@
     "username": "Cicada3301",
     "kills": 104,
     "lastKill": "2026-12-14 12:17:24"
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 101,
-    "lastKill": "2026-12-14 11:20:01"
   },
   {
     "playerId": "6919151",
@@ -202,12 +208,6 @@
     "username": "3w0n",
     "kills": 66,
     "lastKill": "2026-12-14 15:08:26"
-  },
-  {
-    "playerId": "22795586",
-    "username": "S1ow",
-    "kills": 63,
-    "lastKill": "2026-12-15 02:38:51"
   },
   {
     "playerId": "4381511",
@@ -358,6 +358,12 @@
     "username": "Catalyst",
     "kills": 1,
     "lastKill": "2026-12-14 08:24:11"
+  },
+  {
+    "playerId": "3447584",
+    "username": "Will-Men",
+    "kills": 1,
+    "lastKill": "2026-12-15 03:37:21"
   },
   {
     "playerId": "22710399",
@@ -1394,12 +1400,6 @@
   {
     "playerId": "21890228",
     "username": "tsk",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3447584",
-    "username": "Will-Men",
     "kills": 0,
     "lastKill": null
   },
