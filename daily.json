@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 514,
-    "lastKill": "2026-12-15 03:37:21"
+    "kills": 685,
+    "lastKill": "2026-12-15 04:33:51"
   },
   {
     "playerId": "22795586",
@@ -24,10 +24,28 @@
     "lastKill": "2026-12-15 01:43:21"
   },
   {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 38,
+    "lastKill": "2026-12-15 04:33:52"
+  },
+  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 31,
     "lastKill": "2026-12-15 01:43:21"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 27,
+    "lastKill": "2026-12-15 04:33:52"
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 20,
+    "lastKill": "2026-12-15 04:33:52"
   },
   {
     "playerId": "1185396",
@@ -48,10 +66,16 @@
     "lastKill": "2026-12-15 01:43:21"
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 7,
-    "lastKill": "2026-12-15 02:38:51"
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 2,
+    "lastKill": "2026-12-15 04:33:51"
+  },
+  {
+    "playerId": "22845692",
+    "username": "vincible",
+    "kills": 1,
+    "lastKill": "2026-12-15 04:33:52"
   },
   {
     "playerId": "3447584",
@@ -152,12 +176,6 @@
   {
     "playerId": "19425584",
     "username": "_Eddie_",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
     "kills": 0,
     "lastKill": null
   },
@@ -900,12 +918,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "4128764",
     "username": "Bulletio",
     "kills": 0,
@@ -1182,12 +1194,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 0,
@@ -1274,12 +1280,6 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22845692",
-    "username": "vincible",
     "kills": 0,
     "lastKill": null
   },

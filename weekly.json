@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6546,
-    "lastKill": "2026-12-15 03:37:21"
+    "kills": 6717,
+    "lastKill": "2026-12-15 04:33:51"
   },
   {
     "playerId": "14752951",
@@ -24,22 +24,22 @@
     "lastKill": "2026-12-14 22:49:09"
   },
   {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 309,
+    "lastKill": "2026-12-15 04:33:52"
+  },
+  {
     "playerId": "22899152",
     "username": "Mithrajeeth",
     "kills": 293,
     "lastKill": "2026-12-15 01:43:21"
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 271,
-    "lastKill": "2026-12-14 13:12:58"
-  },
-  {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 250,
-    "lastKill": "2026-12-15 02:38:51"
+    "kills": 270,
+    "lastKill": "2026-12-15 04:33:52"
   },
   {
     "playerId": "22937547",
@@ -52,6 +52,12 @@
     "username": "Astra",
     "kills": 184,
     "lastKill": "2026-12-14 16:08:14"
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 168,
+    "lastKill": "2026-12-15 04:33:52"
   },
   {
     "playerId": "22795586",
@@ -76,12 +82,6 @@
     "username": "L_Shy_P",
     "kills": 156,
     "lastKill": "2026-12-14 07:28:32"
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 148,
-    "lastKill": "2026-12-14 05:32:53"
   },
   {
     "playerId": "21103294",
@@ -336,6 +336,12 @@
     "lastKill": "2026-12-14 19:54:21"
   },
   {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 2,
+    "lastKill": "2026-12-15 04:33:51"
+  },
+  {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 2,
@@ -358,6 +364,12 @@
     "username": "Catalyst",
     "kills": 1,
     "lastKill": "2026-12-14 08:24:11"
+  },
+  {
+    "playerId": "22845692",
+    "username": "vincible",
+    "kills": 1,
+    "lastKill": "2026-12-15 04:33:52"
   },
   {
     "playerId": "3447584",
@@ -428,12 +440,6 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
     "kills": 0,
     "lastKill": null
   },
@@ -1316,12 +1322,6 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22845692",
-    "username": "vincible",
     "kills": 0,
     "lastKill": null
   },
