@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4280
+    "kills": 4446
   },
   {
     "playerId": "22902607",
@@ -85,6 +85,11 @@
     "kills": 51
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 49
+  },
+  {
     "playerId": "22716354",
     "username": "Alrighty_",
     "kills": 45
@@ -95,9 +100,9 @@
     "kills": 43
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 40
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 42
   },
   {
     "playerId": "12222122",
@@ -155,6 +160,11 @@
     "kills": 19
   },
   {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 19
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 14
@@ -190,24 +200,19 @@
     "kills": 9
   },
   {
-    "playerId": "21077567",
-    "username": "Runner",
+    "playerId": "1341685",
+    "username": "supervolcano",
     "kills": 9
   },
   {
-    "playerId": "4201869",
-    "username": "dvi9311",
+    "playerId": "21077567",
+    "username": "Runner",
     "kills": 9
   },
   {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 8
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 7
   },
   {
     "playerId": "22105718",
@@ -837,11 +842,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0
   },
   {

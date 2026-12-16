@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5649,
-    "lastKill": "2026-12-15 20:59:18"
+    "kills": 5941,
+    "lastKill": "2026-12-15 21:59:27"
   },
   {
     "playerId": "22902607",
@@ -96,6 +96,12 @@
     "lastKill": "2026-12-15 14:14:56"
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 98,
+    "lastKill": "2026-12-15 21:59:27"
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 95,
@@ -106,6 +112,12 @@
     "username": "Cicada3301",
     "kills": 93,
     "lastKill": "2026-12-15 15:13:21"
+  },
+  {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 81,
+    "lastKill": "2026-12-15 21:59:27"
   },
   {
     "playerId": "21940268",
@@ -132,12 +144,6 @@
     "lastKill": "2026-12-15 15:13:21"
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 66,
-    "lastKill": "2026-12-15 20:59:18"
-  },
-  {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 64,
@@ -148,6 +154,12 @@
     "username": "Alrighty_",
     "kills": 64,
     "lastKill": "2026-12-15 20:03:26"
+  },
+  {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 54,
+    "lastKill": "2026-12-15 21:59:27"
   },
   {
     "playerId": "20984454",
@@ -186,12 +198,6 @@
     "lastKill": "2026-12-15 12:18:36"
   },
   {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 32,
-    "lastKill": "2026-12-15 20:59:18"
-  },
-  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 31,
@@ -210,6 +216,12 @@
     "lastKill": "2026-12-15 16:09:13"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 25,
+    "lastKill": "2026-12-15 21:59:27"
+  },
+  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 22,
@@ -220,12 +232,6 @@
     "username": "AriX",
     "kills": 20,
     "lastKill": "2026-12-15 09:23:21"
-  },
-  {
-    "playerId": "4201869",
-    "username": "dvi9311",
-    "kills": 18,
-    "lastKill": "2026-12-15 18:03:55"
   },
   {
     "playerId": "22809750",
@@ -1004,12 +1010,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0,
     "lastKill": null
   },
