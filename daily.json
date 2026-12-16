@@ -2,8 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3097,
-    "lastKill": "2026-12-16 09:34:12"
+    "kills": 3494,
+    "lastKill": "2026-12-16 10:33:23"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 431,
+    "lastKill": "2026-12-16 10:33:23"
   },
   {
     "playerId": "14892840",
@@ -12,16 +18,10 @@
     "lastKill": "2026-12-16 08:34:15"
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 372,
-    "lastKill": "2026-12-16 09:34:12"
-  },
-  {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 309,
-    "lastKill": "2026-12-16 09:34:12"
+    "kills": 399,
+    "lastKill": "2026-12-16 10:33:23"
   },
   {
     "playerId": "22472796",
@@ -32,8 +32,8 @@
   {
     "playerId": "21251653",
     "username": "Antikure",
-    "kills": 118,
-    "lastKill": "2026-12-16 08:34:15"
+    "kills": 212,
+    "lastKill": "2026-12-16 10:33:23"
   },
   {
     "playerId": "22694251",
@@ -48,16 +48,28 @@
     "lastKill": "2026-12-16 07:34:16"
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 40,
+    "lastKill": "2026-12-16 10:33:23"
+  },
+  {
     "playerId": "21516705",
     "username": "AriX",
     "kills": 38,
     "lastKill": "2026-12-16 06:33:55"
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 36,
-    "lastKill": "2026-12-16 09:34:12"
+    "playerId": "21103294",
+    "username": "FATAI169",
+    "kills": 31,
+    "lastKill": "2026-12-16 10:33:23"
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 30,
+    "lastKill": "2026-12-16 10:33:23"
   },
   {
     "playerId": "4201869",
@@ -114,10 +126,10 @@
     "lastKill": "2026-12-16 03:43:41"
   },
   {
-    "playerId": "21103294",
-    "username": "FATAI169",
-    "kills": 2,
-    "lastKill": "2026-12-16 09:34:12"
+    "playerId": "21700920",
+    "username": "seyi-vibez-jr",
+    "kills": 4,
+    "lastKill": "2026-12-16 10:33:23"
   },
   {
     "playerId": "7559374",
@@ -130,6 +142,12 @@
     "username": "WillyWonkaBar",
     "kills": 2,
     "lastKill": "2026-12-16 07:34:16"
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 2,
+    "lastKill": "2026-12-16 10:33:23"
   },
   {
     "playerId": "21890228",
@@ -230,12 +248,6 @@
   {
     "playerId": "12331664",
     "username": "Reds",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
     "kills": 0,
     "lastKill": null
   },
@@ -548,12 +560,6 @@
   {
     "playerId": "15878197",
     "username": "kamarov",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21700920",
-    "username": "seyi-vibez-jr",
     "kills": 0,
     "lastKill": null
   },
@@ -1238,12 +1244,6 @@
   {
     "playerId": "21102229",
     "username": "Palestinene",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
     "kills": 0,
     "lastKill": null
   },
