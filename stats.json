@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35522279,
-    "kills": 44700821,
-    "deaths": 42249985,
-    "suicides": 9477544,
+    "victories": 35522405,
+    "kills": 44701008,
+    "deaths": 42250164,
+    "suicides": 9477583,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 26259,
-    "kills": 38532,
-    "deaths": 31055,
-    "suicides": 8034,
+    "victories": 26261,
+    "kills": 38544,
+    "deaths": 31069,
+    "suicides": 8038,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3179,7 +3179,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1587585065,
-    "lastLogin": 1797361634,
+    "lastLogin": 1797403881,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8373,7 +8373,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1590515111,
-    "lastLogin": 1797283271,
+    "lastLogin": 1797404043,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 19019,
-    "kills": 18315,
-    "deaths": 26790,
-    "suicides": 7094,
+    "victories": 19056,
+    "kills": 18374,
+    "deaths": 26855,
+    "suicides": 7106,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11811,10 +11811,10 @@
   {
     "playerId": "14752951",
     "username": "William14",
-    "victories": 35777,
-    "kills": 112420,
-    "deaths": 82295,
-    "suicides": 21696,
+    "victories": 35803,
+    "kills": 112482,
+    "deaths": 82352,
+    "suicides": 21710,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
