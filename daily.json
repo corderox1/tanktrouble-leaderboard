@@ -2,26 +2,38 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1220,
-    "lastKill": "2026-12-16 05:39:03"
+    "kills": 1676,
+    "lastKill": "2026-12-16 06:33:55"
   },
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 145,
-    "lastKill": "2026-12-16 04:42:46"
+    "kills": 224,
+    "lastKill": "2026-12-16 06:33:55"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 133,
-    "lastKill": "2026-12-16 05:39:03"
+    "kills": 222,
+    "lastKill": "2026-12-16 06:33:55"
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 68,
-    "lastKill": "2026-12-16 05:39:03"
+    "kills": 134,
+    "lastKill": "2026-12-16 06:33:55"
+  },
+  {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 79,
+    "lastKill": "2026-12-16 06:33:55"
+  },
+  {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 38,
+    "lastKill": "2026-12-16 06:33:55"
   },
   {
     "playerId": "6776098",
@@ -42,10 +54,10 @@
     "lastKill": "2026-12-16 01:49:37"
   },
   {
-    "playerId": "21516705",
-    "username": "AriX",
-    "kills": 5,
-    "lastKill": "2026-12-16 04:42:46"
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 11,
+    "lastKill": "2026-12-16 06:33:55"
   },
   {
     "playerId": "3447584",
@@ -58,6 +70,12 @@
     "username": "Catalyst",
     "kills": 2,
     "lastKill": "2026-12-16 04:42:46"
+  },
+  {
+    "playerId": "20843843",
+    "username": "Dark-Reaper99",
+    "kills": 2,
+    "lastKill": "2026-12-16 06:33:55"
   },
   {
     "playerId": "22710399",
@@ -158,12 +176,6 @@
   {
     "playerId": "17953682",
     "username": "hohi",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
     "kills": 0,
     "lastKill": null
   },
@@ -882,12 +894,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "4128764",
     "username": "Bulletio",
     "kills": 0,
@@ -1232,12 +1238,6 @@
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20843843",
-    "username": "Dark-Reaper99",
     "kills": 0,
     "lastKill": null
   },
