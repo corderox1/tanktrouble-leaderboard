@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4616,
-    "lastKill": "2026-12-16 13:24:28"
+    "kills": 4890,
+    "lastKill": "2026-12-16 14:23:28"
   },
   {
     "playerId": "22902607",
@@ -42,6 +42,12 @@
     "lastKill": "2026-12-16 13:24:28"
   },
   {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 124,
+    "lastKill": "2026-12-16 14:23:28"
+  },
+  {
     "playerId": "2574833",
     "username": "voloding",
     "kills": 123,
@@ -60,10 +66,10 @@
     "lastKill": "2026-12-16 12:28:30"
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 102,
-    "lastKill": "2026-12-16 13:24:28"
+    "playerId": "20111777",
+    "username": "Trizz",
+    "kills": 92,
+    "lastKill": "2026-12-16 14:23:28"
   },
   {
     "playerId": "22105718",
@@ -72,10 +78,22 @@
     "lastKill": "2026-12-16 13:24:28"
   },
   {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 79,
+    "lastKill": "2026-12-16 14:23:28"
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 75,
     "lastKill": "2026-12-16 12:28:30"
+  },
+  {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 73,
+    "lastKill": "2026-12-16 14:23:28"
   },
   {
     "playerId": "10794529",
@@ -102,16 +120,10 @@
     "lastKill": "2026-12-16 12:28:30"
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 48,
-    "lastKill": "2026-12-16 13:24:28"
-  },
-  {
-    "playerId": "20111777",
-    "username": "Trizz",
-    "kills": 47,
-    "lastKill": "2026-12-16 07:34:16"
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 39,
+    "lastKill": "2026-12-16 14:23:28"
   },
   {
     "playerId": "21516705",
@@ -138,6 +150,12 @@
     "lastKill": "2026-12-16 08:34:15"
   },
   {
+    "playerId": "3617624",
+    "username": "Envy",
+    "kills": 24,
+    "lastKill": "2026-12-16 14:23:28"
+  },
+  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 20,
@@ -148,6 +166,12 @@
     "username": "frogcatchflies",
     "kills": 17,
     "lastKill": "2026-12-16 05:39:03"
+  },
+  {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 16,
+    "lastKill": "2026-12-16 14:23:28"
   },
   {
     "playerId": "12107881",
@@ -408,12 +432,6 @@
     "lastKill": null
   },
   {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "1051525",
     "username": "NoonooKJ",
     "kills": 0,
@@ -624,12 +642,6 @@
     "lastKill": null
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "1609300",
     "username": "Turbo-Rambo",
     "kills": 0,
@@ -668,12 +680,6 @@
   {
     "playerId": "4067875",
     "username": "NelFusion",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3617624",
-    "username": "Envy",
     "kills": 0,
     "lastKill": null
   },
@@ -1304,12 +1310,6 @@
   {
     "playerId": "8870546",
     "username": "Bleed",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "2885724",
-    "username": "Tankyy",
     "kills": 0,
     "lastKill": null
   },
