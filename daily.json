@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2489,
-    "lastKill": "2026-12-16 08:34:15"
+    "kills": 3097,
+    "lastKill": "2026-12-16 09:34:12"
   },
   {
     "playerId": "14892840",
@@ -14,14 +14,14 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 338,
-    "lastKill": "2026-12-16 08:34:15"
+    "kills": 372,
+    "lastKill": "2026-12-16 09:34:12"
   },
   {
     "playerId": "14752951",
     "username": "William14",
-    "kills": 284,
-    "lastKill": "2026-12-16 08:34:15"
+    "kills": 309,
+    "lastKill": "2026-12-16 09:34:12"
   },
   {
     "playerId": "22472796",
@@ -54,10 +54,22 @@
     "lastKill": "2026-12-16 06:33:55"
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 36,
+    "lastKill": "2026-12-16 09:34:12"
+  },
+  {
     "playerId": "4201869",
     "username": "dvi9311",
     "kills": 28,
     "lastKill": "2026-12-16 08:34:15"
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 20,
+    "lastKill": "2026-12-16 09:34:12"
   },
   {
     "playerId": "6776098",
@@ -90,12 +102,6 @@
     "lastKill": "2026-12-16 08:34:15"
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 8,
-    "lastKill": "2026-12-16 08:34:15"
-  },
-  {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 8,
@@ -106,6 +112,12 @@
     "username": "Will-Men",
     "kills": 5,
     "lastKill": "2026-12-16 03:43:41"
+  },
+  {
+    "playerId": "21103294",
+    "username": "FATAI169",
+    "kills": 2,
+    "lastKill": "2026-12-16 09:34:12"
   },
   {
     "playerId": "7559374",
@@ -446,12 +458,6 @@
   {
     "playerId": "3162693",
     "username": "commander",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21103294",
-    "username": "FATAI169",
     "kills": 0,
     "lastKill": null
   },
@@ -1256,12 +1262,6 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
     "kills": 0,
     "lastKill": null
   },
