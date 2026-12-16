@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35521200,
-    "kills": 44699479,
-    "deaths": 42248112,
-    "suicides": 9477171,
+    "victories": 35521409,
+    "kills": 44699705,
+    "deaths": 42248558,
+    "suicides": 9477252,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 42,
+    "rank": 27,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67194,
-    "kills": 141970,
-    "deaths": 101020,
-    "suicides": 31326,
+    "victories": 67199,
+    "kills": 141981,
+    "deaths": 101027,
+    "suicides": 31330,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3677,10 +3677,10 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "victories": 7746,
-    "kills": 11471,
-    "deaths": 5336,
-    "suicides": 1111,
+    "victories": 7785,
+    "kills": 11524,
+    "deaths": 5380,
+    "suicides": 1119,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11150,7 +11150,7 @@
       "imageValue": ""
     },
     "turretAccessory": "0",
-    "barrelAccessory": "0",
+    "barrelAccessory": "23",
     "frontAccessory": "0",
     "backAccessory": "0",
     "treadAccessory": "0",
@@ -11166,7 +11166,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794452102,
-    "lastLogin": 1797353457,
+    "lastLogin": 1797385258,
     "banned": false,
     "usernameApproved": true,
     "country": null
