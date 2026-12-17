@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35526805,
-    "kills": 44706875,
-    "deaths": 42258093,
-    "suicides": 9478992,
+    "victories": 35526911,
+    "kills": 44707003,
+    "deaths": 42258308,
+    "suicides": 9479034,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2738,7 +2738,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1728937767,
-    "lastLogin": 1797447728,
+    "lastLogin": 1797472516,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -2885,7 +2885,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1519900532,
-    "lastLogin": 1796763228,
+    "lastLogin": 1797471150,
     "banned": false,
     "usernameApproved": true,
     "country": "DK"
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67239,
-    "kills": 142042,
-    "deaths": 101070,
-    "suicides": 31339,
+    "victories": 67266,
+    "kills": 142081,
+    "deaths": 101096,
+    "suicides": 31349,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
