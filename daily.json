@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 329,
-    "lastKill": "2026-12-17 01:54:55"
+    "kills": 529,
+    "lastKill": "2026-12-17 02:54:15"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 183,
-    "lastKill": "2026-12-17 01:54:55"
+    "kills": 221,
+    "lastKill": "2026-12-17 02:54:15"
   },
   {
     "playerId": "23018256",
@@ -32,8 +32,14 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
+    "kills": 3,
+    "lastKill": "2026-12-17 02:54:15"
+  },
+  {
+    "playerId": "21673346",
+    "username": "KaneKalon",
     "kills": 1,
-    "lastKill": "2026-12-17 00:58:39"
+    "lastKill": "2026-12-17 02:54:15"
   },
   {
     "playerId": "22710399",
@@ -1226,12 +1232,6 @@
   {
     "playerId": "1177269",
     "username": "Redwind",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21673346",
-    "username": "KaneKalon",
     "kills": 0,
     "lastKill": null
   },
