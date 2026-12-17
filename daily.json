@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6588,
-    "lastKill": "2026-12-16 22:08:29"
+    "kills": 6775,
+    "lastKill": "2026-12-16 23:07:52"
   },
   {
     "playerId": "22902607",
@@ -20,8 +20,8 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 403,
-    "lastKill": "2026-12-16 08:34:15"
+    "kills": 406,
+    "lastKill": "2026-12-16 23:07:52"
   },
   {
     "playerId": "22472796",
@@ -78,6 +78,12 @@
     "lastKill": "2026-12-16 16:19:00"
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 112,
+    "lastKill": "2026-12-16 23:07:52"
+  },
+  {
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 111,
@@ -112,6 +118,12 @@
     "username": "Escape",
     "kills": 84,
     "lastKill": "2026-12-16 13:24:28"
+  },
+  {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 81,
+    "lastKill": "2026-12-16 23:07:52"
   },
   {
     "playerId": "20269995",
@@ -150,10 +162,10 @@
     "lastKill": "2026-12-16 12:28:30"
   },
   {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 44,
-    "lastKill": "2026-12-16 16:19:00"
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 50,
+    "lastKill": "2026-12-16 23:07:52"
   },
   {
     "playerId": "21516705",
@@ -166,12 +178,6 @@
     "username": "Invincible",
     "kills": 34,
     "lastKill": "2026-12-16 12:28:30"
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 34,
-    "lastKill": "2026-12-16 13:24:28"
   },
   {
     "playerId": "4201869",
@@ -192,6 +198,12 @@
     "lastKill": "2026-12-16 14:23:28"
   },
   {
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 21,
+    "lastKill": "2026-12-16 23:07:52"
+  },
+  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 20,
@@ -204,16 +216,16 @@
     "lastKill": "2026-12-16 22:08:29"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 14,
+    "lastKill": "2026-12-16 23:07:52"
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 13,
     "lastKill": "2026-12-16 03:43:41"
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 12,
-    "lastKill": "2026-12-16 01:49:37"
   },
   {
     "playerId": "9066291",
@@ -268,6 +280,12 @@
     "username": "-Trippy-",
     "kills": 3,
     "lastKill": "2026-12-16 17:18:26"
+  },
+  {
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 2,
+    "lastKill": "2026-12-16 23:07:52"
   },
   {
     "playerId": "7559374",
@@ -392,12 +410,6 @@
   {
     "playerId": "8502796",
     "username": "_-YourDestruction-_",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
     "kills": 0,
     "lastKill": null
   },
@@ -960,12 +972,6 @@
     "lastKill": null
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "13327781",
     "username": "rickgrimes",
     "kills": 0,
@@ -1124,12 +1130,6 @@
   {
     "playerId": "21727981",
     "username": "YHWH",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
     "kills": 0,
     "lastKill": null
   },
