@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 20687,
-    "lastKill": "2026-12-17 05:44:06"
+    "kills": 21025,
+    "lastKill": "2026-12-17 06:44:09"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1296,
-    "lastKill": "2026-12-17 05:44:06"
+    "kills": 1388,
+    "lastKill": "2026-12-17 06:44:09"
   },
   {
     "playerId": "14752951",
@@ -20,14 +20,14 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 880,
-    "lastKill": "2026-12-17 05:44:06"
+    "kills": 907,
+    "lastKill": "2026-12-17 06:44:09"
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 817,
-    "lastKill": "2026-12-17 05:44:06"
+    "kills": 825,
+    "lastKill": "2026-12-17 06:44:09"
   },
   {
     "playerId": "21251653",
@@ -42,16 +42,16 @@
     "lastKill": "2026-12-16 14:23:28"
   },
   {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 498,
+    "lastKill": "2026-12-17 06:44:09"
+  },
+  {
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 487,
     "lastKill": "2026-12-16 18:14:57"
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 464,
-    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "22899152",
@@ -234,6 +234,18 @@
     "lastKill": "2026-12-16 12:28:30"
   },
   {
+    "playerId": "23018256",
+    "username": "Zixiy",
+    "kills": 101,
+    "lastKill": "2026-12-17 06:44:09"
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 97,
+    "lastKill": "2026-12-17 06:44:09"
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 95,
@@ -250,12 +262,6 @@
     "username": "SavageSmokie",
     "kills": 91,
     "lastKill": "2026-12-15 12:18:36"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 87,
-    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "12107881",
@@ -288,6 +294,12 @@
     "lastKill": "2026-12-14 06:28:45"
   },
   {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 71,
+    "lastKill": "2026-12-17 06:44:09"
+  },
+  {
     "playerId": "21465536",
     "username": "Alternator",
     "kills": 70,
@@ -312,22 +324,28 @@
     "lastKill": "2026-12-15 20:03:26"
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 62,
+    "lastKill": "2026-12-17 06:44:09"
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 62,
+    "lastKill": "2026-12-17 06:44:09"
+  },
+  {
     "playerId": "8408190",
     "username": "Invader",
     "kills": 61,
     "lastKill": "2026-12-16 23:07:52"
   },
   {
-    "playerId": "23018256",
-    "username": "Zixiy",
-    "kills": 61,
-    "lastKill": "2026-12-17 05:44:06"
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 48,
-    "lastKill": "2026-12-17 05:44:06"
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 53,
+    "lastKill": "2026-12-17 06:44:09"
   },
   {
     "playerId": "20011985",
@@ -340,12 +358,6 @@
     "username": "Sc4r",
     "kills": 40,
     "lastKill": "2026-12-16 22:08:29"
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 34,
-    "lastKill": "2026-12-16 12:28:30"
   },
   {
     "playerId": "8899024",
@@ -418,12 +430,6 @@
     "username": "Antiserum",
     "kills": 15,
     "lastKill": "2026-12-14 20:53:15"
-  },
-  {
-    "playerId": "18108574",
-    "username": "ffgr",
-    "kills": 13,
-    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "21673346",
@@ -1514,12 +1520,6 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
     "kills": 0,
     "lastKill": null
   },
