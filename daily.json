@@ -2,32 +2,50 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 743,
-    "lastKill": "2026-12-17 03:52:50"
+    "kills": 1016,
+    "lastKill": "2026-12-17 04:48:39"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 279,
-    "lastKill": "2026-12-17 03:52:50"
+    "kills": 299,
+    "lastKill": "2026-12-17 04:48:39"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 47,
-    "lastKill": "2026-12-17 03:52:50"
+    "kills": 154,
+    "lastKill": "2026-12-17 04:48:39"
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 43,
-    "lastKill": "2026-12-17 03:52:50"
+    "kills": 110,
+    "lastKill": "2026-12-17 04:48:39"
+  },
+  {
+    "playerId": "8084329",
+    "username": "Cicada3301",
+    "kills": 75,
+    "lastKill": "2026-12-17 04:48:39"
+  },
+  {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 35,
+    "lastKill": "2026-12-17 04:48:39"
   },
   {
     "playerId": "23018256",
     "username": "Zixiy",
-    "kills": 22,
-    "lastKill": "2026-12-17 00:58:39"
+    "kills": 32,
+    "lastKill": "2026-12-17 04:48:39"
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 18,
+    "lastKill": "2026-12-17 04:48:39"
   },
   {
     "playerId": "21516705",
@@ -44,8 +62,8 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 8,
-    "lastKill": "2026-12-17 03:52:50"
+    "kills": 10,
+    "lastKill": "2026-12-17 04:48:39"
   },
   {
     "playerId": "17149251",
@@ -882,12 +900,6 @@
     "lastKill": null
   },
   {
-    "playerId": "8084329",
-    "username": "Cicada3301",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "20101050",
     "username": "Brainrot",
     "kills": 0,
@@ -1052,12 +1064,6 @@
   {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
     "kills": 0,
     "lastKill": null
   },
@@ -1538,12 +1544,6 @@
   {
     "playerId": "22977486",
     "username": "PRACTICE-MODE-BETA-VERSION",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
     "kills": 0,
     "lastKill": null
   },
