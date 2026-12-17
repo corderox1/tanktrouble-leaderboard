@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 513231,
-    "lastKill": "2026-12-17 04:48:39"
+    "kills": 513536,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "8590474",
@@ -14,8 +14,8 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 19659,
-    "lastKill": "2026-12-17 04:48:39"
+    "kills": 19687,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "13173087",
@@ -44,8 +44,8 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 11285,
-    "lastKill": "2026-12-17 04:48:39"
+    "kills": 11330,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "4142755",
@@ -56,8 +56,8 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 10980,
-    "lastKill": "2026-12-17 04:48:39"
+    "kills": 11070,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "17629928",
@@ -116,8 +116,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 7196,
-    "lastKill": "2026-12-17 04:48:39"
+    "kills": 7260,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "20297710",
@@ -176,8 +176,8 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "kills": 4898,
-    "lastKill": "2026-12-16 10:33:23"
+    "kills": 4901,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "21700920",
@@ -230,14 +230,14 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 3694,
-    "lastKill": "2026-12-16 20:09:15"
+    "kills": 3717,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 3666,
-    "lastKill": "2026-12-16 09:34:12"
+    "kills": 3670,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "11769746",
@@ -680,8 +680,8 @@
   {
     "playerId": "8084329",
     "username": "Cicada3301",
-    "kills": 434,
-    "lastKill": "2026-12-17 04:48:39"
+    "kills": 445,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "8478955",
@@ -978,10 +978,22 @@
     "lastKill": "2026-12-08 07:59:21"
   },
   {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 66,
+    "lastKill": "2026-12-17 05:44:06"
+  },
+  {
     "playerId": "21528366",
     "username": "killermax",
     "kills": 64,
     "lastKill": "2026-11-20 19:43:35"
+  },
+  {
+    "playerId": "23018256",
+    "username": "Zixiy",
+    "kills": 61,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "4501113",
@@ -1032,18 +1044,6 @@
     "lastKill": "2026-10-30 12:53:23"
   },
   {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
-    "kills": 38,
-    "lastKill": "2026-12-17 04:48:39"
-  },
-  {
-    "playerId": "23018256",
-    "username": "Zixiy",
-    "kills": 32,
-    "lastKill": "2026-12-17 04:48:39"
-  },
-  {
     "playerId": "499659",
     "username": "foxter",
     "kills": 26,
@@ -1090,6 +1090,12 @@
     "username": "DaveMadeByDave",
     "kills": 13,
     "lastKill": "2026-10-12 19:24:09"
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 13,
+    "lastKill": "2026-12-17 05:44:06"
   },
   {
     "playerId": "160470",
@@ -1520,12 +1526,6 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "18108574",
-    "username": "ffgr",
     "kills": 0,
     "lastKill": null
   },
