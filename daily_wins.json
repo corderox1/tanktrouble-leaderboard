@@ -2,27 +2,32 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1589
+    "kills": 2037
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 308
+    "kills": 318
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 136
+    "kills": 174
+  },
+  {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 131
   },
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
-    "kills": 98
+    "kills": 114
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 95
+    "kills": 112
   },
   {
     "playerId": "23018256",
@@ -30,9 +35,9 @@
     "kills": 84
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 50
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 68
   },
   {
     "playerId": "18108574",
@@ -45,34 +50,34 @@
     "kills": 44
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 42
-  },
-  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 38
   },
   {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
-    "kills": 31
-  },
-  {
     "playerId": "21516705",
     "username": "AriX",
+    "kills": 35
+  },
+  {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 32
+  },
+  {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 22
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
     "kills": 21
   },
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 18
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 13
+    "kills": 20
   },
   {
     "playerId": "20666777",
@@ -85,9 +90,29 @@
     "kills": 12
   },
   {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 12
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 10
+  },
+  {
+    "playerId": "14752951",
+    "username": "William14",
+    "kills": 10
+  },
+  {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 9
+  },
+  {
+    "playerId": "22716354",
+    "username": "Alrighty_",
+    "kills": 8
   },
   {
     "playerId": "22809750",
@@ -95,9 +120,19 @@
     "kills": 8
   },
   {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 5
+  },
+  {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 3
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 2
   },
   {
     "playerId": "21673346",
@@ -285,11 +320,6 @@
     "kills": 0
   },
   {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 0
-  },
-  {
     "playerId": "1051525",
     "username": "NoonooKJ",
     "kills": 0
@@ -452,11 +482,6 @@
   {
     "playerId": "21796745",
     "username": "Sleeze",
-    "kills": 0
-  },
-  {
-    "playerId": "22716354",
-    "username": "Alrighty_",
     "kills": 0
   },
   {
@@ -960,11 +985,6 @@
     "kills": 0
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 0
-  },
-  {
     "playerId": "21940268",
     "username": "nownow",
     "kills": 0
@@ -997,11 +1017,6 @@
   {
     "playerId": "20645553",
     "username": "999",
-    "kills": 0
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
     "kills": 0
   },
   {
@@ -1052,11 +1067,6 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "kills": 0
-  },
-  {
-    "playerId": "4201869",
-    "username": "dvi9311",
     "kills": 0
   },
   {
@@ -1132,11 +1142,6 @@
   {
     "playerId": "21890228",
     "username": "tsk",
-    "kills": 0
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
     "kills": 0
   },
   {
@@ -1222,11 +1227,6 @@
   {
     "playerId": "1899675",
     "username": "TripleStryke",
-    "kills": 0
-  },
-  {
-    "playerId": "14752951",
-    "username": "William14",
     "kills": 0
   },
   {
