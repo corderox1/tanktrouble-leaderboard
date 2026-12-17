@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 14741
+    "kills": 14820
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 786
+    "kills": 788
   },
   {
     "playerId": "13173087",
@@ -20,6 +20,11 @@
     "kills": 390
   },
   {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 368
+  },
+  {
     "playerId": "21251653",
     "username": "Antikure",
     "kills": 362
@@ -27,12 +32,7 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "kills": 355
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 281
+    "kills": 356
   },
   {
     "playerId": "22899152",
@@ -95,14 +95,19 @@
     "kills": 155
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 149
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 142
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 138
-  },
-  {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 136
   },
   {
     "playerId": "22795586",
@@ -148,11 +153,6 @@
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 105
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 89
   },
   {
     "playerId": "4201869",
@@ -315,6 +315,11 @@
     "kills": 11
   },
   {
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 11
+  },
+  {
     "playerId": "13783887",
     "username": "EPIC_GIRL",
     "kills": 10
@@ -360,11 +365,6 @@
     "kills": 6
   },
   {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
-    "kills": 6
-  },
-  {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 6
@@ -383,6 +383,11 @@
     "playerId": "21673346",
     "username": "KaneKalon",
     "kills": 4
+  },
+  {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 3
   },
   {
     "playerId": "8779272",
@@ -1242,6 +1247,51 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
+    "kills": 0
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 0
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 0
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 0
+  },
+  {
+    "playerId": "22767942",
+    "username": "Zenitsu",
+    "kills": 0
+  },
+  {
+    "playerId": "22976528",
+    "username": "Kill_me_Fast",
+    "kills": 0
+  },
+  {
+    "playerId": "22967370",
+    "username": "SouIEater",
+    "kills": 0
+  },
+  {
+    "playerId": "22977486",
+    "username": "PRACTICE-MODE-BETA-VERSION",
+    "kills": 0
+  },
+  {
+    "playerId": "5930113",
+    "username": "kistianl3",
+    "kills": 0
+  },
+  {
+    "playerId": "23018256",
+    "username": "Zixiy",
     "kills": 0
   }
 ]

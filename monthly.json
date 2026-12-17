@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 100762,
-    "lastKill": "2026-12-16 23:07:52"
+    "kills": 100830,
+    "lastKill": "2026-12-17 00:03:24"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 6891,
-    "lastKill": "2026-12-16 10:33:23"
+    "kills": 6897,
+    "lastKill": "2026-12-17 00:03:24"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 4993,
-    "lastKill": "2026-12-16 23:07:52"
+    "kills": 5098,
+    "lastKill": "2026-12-17 00:03:24"
   },
   {
     "playerId": "13173087",
@@ -32,8 +32,8 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 3275,
-    "lastKill": "2026-12-16 23:07:52"
+    "kills": 3317,
+    "lastKill": "2026-12-17 00:03:24"
   },
   {
     "playerId": "22937547",
@@ -276,6 +276,12 @@
     "lastKill": "2026-12-04 13:43:38"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 427,
+    "lastKill": "2026-12-17 00:03:24"
+  },
+  {
     "playerId": "21673346",
     "username": "KaneKalon",
     "kills": 415,
@@ -298,12 +304,6 @@
     "username": "Bleed",
     "kills": 376,
     "lastKill": "2026-12-13 14:13:26"
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 347,
-    "lastKill": "2026-12-16 23:07:52"
   },
   {
     "playerId": "12107881",
@@ -354,6 +354,12 @@
     "lastKill": "2026-12-14 20:53:15"
   },
   {
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 266,
+    "lastKill": "2026-12-17 00:03:24"
+  },
+  {
     "playerId": "17629928",
     "username": "Atomic",
     "kills": 264,
@@ -364,12 +370,6 @@
     "username": "AriX",
     "kills": 258,
     "lastKill": "2026-12-16 06:33:55"
-  },
-  {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
-    "kills": 253,
-    "lastKill": "2026-12-16 23:07:52"
   },
   {
     "playerId": "20111777",
@@ -748,6 +748,12 @@
     "username": "NotInvincible",
     "kills": 3,
     "lastKill": "2026-12-15 12:18:36"
+  },
+  {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 3,
+    "lastKill": "2026-12-17 00:03:24"
   },
   {
     "playerId": "1051525",
@@ -1490,6 +1496,60 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22767942",
+    "username": "Zenitsu",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22976528",
+    "username": "Kill_me_Fast",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22967370",
+    "username": "SouIEater",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22977486",
+    "username": "PRACTICE-MODE-BETA-VERSION",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "5930113",
+    "username": "kistianl3",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "23018256",
+    "username": "Zixiy",
     "kills": 0,
     "lastKill": null
   }

@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 401288
+    "kills": 401367
   },
   {
     "playerId": "13173087",
@@ -12,7 +12,7 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 14368
+    "kills": 14381
   },
   {
     "playerId": "21601349",
@@ -22,12 +22,12 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 10671
+    "kills": 10758
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 10037
+    "kills": 10039
   },
   {
     "playerId": "4142755",
@@ -97,7 +97,7 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "kills": 4196
+    "kills": 4197
   },
   {
     "playerId": "19138057",
@@ -112,7 +112,7 @@
   {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
-    "kills": 3856
+    "kills": 3861
   },
   {
     "playerId": "20984454",
@@ -545,6 +545,11 @@
     "kills": 281
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 278
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 278
@@ -578,11 +583,6 @@
     "playerId": "17149251",
     "username": "SmellMySocks",
     "kills": 227
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 225
   },
   {
     "playerId": "22795586",
@@ -940,6 +940,11 @@
     "kills": 3
   },
   {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 3
+  },
+  {
     "playerId": "19635407",
     "username": "Mashin",
     "kills": 2
@@ -1257,6 +1262,51 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
+    "kills": 0
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 0
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 0
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 0
+  },
+  {
+    "playerId": "22767942",
+    "username": "Zenitsu",
+    "kills": 0
+  },
+  {
+    "playerId": "22976528",
+    "username": "Kill_me_Fast",
+    "kills": 0
+  },
+  {
+    "playerId": "22967370",
+    "username": "SouIEater",
+    "kills": 0
+  },
+  {
+    "playerId": "22977486",
+    "username": "PRACTICE-MODE-BETA-VERSION",
+    "kills": 0
+  },
+  {
+    "playerId": "5930113",
+    "username": "kistianl3",
+    "kills": 0
+  },
+  {
+    "playerId": "23018256",
+    "username": "Zixiy",
     "kills": 0
   }
 ]
