@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 177,
-    "lastKill": "2026-12-17 00:58:39"
+    "kills": 329,
+    "lastKill": "2026-12-17 01:54:55"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 85,
-    "lastKill": "2026-12-17 00:58:39"
+    "kills": 183,
+    "lastKill": "2026-12-17 01:54:55"
   },
   {
     "playerId": "23018256",
@@ -22,6 +22,12 @@
     "username": "supervolcano",
     "kills": 11,
     "lastKill": "2026-12-17 00:58:39"
+  },
+  {
+    "playerId": "17149251",
+    "username": "SmellMySocks",
+    "kills": 3,
+    "lastKill": "2026-12-17 01:54:55"
   },
   {
     "playerId": "20843843",
@@ -788,12 +794,6 @@
   {
     "playerId": "22114709",
     "username": "CaptainCat",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "17149251",
-    "username": "SmellMySocks",
     "kills": 0,
     "lastKill": null
   },
