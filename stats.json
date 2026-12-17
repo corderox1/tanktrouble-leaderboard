@@ -10,24 +10,24 @@
     "surrenders": 0,
     "turretColour": {
       "type": "image",
-      "rawValue": "0xfff5ee 108",
-      "numericValue": "0xfff5ee",
-      "imageValue": "108"
+      "rawValue": "0xcfb077 162",
+      "numericValue": "0xcfb077",
+      "imageValue": "162"
     },
     "treadColour": {
-      "type": "image",
-      "rawValue": "0xfff5ee 108",
-      "numericValue": "0xfff5ee",
-      "imageValue": "108"
-    },
-    "baseColour": {
       "type": "image",
       "rawValue": "0xddb135 43",
       "numericValue": "0xddb135",
       "imageValue": "43"
     },
-    "turretAccessory": "23",
-    "barrelAccessory": "107",
+    "baseColour": {
+      "type": "image",
+      "rawValue": "0x333333 42",
+      "numericValue": "0x333333",
+      "imageValue": "42"
+    },
+    "turretAccessory": "109",
+    "barrelAccessory": "0",
     "frontAccessory": "21",
     "backAccessory": "43",
     "treadAccessory": "0",
@@ -39,11 +39,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797462313,
+    "lastForumPost": 1797479889,
     "guest": false,
     "gmLevel": null,
     "created": 1788876266,
-    "lastLogin": 1797203593,
+    "lastLogin": 1797479637,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35527062,
-    "kills": 44707212,
-    "deaths": 42258593,
-    "suicides": 9479096,
+    "victories": 35527139,
+    "kills": 44707409,
+    "deaths": 42258883,
+    "suicides": 9479148,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 142409,
-    "kills": 197098,
-    "deaths": 194307,
-    "suicides": 49587,
+    "victories": 142423,
+    "kills": 197133,
+    "deaths": 194329,
+    "suicides": 49590,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1472,9 +1472,9 @@
   {
     "playerId": "3660774",
     "username": "Sc4r",
-    "victories": 69733,
-    "kills": 115540,
-    "deaths": 121064,
+    "victories": 69734,
+    "kills": 115541,
+    "deaths": 121066,
     "suicides": 26598,
     "experience": 11078,
     "surrenders": 0,
@@ -1513,7 +1513,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1526083311,
-    "lastLogin": 1797476583,
+    "lastLogin": 1797477594,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -9459,10 +9459,10 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "victories": 10574,
-    "kills": 20667,
-    "deaths": 18646,
-    "suicides": 5725,
+    "victories": 10596,
+    "kills": 20682,
+    "deaths": 18672,
+    "suicides": 5745,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10880,10 +10880,10 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "victories": 20989,
-    "kills": 45122,
-    "deaths": 41350,
-    "suicides": 12035,
+    "victories": 20994,
+    "kills": 45134,
+    "deaths": 41357,
+    "suicides": 12037,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
