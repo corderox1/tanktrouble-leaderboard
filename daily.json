@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5109,
-    "lastKill": "2026-12-17 16:29:16"
+    "kills": 5313,
+    "lastKill": "2026-12-17 17:27:32"
   },
   {
     "playerId": "22694251",
@@ -44,14 +44,20 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 210,
-    "lastKill": "2026-12-17 16:29:16"
+    "kills": 212,
+    "lastKill": "2026-12-17 17:27:32"
   },
   {
     "playerId": "18108574",
     "username": "ffgr",
     "kills": 175,
     "lastKill": "2026-12-17 13:37:59"
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 158,
+    "lastKill": "2026-12-17 17:27:32"
   },
   {
     "playerId": "19425584",
@@ -82,12 +88,6 @@
     "username": "Rapid",
     "kills": 107,
     "lastKill": "2026-12-17 14:33:42"
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 103,
-    "lastKill": "2026-12-17 16:29:16"
   },
   {
     "playerId": "22472796",
@@ -168,6 +168,12 @@
     "lastKill": "2026-12-17 15:29:16"
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 57,
+    "lastKill": "2026-12-17 17:27:32"
+  },
+  {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
     "kills": 55,
@@ -246,6 +252,12 @@
     "lastKill": "2026-12-17 09:39:14"
   },
   {
+    "playerId": "10132007",
+    "username": "scientistt",
+    "kills": 15,
+    "lastKill": "2026-12-17 17:27:32"
+  },
+  {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 14,
@@ -302,12 +314,6 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10132007",
-    "username": "scientistt",
     "kills": 0,
     "lastKill": null
   },
@@ -668,12 +674,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0,
     "lastKill": null
   },

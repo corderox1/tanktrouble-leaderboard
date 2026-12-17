@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 24475,
-    "lastKill": "2026-12-17 16:29:16"
+    "kills": 24679,
+    "lastKill": "2026-12-17 17:27:32"
   },
   {
     "playerId": "22902607",
@@ -42,6 +42,12 @@
     "lastKill": "2026-12-17 15:29:16"
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 565,
+    "lastKill": "2026-12-17 17:27:32"
+  },
+  {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 534,
@@ -51,12 +57,6 @@
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 521,
-    "lastKill": "2026-12-17 16:29:16"
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 510,
     "lastKill": "2026-12-17 16:29:16"
   },
   {
@@ -92,8 +92,8 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 393,
-    "lastKill": "2026-12-17 16:29:16"
+    "kills": 395,
+    "lastKill": "2026-12-17 17:27:32"
   },
   {
     "playerId": "19726920",
@@ -106,6 +106,12 @@
     "username": "Astra",
     "kills": 375,
     "lastKill": "2026-12-16 22:08:29"
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 357,
+    "lastKill": "2026-12-17 17:27:32"
   },
   {
     "playerId": "21601349",
@@ -136,12 +142,6 @@
     "username": "Novocaine",
     "kills": 308,
     "lastKill": "2026-12-17 15:29:16"
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 300,
-    "lastKill": "2026-12-16 15:19:06"
   },
   {
     "playerId": "8084329",
@@ -438,6 +438,12 @@
     "lastKill": "2026-12-16 13:24:28"
   },
   {
+    "playerId": "10132007",
+    "username": "scientistt",
+    "kills": 15,
+    "lastKill": "2026-12-17 17:27:32"
+  },
+  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 15,
@@ -542,12 +548,6 @@
   {
     "playerId": "1145079",
     "username": "purup",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10132007",
-    "username": "scientistt",
     "kills": 0,
     "lastKill": null
   },
