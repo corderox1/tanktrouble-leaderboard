@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35526716,
-    "kills": 44706759,
-    "deaths": 42257943,
-    "suicides": 9478969,
+    "victories": 35526805,
+    "kills": 44706875,
+    "deaths": 42258093,
+    "suicides": 9478992,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1023,7 +1023,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1619733600,
-    "lastLogin": 1797379904,
+    "lastLogin": 1797467425,
     "banned": false,
     "usernameApproved": true,
     "country": null
