@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 100830,
-    "lastKill": "2026-12-17 00:03:24"
+    "kills": 101007,
+    "lastKill": "2026-12-17 00:58:39"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 6897,
-    "lastKill": "2026-12-17 00:03:24"
+    "kills": 6982,
+    "lastKill": "2026-12-17 00:58:39"
   },
   {
     "playerId": "14892840",
@@ -270,16 +270,16 @@
     "lastKill": "2026-12-15 23:53:39"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 438,
+    "lastKill": "2026-12-17 00:58:39"
+  },
+  {
     "playerId": "22706369",
     "username": "soso_boy",
     "kills": 430,
     "lastKill": "2026-12-04 13:43:38"
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 427,
-    "lastKill": "2026-12-17 00:03:24"
   },
   {
     "playerId": "21673346",
@@ -440,8 +440,8 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 155,
-    "lastKill": "2026-12-16 08:34:15"
+    "kills": 156,
+    "lastKill": "2026-12-17 00:58:39"
   },
   {
     "playerId": "21940268",
@@ -664,6 +664,12 @@
     "username": "Bowtie",
     "kills": 22,
     "lastKill": "2026-12-15 19:03:55"
+  },
+  {
+    "playerId": "23018256",
+    "username": "Zixiy",
+    "kills": 22,
+    "lastKill": "2026-12-17 00:58:39"
   },
   {
     "playerId": "9184666",
@@ -1544,12 +1550,6 @@
   {
     "playerId": "5930113",
     "username": "kistianl3",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "23018256",
-    "username": "Zixiy",
     "kills": 0,
     "lastKill": null
   }

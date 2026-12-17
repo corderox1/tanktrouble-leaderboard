@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 401367
+    "kills": 401551
   },
   {
     "playerId": "13173087",
@@ -27,7 +27,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 10039
+    "kills": 10080
   },
   {
     "playerId": "4142755",
@@ -422,7 +422,7 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 656
+    "kills": 657
   },
   {
     "playerId": "17953682",
@@ -530,6 +530,11 @@
     "kills": 299
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 290
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 289
@@ -543,11 +548,6 @@
     "playerId": "12331664",
     "username": "Reds",
     "kills": 281
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 278
   },
   {
     "playerId": "9066291",
@@ -857,6 +857,11 @@
   {
     "playerId": "9156179",
     "username": "EHS",
+    "kills": 16
+  },
+  {
+    "playerId": "23018256",
+    "username": "Zixiy",
     "kills": 16
   },
   {
@@ -1302,11 +1307,6 @@
   {
     "playerId": "5930113",
     "username": "kistianl3",
-    "kills": 0
-  },
-  {
-    "playerId": "23018256",
-    "username": "Zixiy",
     "kills": 0
   }
 ]
