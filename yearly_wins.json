@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 402650
+    "kills": 402956
   },
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 14407
+    "kills": 14457
   },
   {
     "playerId": "8590474",
@@ -22,12 +22,12 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 10834
+    "kills": 10894
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 10305
+    "kills": 10347
   },
   {
     "playerId": "4142755",
@@ -42,7 +42,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 7784
+    "kills": 7786
   },
   {
     "playerId": "17629928",
@@ -52,7 +52,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 6347
+    "kills": 6348
   },
   {
     "playerId": "10794529",
@@ -82,7 +82,7 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 4830
+    "kills": 4854
   },
   {
     "playerId": "22716354",
@@ -102,7 +102,7 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 3978
+    "kills": 4018
   },
   {
     "playerId": "22706369",
@@ -197,12 +197,17 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 1943
+    "kills": 1961
   },
   {
     "playerId": "1051525",
     "username": "NoonooKJ",
     "kills": 1869
+  },
+  {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 1850
   },
   {
     "playerId": "21700920",
@@ -213,11 +218,6 @@
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 1841
-  },
-  {
-    "playerId": "21516705",
-    "username": "AriX",
-    "kills": 1833
   },
   {
     "playerId": "8870546",
@@ -690,6 +690,11 @@
     "kills": 102
   },
   {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 98
+  },
+  {
     "playerId": "3808011",
     "username": "gg",
     "kills": 95
@@ -825,13 +830,13 @@
     "kills": 38
   },
   {
-    "playerId": "151476",
-    "username": "bangbangshoota",
-    "kills": 32
-  },
-  {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
+    "kills": 34
+  },
+  {
+    "playerId": "151476",
+    "username": "bangbangshoota",
     "kills": 32
   },
   {
@@ -842,11 +847,6 @@
   {
     "playerId": "4501113",
     "username": "feed",
-    "kills": 29
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
     "kills": 29
   },
   {
