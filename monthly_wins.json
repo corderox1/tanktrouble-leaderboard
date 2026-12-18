@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 87498
+    "kills": 87630
   },
   {
     "playerId": "22902607",
@@ -12,7 +12,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 3544
+    "kills": 3601
   },
   {
     "playerId": "14892840",
@@ -25,14 +25,14 @@
     "kills": 2452
   },
   {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 2071
+  },
+  {
     "playerId": "12517909",
     "username": "Crip",
     "kills": 2065
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 2052
   },
   {
     "playerId": "22937547",
@@ -85,14 +85,14 @@
     "kills": 1144
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 1060
-  },
-  {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 1059
+    "kills": 1122
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 1078
   },
   {
     "playerId": "22472796",
@@ -122,7 +122,7 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 705
+    "kills": 707
   },
   {
     "playerId": "2574833",
@@ -172,7 +172,7 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 524
+    "kills": 525
   },
   {
     "playerId": "19726920",
@@ -195,14 +195,14 @@
     "kills": 468
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 447
+  },
+  {
     "playerId": "4201869",
     "username": "dvi9311",
     "kills": 438
-  },
-  {
-    "playerId": "12107881",
-    "username": "Jaw",
-    "kills": 433
   },
   {
     "playerId": "21700920",
@@ -235,6 +235,11 @@
     "kills": 331
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 304
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 296
@@ -243,11 +248,6 @@
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 289
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
-    "kills": 275
   },
   {
     "playerId": "1341685",
@@ -262,7 +262,7 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 255
+    "kills": 256
   },
   {
     "playerId": "21673346",
@@ -305,14 +305,14 @@
     "kills": 198
   },
   {
+    "playerId": "10653124",
+    "username": "SoulPanda",
+    "kills": 183
+  },
+  {
     "playerId": "8084329",
     "username": "Cicada3301",
     "kills": 178
-  },
-  {
-    "playerId": "10653124",
-    "username": "SoulPanda",
-    "kills": 174
   },
   {
     "playerId": "21178768",
@@ -380,6 +380,11 @@
     "kills": 109
   },
   {
+    "playerId": "22716354",
+    "username": "Alrighty_",
+    "kills": 108
+  },
+  {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 108
@@ -390,19 +395,14 @@
     "kills": 108
   },
   {
-    "playerId": "22716354",
-    "username": "Alrighty_",
-    "kills": 105
+    "playerId": "15878197",
+    "username": "kamarov",
+    "kills": 104
   },
   {
     "playerId": "22042037",
     "username": "N-A",
     "kills": 98
-  },
-  {
-    "playerId": "15878197",
-    "username": "kamarov",
-    "kills": 96
   },
   {
     "playerId": "19932455",
@@ -500,6 +500,11 @@
     "kills": 39
   },
   {
+    "playerId": "1950197",
+    "username": "Spiros04",
+    "kills": 34
+  },
+  {
     "playerId": "8779272",
     "username": "Reverend",
     "kills": 28
@@ -532,11 +537,6 @@
   {
     "playerId": "17953682",
     "username": "hohi",
-    "kills": 23
-  },
-  {
-    "playerId": "1950197",
-    "username": "Spiros04",
     "kills": 23
   },
   {
