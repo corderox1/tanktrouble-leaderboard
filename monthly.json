@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 107545,
-    "lastKill": "2026-12-18 00:13:53"
+    "kills": 107652,
+    "lastKill": "2026-12-18 01:12:40"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 7539,
-    "lastKill": "2026-12-18 00:13:53"
+    "kills": 7591,
+    "lastKill": "2026-12-18 01:12:40"
   },
   {
     "playerId": "14892840",
@@ -252,16 +252,16 @@
     "lastKill": "2026-12-13 14:13:26"
   },
   {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 577,
+    "lastKill": "2026-12-18 01:12:40"
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 558,
     "lastKill": "2026-12-16 00:53:10"
-  },
-  {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 536,
-    "lastKill": "2026-12-18 00:13:53"
   },
   {
     "playerId": "21452912",
@@ -324,6 +324,12 @@
     "lastKill": "2026-12-16 03:43:41"
   },
   {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 328,
+    "lastKill": "2026-12-18 01:12:40"
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 327,
@@ -334,12 +340,6 @@
     "username": "Cicada3301",
     "kills": 326,
     "lastKill": "2026-12-17 10:42:08"
-  },
-  {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
-    "kills": 325,
-    "lastKill": "2026-12-18 00:13:53"
   },
   {
     "playerId": "3447584",
@@ -754,6 +754,12 @@
     "username": "Catalyst",
     "kills": 8,
     "lastKill": "2026-12-16 04:42:46"
+  },
+  {
+    "playerId": "18985660",
+    "username": "volodymyr77",
+    "kills": 8,
+    "lastKill": "2026-12-18 01:12:40"
   },
   {
     "playerId": "3162693",
@@ -1196,12 +1202,6 @@
   {
     "playerId": "4501113",
     "username": "feed",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "18985660",
-    "username": "volodymyr77",
     "kills": 0,
     "lastKill": null
   },
