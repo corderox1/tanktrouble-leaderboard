@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 666,
-    "lastKill": "2026-12-18 03:09:20"
+    "kills": 860,
+    "lastKill": "2026-12-18 04:09:02"
   },
   {
     "playerId": "22902607",
@@ -18,16 +18,22 @@
     "lastKill": "2026-12-18 02:09:12"
   },
   {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 79,
+    "lastKill": "2026-12-18 04:09:02"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 73,
+    "lastKill": "2026-12-18 04:09:02"
+  },
+  {
     "playerId": "18108574",
     "username": "ffgr",
     "kills": 54,
     "lastKill": "2026-12-18 02:09:12"
-  },
-  {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 41,
-    "lastKill": "2026-12-18 01:12:40"
   },
   {
     "playerId": "22666818",
@@ -42,10 +48,10 @@
     "lastKill": "2026-12-18 03:09:20"
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
     "kills": 9,
-    "lastKill": "2026-12-18 03:09:20"
+    "lastKill": "2026-12-18 04:09:02"
   },
   {
     "playerId": "18985660",
@@ -54,15 +60,15 @@
     "lastKill": "2026-12-18 01:12:40"
   },
   {
+    "playerId": "23018256",
+    "username": "Zixiy",
+    "kills": 5,
+    "lastKill": "2026-12-18 04:09:02"
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 4,
-    "lastKill": "2026-12-18 02:09:12"
-  },
-  {
-    "playerId": "23018256",
-    "username": "Zixiy",
-    "kills": 3,
     "lastKill": "2026-12-18 02:09:12"
   },
   {
@@ -1172,12 +1178,6 @@
   {
     "playerId": "20645553",
     "username": "999",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
     "kills": 0,
     "lastKill": null
   },
