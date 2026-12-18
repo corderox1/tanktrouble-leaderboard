@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 285,
-    "lastKill": "2026-12-18 02:09:12"
+    "kills": 666,
+    "lastKill": "2026-12-18 03:09:20"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 133,
-    "lastKill": "2026-12-18 02:09:12"
+    "kills": 188,
+    "lastKill": "2026-12-18 03:09:20"
   },
   {
     "playerId": "19138057",
@@ -34,6 +34,18 @@
     "username": "VengefulDeathBazooka",
     "kills": 26,
     "lastKill": "2026-12-18 02:09:12"
+  },
+  {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 10,
+    "lastKill": "2026-12-18 03:09:20"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 9,
+    "lastKill": "2026-12-18 03:09:20"
   },
   {
     "playerId": "18985660",
@@ -888,12 +900,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22694251",
-    "username": "CHITO",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "4128764",
     "username": "Bulletio",
     "kills": 0,
@@ -1046,12 +1052,6 @@
   {
     "playerId": "21727981",
     "username": "YHWH",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21516705",
-    "username": "AriX",
     "kills": 0,
     "lastKill": null
   },
