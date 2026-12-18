@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 87018
+    "kills": 87310
   },
   {
     "playerId": "22902607",
@@ -12,7 +12,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 3433
+    "kills": 3500
   },
   {
     "playerId": "14892840",
@@ -32,7 +32,7 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 1995
+    "kills": 2016
   },
   {
     "playerId": "22937547",
@@ -95,14 +95,14 @@
     "kills": 1019
   },
   {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 1001
+  },
+  {
     "playerId": "22044303",
     "username": "Mthrjth",
     "kills": 985
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 925
   },
   {
     "playerId": "20269995",
@@ -122,7 +122,7 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 676
+    "kills": 691
   },
   {
     "playerId": "2574833",
@@ -152,7 +152,7 @@
   {
     "playerId": "21465536",
     "username": "Alternator",
-    "kills": 562
+    "kills": 563
   },
   {
     "playerId": "13773720",
@@ -185,14 +185,14 @@
     "kills": 481
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 469
+  },
+  {
     "playerId": "8343413",
     "username": "II-ATC-II",
     "kills": 468
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 467
   },
   {
     "playerId": "4201869",
@@ -205,6 +205,11 @@
     "kills": 419
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 410
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 382
@@ -213,11 +218,6 @@
     "playerId": "20946847",
     "username": "3w0n2",
     "kills": 381
-  },
-  {
-    "playerId": "12107881",
-    "username": "Jaw",
-    "kills": 370
   },
   {
     "playerId": "8870546",
@@ -233,6 +233,11 @@
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 331
+  },
+  {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 290
   },
   {
     "playerId": "22780555",
@@ -253,11 +258,6 @@
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
     "kills": 268
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 263
   },
   {
     "playerId": "8408190",
@@ -317,7 +317,7 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "kills": 167
+    "kills": 169
   },
   {
     "playerId": "22915824",
@@ -395,6 +395,11 @@
     "kills": 98
   },
   {
+    "playerId": "15878197",
+    "username": "kamarov",
+    "kills": 96
+  },
+  {
     "playerId": "19932455",
     "username": "MACHOSOLTERO",
     "kills": 95
@@ -408,11 +413,6 @@
     "playerId": "3990108",
     "username": "Mandilindors",
     "kills": 93
-  },
-  {
-    "playerId": "15878197",
-    "username": "kamarov",
-    "kills": 91
   },
   {
     "playerId": "23018256",
@@ -430,6 +430,11 @@
     "kills": 79
   },
   {
+    "playerId": "22716354",
+    "username": "Alrighty_",
+    "kills": 77
+  },
+  {
     "playerId": "22735235",
     "username": "wo0",
     "kills": 76
@@ -443,11 +448,6 @@
     "playerId": "6919151",
     "username": "SavageSmokie",
     "kills": 72
-  },
-  {
-    "playerId": "22716354",
-    "username": "Alrighty_",
-    "kills": 64
   },
   {
     "playerId": "1145079",
@@ -525,18 +525,23 @@
     "kills": 24
   },
   {
+    "playerId": "402303",
+    "username": "domo12",
+    "kills": 24
+  },
+  {
     "playerId": "17953682",
     "username": "hohi",
     "kills": 23
   },
   {
-    "playerId": "22688887",
-    "username": "WillyWonkaBarBodyguard",
+    "playerId": "1950197",
+    "username": "Spiros04",
     "kills": 23
   },
   {
-    "playerId": "402303",
-    "username": "domo12",
+    "playerId": "22688887",
+    "username": "WillyWonkaBarBodyguard",
     "kills": 23
   },
   {
@@ -862,11 +867,6 @@
   {
     "playerId": "6694888",
     "username": "Jellican",
-    "kills": 0
-  },
-  {
-    "playerId": "1950197",
-    "username": "Spiros04",
     "kills": 0
   },
   {
