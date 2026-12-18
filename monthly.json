@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 106628,
-    "lastKill": "2026-12-17 19:19:04"
+    "kills": 106745,
+    "lastKill": "2026-12-17 20:18:38"
   },
   {
     "playerId": "22902607",
@@ -32,8 +32,8 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 3331,
-    "lastKill": "2026-12-17 15:29:16"
+    "kills": 3360,
+    "lastKill": "2026-12-17 20:18:38"
   },
   {
     "playerId": "22937547",
@@ -54,6 +54,18 @@
     "lastKill": "2026-12-17 19:19:04"
   },
   {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 2428,
+    "lastKill": "2026-12-17 20:18:38"
+  },
+  {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 2379,
+    "lastKill": "2026-12-17 20:18:38"
+  },
+  {
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 2377,
@@ -66,22 +78,10 @@
     "lastKill": "2026-12-16 13:24:28"
   },
   {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 2358,
-    "lastKill": "2026-12-17 19:19:04"
-  },
-  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 2343,
     "lastKill": "2026-12-17 17:27:32"
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 2333,
-    "lastKill": "2026-12-17 19:19:04"
   },
   {
     "playerId": "19138057",
@@ -216,16 +216,16 @@
     "lastKill": "2026-12-17 16:29:16"
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 896,
+    "lastKill": "2026-12-17 20:18:38"
+  },
+  {
     "playerId": "21465536",
     "username": "Alternator",
     "kills": 887,
     "lastKill": "2026-12-15 15:13:21"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 867,
-    "lastKill": "2026-12-17 09:39:14"
   },
   {
     "playerId": "19726920",
@@ -654,16 +654,16 @@
     "lastKill": "2026-12-04 17:32:54"
   },
   {
+    "playerId": "8779272",
+    "username": "Reverend",
+    "kills": 31,
+    "lastKill": "2026-12-17 20:18:38"
+  },
+  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 31,
     "lastKill": "2026-12-15 01:43:21"
-  },
-  {
-    "playerId": "8779272",
-    "username": "Reverend",
-    "kills": 30,
-    "lastKill": "2026-12-15 13:14:14"
   },
   {
     "playerId": "17953682",
