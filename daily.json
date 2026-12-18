@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6322,
-    "lastKill": "2026-12-17 22:19:33"
+    "kills": 6498,
+    "lastKill": "2026-12-17 23:18:22"
   },
   {
     "playerId": "22694251",
@@ -14,8 +14,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 548,
-    "lastKill": "2026-12-17 22:19:33"
+    "kills": 569,
+    "lastKill": "2026-12-17 23:18:22"
   },
   {
     "playerId": "14892840",
@@ -32,8 +32,8 @@
   {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
-    "kills": 263,
-    "lastKill": "2026-12-17 12:39:16"
+    "kills": 284,
+    "lastKill": "2026-12-17 23:18:22"
   },
   {
     "playerId": "13173087",
@@ -168,6 +168,12 @@
     "lastKill": "2026-12-17 16:29:16"
   },
   {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 65,
+    "lastKill": "2026-12-17 23:18:22"
+  },
+  {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 65,
@@ -178,12 +184,6 @@
     "username": "N-A",
     "kills": 60,
     "lastKill": "2026-12-17 11:39:54"
-  },
-  {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 59,
-    "lastKill": "2026-12-17 19:19:04"
   },
   {
     "playerId": "21516705",
@@ -210,6 +210,12 @@
     "lastKill": "2026-12-17 22:19:33"
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 53,
+    "lastKill": "2026-12-17 23:18:22"
+  },
+  {
     "playerId": "22716354",
     "username": "Alrighty_",
     "kills": 50,
@@ -220,12 +226,6 @@
     "username": "BroUrDed",
     "kills": 45,
     "lastKill": "2026-12-17 15:29:16"
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 44,
-    "lastKill": "2026-12-17 10:42:08"
   },
   {
     "playerId": "8590474",
@@ -270,6 +270,18 @@
     "lastKill": "2026-12-17 10:42:08"
   },
   {
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 24,
+    "lastKill": "2026-12-17 23:18:22"
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 19,
+    "lastKill": "2026-12-17 23:18:22"
+  },
+  {
     "playerId": "10132007",
     "username": "scientistt",
     "kills": 15,
@@ -280,12 +292,6 @@
     "username": "Reds",
     "kills": 13,
     "lastKill": "2026-12-17 19:19:04"
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 11,
-    "lastKill": "2026-12-17 00:58:39"
   },
   {
     "playerId": "9066291",
@@ -1148,12 +1154,6 @@
   {
     "playerId": "21727981",
     "username": "YHWH",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
     "kills": 0,
     "lastKill": null
   },
