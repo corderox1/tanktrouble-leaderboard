@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 25864,
-    "lastKill": "2026-12-17 23:18:22"
+    "kills": 26081,
+    "lastKill": "2026-12-18 00:13:53"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1502,
-    "lastKill": "2026-12-17 23:18:22"
+    "kills": 1575,
+    "lastKill": "2026-12-18 00:13:53"
   },
   {
     "playerId": "14752951",
@@ -96,16 +96,22 @@
     "lastKill": "2026-12-17 20:18:38"
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 428,
+    "lastKill": "2026-12-18 00:13:53"
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 418,
+    "lastKill": "2026-12-18 00:13:53"
+  },
+  {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 395,
     "lastKill": "2026-12-17 17:27:32"
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 380,
-    "lastKill": "2026-12-17 21:19:02"
   },
   {
     "playerId": "19726920",
@@ -120,12 +126,6 @@
     "lastKill": "2026-12-17 18:23:33"
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 358,
-    "lastKill": "2026-12-17 23:18:22"
-  },
-  {
     "playerId": "4201869",
     "username": "dvi9311",
     "kills": 352,
@@ -136,6 +136,12 @@
     "username": "Novocaine",
     "kills": 337,
     "lastKill": "2026-12-17 20:18:38"
+  },
+  {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 325,
+    "lastKill": "2026-12-18 00:13:53"
   },
   {
     "playerId": "8343413",
@@ -160,12 +166,6 @@
     "username": "Rapid",
     "kills": 287,
     "lastKill": "2026-12-17 14:33:42"
-  },
-  {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
-    "kills": 287,
-    "lastKill": "2026-12-17 23:18:22"
   },
   {
     "playerId": "6776098",
@@ -250,6 +250,12 @@
     "username": "AriX",
     "kills": 150,
     "lastKill": "2026-12-17 08:38:21"
+  },
+  {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 140,
+    "lastKill": "2026-12-18 00:13:53"
   },
   {
     "playerId": "20111777",
@@ -346,12 +352,6 @@
     "username": "Raxlyr",
     "kills": 67,
     "lastKill": "2026-12-14 04:34:48"
-  },
-  {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 65,
-    "lastKill": "2026-12-17 23:18:22"
   },
   {
     "playerId": "20666777",
@@ -546,6 +546,12 @@
     "lastKill": "2026-12-16 08:34:15"
   },
   {
+    "playerId": "20621274",
+    "username": "ttw",
+    "kills": 1,
+    "lastKill": "2026-12-18 00:13:53"
+  },
+  {
     "playerId": "22845692",
     "username": "vincible",
     "kills": 1,
@@ -602,12 +608,6 @@
   {
     "playerId": "17953682",
     "username": "hohi",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20621274",
-    "username": "ttw",
     "kills": 0,
     "lastKill": null
   },
