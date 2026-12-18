@@ -2,12 +2,27 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 84
+    "kills": 133
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 28
+    "kills": 88
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 50
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 29
+  },
+  {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 14
   },
   {
     "playerId": "21956820",
@@ -20,8 +35,13 @@
     "kills": 4
   },
   {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
+    "playerId": "23018256",
+    "username": "Zixiy",
+    "kills": 3
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
     "kills": 2
   },
   {
@@ -975,11 +995,6 @@
     "kills": 0
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 0
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0
@@ -1120,11 +1135,6 @@
     "kills": 0
   },
   {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 0
-  },
-  {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 0
@@ -1250,11 +1260,6 @@
     "kills": 0
   },
   {
-    "playerId": "18108574",
-    "username": "ffgr",
-    "kills": 0
-  },
-  {
     "playerId": "22066578",
     "username": "job",
     "kills": 0
@@ -1287,11 +1292,6 @@
   {
     "playerId": "5930113",
     "username": "kistianl3",
-    "kills": 0
-  },
-  {
-    "playerId": "23018256",
-    "username": "Zixiy",
     "kills": 0
   }
 ]
