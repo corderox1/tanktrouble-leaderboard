@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 25810
+    "kills": 26122
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1482
+    "kills": 1485
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 963
+    "kills": 975
   },
   {
     "playerId": "21601349",
@@ -27,12 +27,17 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 640
+    "kills": 665
   },
   {
     "playerId": "12517909",
     "username": "Crip",
     "kills": 528
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 522
   },
   {
     "playerId": "14752951",
@@ -45,11 +50,6 @@
     "kills": 496
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 494
-  },
-  {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 485
@@ -57,7 +57,7 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 424
+    "kills": 428
   },
   {
     "playerId": "21251653",
@@ -102,7 +102,7 @@
   {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 292
+    "kills": 314
   },
   {
     "playerId": "4381511",
@@ -160,14 +160,14 @@
     "kills": 203
   },
   {
+    "playerId": "21103294",
+    "username": "FATAI169",
+    "kills": 200
+  },
+  {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 198
-  },
-  {
-    "playerId": "21103294",
-    "username": "FATAI169",
-    "kills": 193
   },
   {
     "playerId": "6776098",
@@ -210,6 +210,11 @@
     "kills": 133
   },
   {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 122
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 120
@@ -218,11 +223,6 @@
     "playerId": "22937547",
     "username": "-BigYahu-",
     "kills": 116
-  },
-  {
-    "playerId": "21516705",
-    "username": "AriX",
-    "kills": 110
   },
   {
     "playerId": "13773720",
@@ -460,6 +460,11 @@
     "kills": 9
   },
   {
+    "playerId": "20297710",
+    "username": "KD419",
+    "kills": 8
+  },
+  {
     "playerId": "8870546",
     "username": "Bleed",
     "kills": 8
@@ -502,11 +507,6 @@
   {
     "playerId": "17953682",
     "username": "hohi",
-    "kills": 2
-  },
-  {
-    "playerId": "20297710",
-    "username": "KD419",
     "kills": 2
   },
   {
