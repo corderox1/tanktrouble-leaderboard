@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 26377
+    "kills": 26600
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1486
+    "kills": 1498
   },
   {
     "playerId": "13173087",
@@ -17,12 +17,12 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 999
+    "kills": 1016
   },
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 792
+    "kills": 793
   },
   {
     "playerId": "22694251",
@@ -35,14 +35,14 @@
     "kills": 532
   },
   {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 532
+  },
+  {
     "playerId": "12517909",
     "username": "Crip",
     "kills": 528
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
-    "kills": 519
   },
   {
     "playerId": "14752951",
@@ -57,12 +57,12 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 462
+    "kills": 466
   },
   {
     "playerId": "21251653",
     "username": "Antikure",
-    "kills": 422
+    "kills": 441
   },
   {
     "playerId": "12107881",
@@ -90,19 +90,19 @@
     "kills": 346
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 341
+  },
+  {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
-    "kills": 325
+    "kills": 326
   },
   {
     "playerId": "20270104",
     "username": "3w0n",
     "kills": 323
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 322
   },
   {
     "playerId": "4381511",
@@ -127,7 +127,7 @@
   {
     "playerId": "20269995",
     "username": "Rapid",
-    "kills": 247
+    "kills": 259
   },
   {
     "playerId": "11769746",
@@ -147,6 +147,11 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
+    "kills": 240
+  },
+  {
+    "playerId": "21103294",
+    "username": "FATAI169",
     "kills": 222
   },
   {
@@ -158,11 +163,6 @@
     "playerId": "22716354",
     "username": "Alrighty_",
     "kills": 220
-  },
-  {
-    "playerId": "21103294",
-    "username": "FATAI169",
-    "kills": 206
   },
   {
     "playerId": "22757188",
@@ -177,7 +177,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 175
+    "kills": 185
   },
   {
     "playerId": "14617724",
@@ -210,14 +210,14 @@
     "kills": 133
   },
   {
+    "playerId": "19425584",
+    "username": "_Eddie_",
+    "kills": 126
+  },
+  {
     "playerId": "21516705",
     "username": "AriX",
     "kills": 122
-  },
-  {
-    "playerId": "19425584",
-    "username": "_Eddie_",
-    "kills": 120
   },
   {
     "playerId": "22937547",
@@ -295,14 +295,14 @@
     "kills": 56
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 55
+  },
+  {
     "playerId": "21940268",
     "username": "nownow",
     "kills": 54
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 50
   },
   {
     "playerId": "22042037",
@@ -310,14 +310,14 @@
     "kills": 49
   },
   {
-    "playerId": "17149251",
-    "username": "SmellMySocks",
+    "playerId": "1185396",
+    "username": "rhak",
     "kills": 48
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 47
+    "playerId": "17149251",
+    "username": "SmellMySocks",
+    "kills": 48
   },
   {
     "playerId": "20011985",
@@ -493,6 +493,11 @@
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 6
+  },
+  {
+    "playerId": "21797119",
+    "username": "SilentSpaceSergeant",
+    "kills": 5
   },
   {
     "playerId": "21673346",
@@ -722,11 +727,6 @@
   {
     "playerId": "21012136",
     "username": "small-li",
-    "kills": 0
-  },
-  {
-    "playerId": "21797119",
-    "username": "SilentSpaceSergeant",
     "kills": 0
   },
   {
