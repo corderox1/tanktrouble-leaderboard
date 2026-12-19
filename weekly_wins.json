@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 23979
+    "kills": 24200
   },
   {
     "playerId": "22902607",
@@ -15,14 +15,14 @@
     "kills": 1150
   },
   {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 786
+  },
+  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 785
-  },
-  {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 705
   },
   {
     "playerId": "22694251",
@@ -30,14 +30,14 @@
     "kills": 626
   },
   {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 526
+  },
+  {
     "playerId": "14752951",
     "username": "William14",
     "kills": 504
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 501
   },
   {
     "playerId": "8590474",
@@ -90,6 +90,11 @@
     "kills": 314
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 298
+  },
+  {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 291
@@ -125,14 +130,9 @@
     "kills": 246
   },
   {
-    "playerId": "12107881",
-    "username": "Jaw",
-    "kills": 245
-  },
-  {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 243
+    "kills": 245
   },
   {
     "playerId": "20269995",
@@ -145,18 +145,23 @@
     "kills": 221
   },
   {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 205
+  },
+  {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 193
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 187
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 187
-  },
-  {
-    "playerId": "4201869",
-    "username": "dvi9311",
+    "playerId": "22716354",
+    "username": "Alrighty_",
     "kills": 175
   },
   {
@@ -177,27 +182,22 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 160
-  },
-  {
-    "playerId": "22716354",
-    "username": "Alrighty_",
-    "kills": 160
+    "kills": 163
   },
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 135
+    "kills": 153
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 141
   },
   {
     "playerId": "22795586",
     "username": "S1ow",
     "kills": 133
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 131
   },
   {
     "playerId": "19425584",
@@ -265,6 +265,11 @@
     "kills": 66
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 66
+  },
+  {
     "playerId": "10132007",
     "username": "scientistt",
     "kills": 56
@@ -285,9 +290,19 @@
     "kills": 54
   },
   {
+    "playerId": "17149251",
+    "username": "SmellMySocks",
+    "kills": 48
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 48
+  },
+  {
+    "playerId": "22042037",
+    "username": "N-A",
+    "kills": 47
   },
   {
     "playerId": "20011985",
@@ -300,29 +315,14 @@
     "kills": 43
   },
   {
-    "playerId": "22042037",
-    "username": "N-A",
-    "kills": 43
-  },
-  {
     "playerId": "3660774",
     "username": "Sc4r",
-    "kills": 40
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
     "kills": 40
   },
   {
     "playerId": "20375730",
     "username": "Dangel",
     "kills": 36
-  },
-  {
-    "playerId": "17149251",
-    "username": "SmellMySocks",
-    "kills": 35
   },
   {
     "playerId": "1950197",
@@ -380,6 +380,11 @@
     "kills": 19
   },
   {
+    "playerId": "22735235",
+    "username": "wo0",
+    "kills": 17
+  },
+  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 16
@@ -430,6 +435,11 @@
     "kills": 9
   },
   {
+    "playerId": "8870546",
+    "username": "Bleed",
+    "kills": 8
+  },
+  {
     "playerId": "3617624",
     "username": "Envy",
     "kills": 7
@@ -448,11 +458,6 @@
     "playerId": "6522800",
     "username": "Bowtie",
     "kills": 7
-  },
-  {
-    "playerId": "22735235",
-    "username": "wo0",
-    "kills": 6
   },
   {
     "playerId": "793356",
@@ -1152,11 +1157,6 @@
   {
     "playerId": "4126899",
     "username": "Tankerous",
-    "kills": 0
-  },
-  {
-    "playerId": "8870546",
-    "username": "Bleed",
     "kills": 0
   },
   {
