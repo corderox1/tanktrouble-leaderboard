@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 24789
+    "kills": 24967
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1442
+    "kills": 1451
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 798
+    "kills": 841
   },
   {
     "playerId": "21601349",
@@ -55,14 +55,24 @@
     "kills": 422
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 388
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 370
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 363
+  },
+  {
     "playerId": "2574833",
     "username": "voloding",
     "kills": 356
-  },
-  {
-    "playerId": "12107881",
-    "username": "Jaw",
-    "kills": 350
   },
   {
     "playerId": "22077521",
@@ -70,19 +80,9 @@
     "kills": 346
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 346
-  },
-  {
     "playerId": "18108574",
     "username": "ffgr",
     "kills": 346
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 344
   },
   {
     "playerId": "12222122",
@@ -95,13 +95,13 @@
     "kills": 314
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 291
-  },
-  {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
+    "kills": 302
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
     "kills": 291
   },
   {
@@ -167,7 +167,7 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "kills": 178
+    "kills": 182
   },
   {
     "playerId": "14617724",
@@ -195,14 +195,14 @@
     "kills": 164
   },
   {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 135
+  },
+  {
     "playerId": "22795586",
     "username": "S1ow",
     "kills": 133
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 131
   },
   {
     "playerId": "19425584",
@@ -288,6 +288,11 @@
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 56
+  },
+  {
+    "playerId": "13825931",
+    "username": "Tigers786",
+    "kills": 54
   },
   {
     "playerId": "21940268",
@@ -410,14 +415,14 @@
     "kills": 14
   },
   {
+    "playerId": "878689",
+    "username": "Gentleman",
+    "kills": 14
+  },
+  {
     "playerId": "3923647",
     "username": "slayer",
     "kills": 13
-  },
-  {
-    "playerId": "13825931",
-    "username": "Tigers786",
-    "kills": 12
   },
   {
     "playerId": "21957440",
@@ -662,11 +667,6 @@
   {
     "playerId": "3162693",
     "username": "commander",
-    "kills": 0
-  },
-  {
-    "playerId": "878689",
-    "username": "Gentleman",
     "kills": 0
   },
   {
