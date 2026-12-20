@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 118608,
-    "lastKill": "2026-12-19 17:03:25"
+    "kills": 118847,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "22902607",
@@ -20,8 +20,8 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 4881,
-    "lastKill": "2026-12-19 17:03:25"
+    "kills": 4953,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "8590474",
@@ -38,8 +38,8 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 3432,
-    "lastKill": "2026-12-19 17:03:25"
+    "kills": 3531,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "22105718",
@@ -60,16 +60,16 @@
     "lastKill": "2026-12-19 08:09:20"
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 2837,
+    "lastKill": "2026-12-19 18:03:34"
+  },
+  {
     "playerId": "22899152",
     "username": "Mithrajeeth",
     "kills": 2812,
     "lastKill": "2026-12-15 11:18:04"
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 2803,
-    "lastKill": "2026-12-19 17:03:25"
   },
   {
     "playerId": "22694251",
@@ -104,8 +104,8 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 1925,
-    "lastKill": "2026-12-19 16:03:29"
+    "kills": 1938,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "22044303",
@@ -164,8 +164,8 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 1294,
-    "lastKill": "2026-12-19 12:08:32"
+    "kills": 1300,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "20984454",
@@ -194,14 +194,14 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 1192,
-    "lastKill": "2026-12-19 17:03:25"
+    "kills": 1209,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 1187,
-    "lastKill": "2026-12-19 12:08:32"
+    "kills": 1192,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "14617724",
@@ -290,14 +290,20 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 600,
-    "lastKill": "2026-12-19 00:28:31"
+    "kills": 633,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 565,
     "lastKill": "2026-12-19 06:14:02"
+  },
+  {
+    "playerId": "22716354",
+    "username": "Alrighty_",
+    "kills": 564,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "22780555",
@@ -312,12 +318,6 @@
     "lastKill": "2026-12-19 07:14:19"
   },
   {
-    "playerId": "22716354",
-    "username": "Alrighty_",
-    "kills": 531,
-    "lastKill": "2026-12-19 17:03:25"
-  },
-  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 506,
@@ -326,8 +326,8 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 450,
-    "lastKill": "2026-12-15 23:53:39"
+    "kills": 477,
+    "lastKill": "2026-12-19 18:03:34"
   },
   {
     "playerId": "19583686",
@@ -360,6 +360,12 @@
     "lastKill": "2026-12-15 06:28:11"
   },
   {
+    "playerId": "19425584",
+    "username": "_Eddie_",
+    "kills": 370,
+    "lastKill": "2026-12-19 18:03:34"
+  },
+  {
     "playerId": "18108574",
     "username": "ffgr",
     "kills": 369,
@@ -370,12 +376,6 @@
     "username": "ISAH",
     "kills": 358,
     "lastKill": "2026-12-18 12:54:24"
-  },
-  {
-    "playerId": "19425584",
-    "username": "_Eddie_",
-    "kills": 354,
-    "lastKill": "2026-12-19 11:10:08"
   },
   {
     "playerId": "3447584",
@@ -474,15 +474,15 @@
     "lastKill": "2026-12-15 23:53:39"
   },
   {
+    "playerId": "21797119",
+    "username": "SilentSpaceSergeant",
+    "kills": 189,
+    "lastKill": "2026-12-19 18:03:34"
+  },
+  {
     "playerId": "21940268",
     "username": "nownow",
     "kills": 187,
-    "lastKill": "2026-12-19 13:08:34"
-  },
-  {
-    "playerId": "21797119",
-    "username": "SilentSpaceSergeant",
-    "kills": 175,
     "lastKill": "2026-12-19 13:08:34"
   },
   {
