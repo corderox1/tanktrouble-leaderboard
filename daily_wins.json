@@ -2,7 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1379
+    "kills": 1594
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 226
   },
   {
     "playerId": "22105718",
@@ -10,14 +15,14 @@
     "kills": 216
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 190
-  },
-  {
     "playerId": "21516705",
     "username": "AriX",
-    "kills": 118
+    "kills": 120
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 113
   },
   {
     "playerId": "22077521",
@@ -25,14 +30,9 @@
     "kills": 81
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 59
-  },
-  {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 56
+    "kills": 59
   },
   {
     "playerId": "14892840",
@@ -42,12 +42,12 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 30
+    "kills": 42
   },
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 29
+    "kills": 36
   },
   {
     "playerId": "21956820",
@@ -55,9 +55,19 @@
     "kills": 22
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 19
+  },
+  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 16
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 15
   },
   {
     "playerId": "22472796",
@@ -75,9 +85,9 @@
     "kills": 12
   },
   {
-    "playerId": "18108574",
-    "username": "ffgr",
-    "kills": 11
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 10
   },
   {
     "playerId": "1185396",
@@ -88,11 +98,6 @@
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 4
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 3
   },
   {
     "playerId": "7936247",
@@ -427,11 +432,6 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 0
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
     "kills": 0
   },
   {
