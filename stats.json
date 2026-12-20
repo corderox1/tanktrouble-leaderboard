@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35541984,
-    "kills": 44726943,
-    "deaths": 42285186,
-    "suicides": 9484065,
+    "victories": 35542100,
+    "kills": 44727161,
+    "deaths": 42285530,
+    "suicides": 9484131,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -778,7 +778,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1739056728,
-    "lastLogin": 1797735212,
+    "lastLogin": 1797741276,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3518,11 +3518,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797698417,
+    "lastForumPost": 1797741471,
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1797703737,
+    "lastLogin": 1797740983,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67396,
-    "kills": 142370,
-    "deaths": 101261,
-    "suicides": 31384,
+    "victories": 67441,
+    "kills": 142468,
+    "deaths": 101316,
+    "suicides": 31399,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8283,10 +8283,10 @@
   {
     "playerId": "21516705",
     "username": "AriX",
-    "victories": 8866,
-    "kills": 14289,
-    "deaths": 11515,
-    "suicides": 3348,
+    "victories": 8868,
+    "kills": 14293,
+    "deaths": 11523,
+    "suicides": 3349,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8324,7 +8324,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1767063760,
-    "lastLogin": 1797738974,
+    "lastLogin": 1797741951,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11321,10 +11321,10 @@
   {
     "playerId": "10653124",
     "username": "SoulPanda",
-    "victories": 21693,
-    "kills": 41070,
-    "deaths": 51611,
-    "suicides": 11140,
+    "victories": 21702,
+    "kills": 41084,
+    "deaths": 51618,
+    "suicides": 11141,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11362,7 +11362,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1609368676,
-    "lastLogin": 1797739112,
+    "lastLogin": 1797740752,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12546,10 +12546,10 @@
   {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
-    "victories": 1440,
-    "kills": 2889,
-    "deaths": 3888,
-    "suicides": 911,
+    "victories": 1448,
+    "kills": 2912,
+    "deaths": 3905,
+    "suicides": 918,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12579,7 +12579,7 @@
     "badge": "0",
     "premium": false,
     "rank": 34,
-    "xp": 101190,
+    "xp": 101820,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -12587,7 +12587,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1787288281,
-    "lastLogin": 1797698300,
+    "lastLogin": 1797739698,
     "banned": false,
     "usernameApproved": true,
     "country": null
