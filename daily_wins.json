@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2345
+    "kills": 2542
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 307
+    "kills": 351
   },
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 233
+    "kills": 234
   },
   {
     "playerId": "22105718",
@@ -35,6 +35,11 @@
     "kills": 113
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 93
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 90
@@ -43,6 +48,16 @@
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 85
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 70
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 55
   },
   {
     "playerId": "19138057",
@@ -60,19 +75,9 @@
     "kills": 45
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 42
-  },
-  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 34
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
-    "kills": 33
   },
   {
     "playerId": "21940268",
@@ -122,6 +127,11 @@
   {
     "playerId": "18625144",
     "username": "Orc-T72",
+    "kills": 13
+  },
+  {
+    "playerId": "22716354",
+    "username": "Alrighty_",
     "kills": 12
   },
   {
@@ -135,14 +145,14 @@
     "kills": 12
   },
   {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 11
-  },
-  {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 10
+  },
+  {
+    "playerId": "21178768",
+    "username": "ISAH",
+    "kills": 7
   },
   {
     "playerId": "21601349",
@@ -152,11 +162,6 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 6
-  },
-  {
-    "playerId": "21178768",
-    "username": "ISAH",
     "kills": 6
   },
   {
@@ -170,9 +175,19 @@
     "kills": 3
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 3
+  },
+  {
     "playerId": "20297710",
     "username": "KD419",
     "kills": 2
+  },
+  {
+    "playerId": "20270104",
+    "username": "3w0n",
+    "kills": 1
   },
   {
     "playerId": "22809750",
@@ -267,11 +282,6 @@
   {
     "playerId": "20621274",
     "username": "ttw",
-    "kills": 0
-  },
-  {
-    "playerId": "20270104",
-    "username": "3w0n",
     "kills": 0
   },
   {
@@ -487,11 +497,6 @@
   {
     "playerId": "21796745",
     "username": "Sleeze",
-    "kills": 0
-  },
-  {
-    "playerId": "22716354",
-    "username": "Alrighty_",
     "kills": 0
   },
   {
@@ -972,11 +977,6 @@
   {
     "playerId": "20869330",
     "username": "-Blackjack-",
-    "kills": 0
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
     "kills": 0
   },
   {
