@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 95797
+    "kills": 96016
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 11292
+    "kills": 11337
   },
   {
     "playerId": "13173087",
@@ -27,7 +27,7 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 2471
+    "kills": 2477
   },
   {
     "playerId": "12517909",
@@ -42,12 +42,12 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 1690
+    "kills": 1700
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 1631
+    "kills": 1640
   },
   {
     "playerId": "22937547",
@@ -72,7 +72,7 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 1358
+    "kills": 1361
   },
   {
     "playerId": "20666777",
@@ -145,6 +145,11 @@
     "kills": 658
   },
   {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 654
+  },
+  {
     "playerId": "21251653",
     "username": "Antikure",
     "kills": 640
@@ -153,11 +158,6 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 627
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
-    "kills": 621
   },
   {
     "playerId": "20984454",
@@ -197,7 +197,7 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 522
+    "kills": 524
   },
   {
     "playerId": "1185396",
@@ -230,6 +230,11 @@
     "kills": 381
   },
   {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 369
+  },
+  {
     "playerId": "21452912",
     "username": "x",
     "kills": 367
@@ -258,11 +263,6 @@
     "playerId": "8408190",
     "username": "Invader",
     "kills": 351
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 332
   },
   {
     "playerId": "22780555",
@@ -330,13 +330,13 @@
     "kills": 178
   },
   {
-    "playerId": "3923647",
-    "username": "slayer",
-    "kills": 169
-  },
-  {
     "playerId": "21178768",
     "username": "ISAH",
+    "kills": 171
+  },
+  {
+    "playerId": "3923647",
+    "username": "slayer",
     "kills": 169
   },
   {
@@ -500,6 +500,11 @@
     "kills": 53
   },
   {
+    "playerId": "18625144",
+    "username": "Orc-T72",
+    "kills": 48
+  },
+  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 47
@@ -515,14 +520,9 @@
     "kills": 45
   },
   {
-    "playerId": "18625144",
-    "username": "Orc-T72",
-    "kills": 39
-  },
-  {
     "playerId": "22066578",
     "username": "job",
-    "kills": 36
+    "kills": 39
   },
   {
     "playerId": "18985660",

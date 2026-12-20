@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 123016,
-    "lastKill": "2026-12-20 08:39:21"
+    "kills": 123355,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 9620,
-    "lastKill": "2026-12-20 08:39:21"
+    "kills": 9731,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "14892840",
@@ -38,8 +38,8 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 3547,
-    "lastKill": "2026-12-19 20:00:11"
+    "kills": 3553,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "22105718",
@@ -50,8 +50,8 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 3226,
-    "lastKill": "2026-12-20 08:39:21"
+    "kills": 3251,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "22937547",
@@ -62,14 +62,14 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 2954,
-    "lastKill": "2026-12-19 21:59:04"
+    "kills": 2971,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 2924,
-    "lastKill": "2026-12-20 08:39:21"
+    "kills": 2935,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "22899152",
@@ -210,22 +210,22 @@
     "lastKill": "2026-12-20 05:45:03"
   },
   {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 1158,
+    "lastKill": "2026-12-20 09:37:34"
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 1150,
     "lastKill": "2026-12-19 14:09:01"
   },
   {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
-    "kills": 1129,
-    "lastKill": "2026-12-19 13:08:34"
-  },
-  {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 1096,
-    "lastKill": "2026-12-20 06:45:04"
+    "kills": 1098,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "20270104",
@@ -238,6 +238,12 @@
     "username": "Jaw",
     "kills": 927,
     "lastKill": "2026-12-19 15:04:02"
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 901,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "22666818",
@@ -258,10 +264,10 @@
     "lastKill": "2026-12-18 16:48:53"
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 888,
-    "lastKill": "2026-12-20 08:39:21"
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 805,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "21516705",
@@ -286,12 +292,6 @@
     "username": "3w0n2",
     "kills": 708,
     "lastKill": "2026-12-18 13:54:21"
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 700,
-    "lastKill": "2026-12-20 08:39:21"
   },
   {
     "playerId": "8408190",
@@ -374,8 +374,8 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "kills": 358,
-    "lastKill": "2026-12-18 12:54:24"
+    "kills": 362,
+    "lastKill": "2026-12-20 09:37:34"
   },
   {
     "playerId": "10653124",
@@ -534,6 +534,12 @@
     "lastKill": "2026-12-16 22:08:29"
   },
   {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 142,
+    "lastKill": "2026-12-20 09:37:34"
+  },
+  {
     "playerId": "21098942",
     "username": "MoodyBlastGargoyle",
     "kills": 138,
@@ -562,12 +568,6 @@
     "username": "TankDestroyah52",
     "kills": 110,
     "lastKill": "2026-12-06 15:28:02"
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 102,
-    "lastKill": "2026-12-20 07:43:34"
   },
   {
     "playerId": "22792785",
@@ -606,6 +606,12 @@
     "lastKill": "2026-12-07 11:44:07"
   },
   {
+    "playerId": "18625144",
+    "username": "Orc-T72",
+    "kills": 72,
+    "lastKill": "2026-12-20 09:37:34"
+  },
+  {
     "playerId": "12632496",
     "username": "Volta123",
     "kills": 69,
@@ -622,12 +628,6 @@
     "username": "biscuit",
     "kills": 63,
     "lastKill": "2026-12-20 00:53:17"
-  },
-  {
-    "playerId": "18625144",
-    "username": "Orc-T72",
-    "kills": 56,
-    "lastKill": "2026-12-13 21:54:04"
   },
   {
     "playerId": "22688887",
