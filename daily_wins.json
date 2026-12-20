@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2743
+    "kills": 2817
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 547
   },
   {
     "playerId": "22902607",
     "username": "Dying",
     "kills": 392
-  },
-  {
-    "playerId": "18108574",
-    "username": "ffgr",
-    "kills": 238
   },
   {
     "playerId": "13173087",
@@ -22,7 +22,7 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 225
+    "kills": 231
   },
   {
     "playerId": "22077521",
@@ -50,14 +50,19 @@
     "kills": 113
   },
   {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 99
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 94
+    "kills": 98
   },
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 77
+    "kills": 86
   },
   {
     "playerId": "8343413",
@@ -68,11 +73,6 @@
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 54
-  },
-  {
-    "playerId": "2885724",
-    "username": "Tankyy",
-    "kills": 50
   },
   {
     "playerId": "22066578",
@@ -92,12 +92,17 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "kills": 36
+    "kills": 37
   },
   {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 34
+    "kills": 35
+  },
+  {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 35
   },
   {
     "playerId": "21508277",
@@ -105,9 +110,9 @@
     "kills": 34
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 33
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 29
   },
   {
     "playerId": "2574833",
@@ -120,6 +125,11 @@
     "kills": 29
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 25
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 22
@@ -130,16 +140,6 @@
     "kills": 22
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 22
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
-    "kills": 20
-  },
-  {
     "playerId": "14752951",
     "username": "William14",
     "kills": 17
@@ -148,6 +148,11 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 16
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 14
   },
   {
     "playerId": "22472796",
@@ -175,19 +180,24 @@
     "kills": 10
   },
   {
+    "playerId": "21601349",
+    "username": "Lokirss",
+    "kills": 7
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 7
   },
   {
-    "playerId": "21601349",
-    "username": "Lokirss",
-    "kills": 6
-  },
-  {
     "playerId": "1185396",
     "username": "rhak",
     "kills": 6
+  },
+  {
+    "playerId": "878689",
+    "username": "Gentleman",
+    "kills": 5
   },
   {
     "playerId": "4201869",
@@ -198,11 +208,6 @@
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 4
-  },
-  {
-    "playerId": "878689",
-    "username": "Gentleman",
-    "kills": 3
   },
   {
     "playerId": "7936247",
@@ -537,11 +542,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0
   },
   {

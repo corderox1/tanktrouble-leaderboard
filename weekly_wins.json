@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 32751
+    "kills": 32825
   },
   {
     "playerId": "22902607",
@@ -22,12 +22,17 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "kills": 1047
+    "kills": 1048
   },
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 899
+    "kills": 905
+  },
+  {
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 893
   },
   {
     "playerId": "22694251",
@@ -43,11 +48,6 @@
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 684
-  },
-  {
-    "playerId": "18108574",
-    "username": "ffgr",
-    "kills": 584
   },
   {
     "playerId": "22077521",
@@ -100,18 +100,28 @@
     "kills": 392
   },
   {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 382
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 381
+  },
+  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 372
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 367
-  },
-  {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
+    "kills": 372
+  },
+  {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
     "kills": 363
   },
   {
@@ -120,24 +130,14 @@
     "kills": 363
   },
   {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 359
-  },
-  {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 357
+    "kills": 358
   },
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 333
-  },
-  {
-    "playerId": "2885724",
-    "username": "Tankyy",
-    "kills": 333
+    "kills": 335
   },
   {
     "playerId": "10794529",
@@ -152,7 +152,7 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "kills": 306
+    "kills": 307
   },
   {
     "playerId": "21516705",
@@ -177,7 +177,7 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 268
+    "kills": 271
   },
   {
     "playerId": "14617724",
@@ -197,7 +197,7 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 204
+    "kills": 213
   },
   {
     "playerId": "13773720",
@@ -420,6 +420,11 @@
     "kills": 19
   },
   {
+    "playerId": "878689",
+    "username": "Gentleman",
+    "kills": 19
+  },
+  {
     "playerId": "22056849",
     "username": "Preww",
     "kills": 19
@@ -428,11 +433,6 @@
     "playerId": "21839393",
     "username": "notnothing",
     "kills": 18
-  },
-  {
-    "playerId": "878689",
-    "username": "Gentleman",
-    "kills": 17
   },
   {
     "playerId": "21890228",
