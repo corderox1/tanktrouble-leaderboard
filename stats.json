@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35543701,
-    "kills": 44729029,
-    "deaths": 42287847,
-    "suicides": 9484592,
+    "victories": 35543933,
+    "kills": 44729335,
+    "deaths": 42288293,
+    "suicides": 9484667,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 12,
+    "rank": 33,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -345,10 +345,10 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "victories": 20803,
-    "kills": 40021,
-    "deaths": 49719,
-    "suicides": 9663,
+    "victories": 20806,
+    "kills": 40026,
+    "deaths": 49726,
+    "suicides": 9666,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -386,7 +386,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1616212639,
-    "lastLogin": 1797725070,
+    "lastLogin": 1797770193,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1031,10 +1031,10 @@
   {
     "playerId": "20269995",
     "username": "Rapid",
-    "victories": 27308,
-    "kills": 44906,
-    "deaths": 64661,
-    "suicides": 13892,
+    "victories": 27330,
+    "kills": 44932,
+    "deaths": 64684,
+    "suicides": 13897,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1072,7 +1072,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1736517443,
-    "lastLogin": 1797762318,
+    "lastLogin": 1797769235,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3032,7 +3032,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765636468,
-    "lastLogin": 1797687403,
+    "lastLogin": 1797768374,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6519,10 +6519,10 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "victories": 9292,
-    "kills": 15290,
-    "deaths": 14245,
-    "suicides": 2981,
+    "victories": 9359,
+    "kills": 15373,
+    "deaths": 14305,
+    "suicides": 2996,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -6560,7 +6560,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1783540811,
-    "lastLogin": 1797760972,
+    "lastLogin": 1797768716,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6960,10 +6960,10 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "victories": 6820,
-    "kills": 15313,
-    "deaths": 12178,
-    "suicides": 3563,
+    "victories": 6837,
+    "kills": 15368,
+    "deaths": 12266,
+    "suicides": 3596,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8283,16 +8283,16 @@
   {
     "playerId": "21516705",
     "username": "AriX",
-    "victories": 9002,
-    "kills": 14441,
-    "deaths": 11639,
-    "suicides": 3376,
+    "victories": 9032,
+    "kills": 14482,
+    "deaths": 11703,
+    "suicides": 3391,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
       "type": "numeric",
-      "rawValue": "0x666666",
-      "numericValue": "0x666666",
+      "rawValue": "0x010243",
+      "numericValue": "0x010243",
       "imageValue": ""
     },
     "treadColour": {
@@ -8303,13 +8303,13 @@
     },
     "baseColour": {
       "type": "numeric",
-      "rawValue": "0x010243",
-      "numericValue": "0x010243",
+      "rawValue": "0x003b3a",
+      "numericValue": "0x003b3a",
       "imageValue": ""
     },
     "turretAccessory": "109",
-    "barrelAccessory": "107",
-    "frontAccessory": "15",
+    "barrelAccessory": "23",
+    "frontAccessory": "8",
     "backAccessory": "0",
     "treadAccessory": "0",
     "backgroundAccessory": "0",
@@ -8324,7 +8324,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1767063760,
-    "lastLogin": 1797765311,
+    "lastLogin": 1797770439,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9459,10 +9459,10 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "victories": 10860,
-    "kills": 21528,
-    "deaths": 19651,
-    "suicides": 6045,
+    "victories": 10868,
+    "kills": 21578,
+    "deaths": 19711,
+    "suicides": 6057,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10097,9 +10097,9 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "victories": 3958,
-    "kills": 6186,
-    "deaths": 6357,
-    "suicides": 1576,
+    "kills": 6190,
+    "deaths": 6364,
+    "suicides": 1577,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10929,9 +10929,9 @@
   {
     "playerId": "3447584",
     "username": "Will-Men",
-    "victories": 19557,
-    "kills": 22619,
-    "deaths": 18123,
+    "victories": 19561,
+    "kills": 22620,
+    "deaths": 18124,
     "suicides": 4322,
     "experience": 0,
     "surrenders": 0,
@@ -10970,7 +10970,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1523403335,
-    "lastLogin": 1797673075,
+    "lastLogin": 1797767580,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -11019,7 +11019,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781623317,
-    "lastLogin": 1797747891,
+    "lastLogin": 1797768534,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 20726,
-    "kills": 21276,
-    "deaths": 30962,
-    "suicides": 8129,
+    "victories": 20738,
+    "kills": 21328,
+    "deaths": 31020,
+    "suicides": 8155,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12203,10 +12203,10 @@
   {
     "playerId": "18108574",
     "username": "ffgr",
-    "victories": 17320,
-    "kills": 28660,
-    "deaths": 29947,
-    "suicides": 10425,
+    "victories": 17331,
+    "kills": 28699,
+    "deaths": 29983,
+    "suicides": 10434,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12244,7 +12244,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1685045953,
-    "lastLogin": 1797695099,
+    "lastLogin": 1797769260,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12252,10 +12252,10 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "victories": 2939,
-    "kills": 6011,
-    "deaths": 9299,
-    "suicides": 2046,
+    "victories": 2964,
+    "kills": 6087,
+    "deaths": 9454,
+    "suicides": 2075,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
