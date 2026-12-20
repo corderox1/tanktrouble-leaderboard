@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35542355,
-    "kills": 44727368,
-    "deaths": 42285778,
-    "suicides": 9484186,
+    "victories": 35542554,
+    "kills": 44727564,
+    "deaths": 42286058,
+    "suicides": 9484254,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 14,
+    "rank": 25,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -2305,10 +2305,10 @@
   {
     "playerId": "21956820",
     "username": "KringeKing",
-    "victories": 5358,
-    "kills": 12910,
-    "deaths": 11712,
-    "suicides": 2439,
+    "victories": 5359,
+    "kills": 12923,
+    "deaths": 11732,
+    "suicides": 2444,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2346,7 +2346,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1778931494,
-    "lastLogin": 1797725441,
+    "lastLogin": 1797748723,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3222,13 +3222,13 @@
     "rank": 242,
     "xp": 173910,
     "beta": false,
-    "verified": false,
+    "verified": true,
     "newsSubscriber": false,
     "lastForumPost": 1796936436,
     "guest": false,
     "gmLevel": null,
     "created": 1756999677,
-    "lastLogin": 1797705567,
+    "lastLogin": 1797746526,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5482,7 +5482,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1631255814,
-    "lastLogin": 1797672315,
+    "lastLogin": 1797747467,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8283,10 +8283,10 @@
   {
     "playerId": "21516705",
     "username": "AriX",
-    "victories": 8893,
-    "kills": 14333,
-    "deaths": 11545,
-    "suicides": 3356,
+    "victories": 8914,
+    "kills": 14358,
+    "deaths": 11562,
+    "suicides": 3359,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8297,8 +8297,8 @@
     },
     "treadColour": {
       "type": "numeric",
-      "rawValue": "0x010243",
-      "numericValue": "0x010243",
+      "rawValue": "0x8000ff",
+      "numericValue": "0x8000ff",
       "imageValue": ""
     },
     "baseColour": {
@@ -8307,7 +8307,7 @@
       "numericValue": "0x010243",
       "imageValue": ""
     },
-    "turretAccessory": "109",
+    "turretAccessory": "25",
     "barrelAccessory": "1",
     "frontAccessory": "22",
     "backAccessory": "0",
@@ -8324,7 +8324,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1767063760,
-    "lastLogin": 1797741951,
+    "lastLogin": 1797749071,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8577,10 +8577,10 @@
   {
     "playerId": "22047175",
     "username": "biscuit",
-    "victories": 4057,
-    "kills": 6684,
-    "deaths": 10949,
-    "suicides": 2738,
+    "victories": 4084,
+    "kills": 6716,
+    "deaths": 10967,
+    "suicides": 2746,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8618,7 +8618,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781376483,
-    "lastLogin": 1797697704,
+    "lastLogin": 1797747652,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9941,7 +9941,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1771181198,
-    "lastLogin": 1797718974,
+    "lastLogin": 1797746643,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11019,7 +11019,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781623317,
-    "lastLogin": 1797693127,
+    "lastLogin": 1797747891,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11166,7 +11166,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794452102,
-    "lastLogin": 1797646469,
+    "lastLogin": 1797747933,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11215,7 +11215,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781271885,
-    "lastLogin": 1797646483,
+    "lastLogin": 1797747950,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 20513,
-    "kills": 20919,
-    "deaths": 30572,
-    "suicides": 8005,
+    "victories": 20548,
+    "kills": 20961,
+    "deaths": 30627,
+    "suicides": 8016,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12546,10 +12546,10 @@
   {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
-    "victories": 1449,
-    "kills": 2919,
-    "deaths": 3917,
-    "suicides": 919,
+    "victories": 1451,
+    "kills": 2929,
+    "deaths": 3927,
+    "suicides": 923,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12579,7 +12579,7 @@
     "badge": "0",
     "premium": false,
     "rank": 34,
-    "xp": 101940,
+    "xp": 102140,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -12587,7 +12587,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1787288281,
-    "lastLogin": 1797745836,
+    "lastLogin": 1797746880,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12644,10 +12644,10 @@
   {
     "playerId": "23018256",
     "username": "Zixiy",
-    "victories": 125,
-    "kills": 163,
-    "deaths": 309,
-    "suicides": 53,
+    "victories": 134,
+    "kills": 170,
+    "deaths": 324,
+    "suicides": 56,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12677,7 +12677,7 @@
     "badge": "0",
     "premium": false,
     "rank": 0,
-    "xp": 7880,
+    "xp": 8400,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -12685,7 +12685,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1797418274,
-    "lastLogin": 1797646839,
+    "lastLogin": 1797749140,
     "banned": false,
     "usernameApproved": true,
     "country": null
