@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35545880,
-    "kills": 44732120,
-    "deaths": 42292302,
-    "suicides": 9485360,
+    "victories": 35545990,
+    "kills": 44732252,
+    "deaths": 42292492,
+    "suicides": 9485393,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 20,
+    "rank": 18,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -590,10 +590,10 @@
   {
     "playerId": "12107881",
     "username": "Jaw",
-    "victories": 19597,
-    "kills": 27533,
-    "deaths": 31167,
-    "suicides": 6403,
+    "victories": 19601,
+    "kills": 27541,
+    "deaths": 31180,
+    "suicides": 6404,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -778,7 +778,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1739056728,
-    "lastLogin": 1797741276,
+    "lastLogin": 1797821096,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -835,10 +835,10 @@
   {
     "playerId": "4142755",
     "username": "-Trippy-",
-    "victories": 31736,
-    "kills": 49326,
-    "deaths": 55163,
-    "suicides": 11500,
+    "victories": 31750,
+    "kills": 49354,
+    "deaths": 55199,
+    "suicides": 11504,
     "experience": 907,
     "surrenders": 0,
     "turretColour": {
@@ -1276,10 +1276,10 @@
   {
     "playerId": "21601349",
     "username": "Lokirss",
-    "victories": 50348,
-    "kills": 73527,
-    "deaths": 82887,
-    "suicides": 19593,
+    "victories": 50350,
+    "kills": 73537,
+    "deaths": 82900,
+    "suicides": 19594,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1376,7 +1376,7 @@
     "username": "interstellar",
     "victories": 80614,
     "kills": 148358,
-    "deaths": 91448,
+    "deaths": 91451,
     "suicides": 25568,
     "experience": 0,
     "surrenders": 0,
@@ -1415,7 +1415,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1610558160,
-    "lastLogin": 1797816834,
+    "lastLogin": 1797820893,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1472,10 +1472,10 @@
   {
     "playerId": "3660774",
     "username": "Sc4r",
-    "victories": 69746,
-    "kills": 115554,
-    "deaths": 121075,
-    "suicides": 26599,
+    "victories": 69817,
+    "kills": 115636,
+    "deaths": 121163,
+    "suicides": 26618,
     "experience": 11078,
     "surrenders": 0,
     "turretColour": {
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 26827,
-    "kills": 39655,
-    "deaths": 31874,
-    "suicides": 8223,
+    "victories": 26850,
+    "kills": 39704,
+    "deaths": 31906,
+    "suicides": 8231,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3162,7 +3162,7 @@
       "numericValue": "0xddffff",
       "imageValue": ""
     },
-    "turretAccessory": "79",
+    "turretAccessory": "77",
     "barrelAccessory": "107",
     "frontAccessory": "8",
     "backAccessory": "18",
@@ -3179,7 +3179,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1587585065,
-    "lastLogin": 1797786597,
+    "lastLogin": 1797821254,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3244,8 +3244,8 @@
     "surrenders": 0,
     "turretColour": {
       "type": "numeric",
-      "rawValue": "0x990000",
-      "numericValue": "0x990000",
+      "rawValue": "0x017e7e",
+      "numericValue": "0x017e7e",
       "imageValue": ""
     },
     "treadColour": {
@@ -3261,9 +3261,9 @@
       "imageValue": ""
     },
     "turretAccessory": "4",
-    "barrelAccessory": "1",
+    "barrelAccessory": "0",
     "frontAccessory": "5",
-    "backAccessory": "108",
+    "backAccessory": "73",
     "treadAccessory": "0",
     "backgroundAccessory": "0",
     "badge": "0",
@@ -3273,11 +3273,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": true,
-    "lastForumPost": 1797792703,
+    "lastForumPost": 1797821904,
     "guest": false,
     "gmLevel": null,
     "created": 1354345150,
-    "lastLogin": 1797792651,
+    "lastLogin": 1797821113,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3677,10 +3677,10 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "victories": 8112,
-    "kills": 12396,
-    "deaths": 6224,
-    "suicides": 1285,
+    "victories": 8135,
+    "kills": 12448,
+    "deaths": 6274,
+    "suicides": 1297,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3701,7 +3701,7 @@
       "numericValue": "0x019200",
       "imageValue": "107"
     },
-    "turretAccessory": "107",
+    "turretAccessory": "110",
     "barrelAccessory": "111",
     "frontAccessory": "112",
     "backAccessory": "108",
@@ -3709,7 +3709,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 302,
+    "rank": 305,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -3718,7 +3718,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1789068508,
-    "lastLogin": 1797811167,
+    "lastLogin": 1797822171,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4069,10 +4069,10 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "victories": 9266,
-    "kills": 14281,
-    "deaths": 11745,
-    "suicides": 2440,
+    "victories": 9285,
+    "kills": 14335,
+    "deaths": 11767,
+    "suicides": 2444,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4265,10 +4265,10 @@
   {
     "playerId": "10523030",
     "username": "DIMIG0D",
-    "victories": 24035,
-    "kills": 43436,
-    "deaths": 51731,
-    "suicides": 12054,
+    "victories": 24095,
+    "kills": 43524,
+    "deaths": 51816,
+    "suicides": 12073,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -6079,9 +6079,9 @@
     "playerId": "18985660",
     "username": "volodymyr77",
     "victories": 64106,
-    "kills": 41295,
-    "deaths": 51687,
-    "suicides": 15746,
+    "kills": 41296,
+    "deaths": 51691,
+    "suicides": 15747,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8871,10 +8871,10 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "victories": 6311,
-    "kills": 12561,
-    "deaths": 19558,
-    "suicides": 3725,
+    "victories": 6323,
+    "kills": 12582,
+    "deaths": 19586,
+    "suicides": 3732,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8969,10 +8969,10 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "victories": 18470,
-    "kills": 25995,
-    "deaths": 16574,
-    "suicides": 6288,
+    "victories": 18508,
+    "kills": 26033,
+    "deaths": 16588,
+    "suicides": 6294,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9010,7 +9010,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1625330278,
-    "lastLogin": 1797784556,
+    "lastLogin": 1797821738,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10047,16 +10047,16 @@
   {
     "playerId": "4201869",
     "username": "dvi9311",
-    "victories": 51308,
-    "kills": 73666,
-    "deaths": 63925,
-    "suicides": 20379,
+    "victories": 51315,
+    "kills": 73692,
+    "deaths": 63947,
+    "suicides": 20388,
     "experience": 4775,
     "surrenders": 0,
     "turretColour": {
       "type": "numeric",
-      "rawValue": "0xa2c4ff",
-      "numericValue": "0xa2c4ff",
+      "rawValue": "0x00ffff",
+      "numericValue": "0x00ffff",
       "imageValue": ""
     },
     "treadColour": {
@@ -10133,7 +10133,7 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797753177,
+    "lastForumPost": 1797819835,
     "guest": false,
     "gmLevel": null,
     "created": 1790519714,
@@ -10684,10 +10684,10 @@
   {
     "playerId": "12745227",
     "username": "Sr",
-    "victories": 12974,
-    "kills": 31405,
-    "deaths": 39053,
-    "suicides": 9412,
+    "victories": 12975,
+    "kills": 31426,
+    "deaths": 39109,
+    "suicides": 9420,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10725,7 +10725,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1622205130,
-    "lastLogin": 1795839590,
+    "lastLogin": 1797820541,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11019,7 +11019,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781623317,
-    "lastLogin": 1797770743,
+    "lastLogin": 1797821470,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11068,7 +11068,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1753101292,
-    "lastLogin": 1797757768,
+    "lastLogin": 1797821289,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11117,7 +11117,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1789483037,
-    "lastLogin": 1797757751,
+    "lastLogin": 1797821251,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11166,7 +11166,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794452102,
-    "lastLogin": 1797766887,
+    "lastLogin": 1797821160,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11215,7 +11215,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781271885,
-    "lastLogin": 1797747950,
+    "lastLogin": 1797821127,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11264,7 +11264,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1795082256,
-    "lastLogin": 1797757859,
+    "lastLogin": 1797821375,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11313,7 +11313,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794912334,
-    "lastLogin": 1797757839,
+    "lastLogin": 1797821359,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11460,7 +11460,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1791293979,
-    "lastLogin": 1797757813,
+    "lastLogin": 1797821330,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11509,7 +11509,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1795759414,
-    "lastLogin": 1797757922,
+    "lastLogin": 1797821406,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11901,7 +11901,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1791643824,
-    "lastLogin": 1797763766,
+    "lastLogin": 1797821417,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12048,7 +12048,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1791725006,
-    "lastLogin": 1797757824,
+    "lastLogin": 1797821341,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12685,7 +12685,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1797418274,
-    "lastLogin": 1797757957,
+    "lastLogin": 1797821438,
     "banned": false,
     "usernameApproved": true,
     "country": null
