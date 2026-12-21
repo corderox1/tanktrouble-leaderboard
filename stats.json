@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35546548,
-    "kills": 44732988,
-    "deaths": 42293649,
-    "suicides": 9485591,
+    "victories": 35546627,
+    "kills": 44733145,
+    "deaths": 42293874,
+    "suicides": 9485623,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 24,
+    "rank": 30,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 142519,
-    "kills": 197285,
-    "deaths": 194514,
-    "suicides": 49628,
+    "victories": 142551,
+    "kills": 197321,
+    "deaths": 194536,
+    "suicides": 49632,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -190,7 +190,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1636936786,
-    "lastLogin": 1797733382,
+    "lastLogin": 1797836807,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6960,10 +6960,10 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "victories": 6906,
-    "kills": 15464,
-    "deaths": 12361,
-    "suicides": 3626,
+    "victories": 6910,
+    "kills": 15493,
+    "deaths": 12380,
+    "suicides": 3633,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -7001,7 +7001,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1788279741,
-    "lastLogin": 1797786338,
+    "lastLogin": 1797837535,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11019,7 +11019,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781623317,
-    "lastLogin": 1797821470,
+    "lastLogin": 1797836937,
     "banned": false,
     "usernameApproved": true,
     "country": null

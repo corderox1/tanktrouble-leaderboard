@@ -2,14 +2,26 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 192,
-    "lastKill": "2026-12-21 01:09:20"
+    "kills": 349,
+    "lastKill": "2026-12-21 02:08:20"
   },
   {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 49,
     "lastKill": "2026-12-21 01:09:20"
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 36,
+    "lastKill": "2026-12-21 02:08:20"
+  },
+  {
+    "playerId": "22694251",
+    "username": "CHITO",
+    "kills": 29,
+    "lastKill": "2026-12-21 02:08:20"
   },
   {
     "playerId": "9066291",
@@ -44,12 +56,6 @@
   {
     "playerId": "1145079",
     "username": "purup",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
     "kills": 0,
     "lastKill": null
   },
@@ -872,12 +878,6 @@
   {
     "playerId": "20101050",
     "username": "Brainrot",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22694251",
-    "username": "CHITO",
     "kills": 0,
     "lastKill": null
   },
