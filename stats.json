@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35549388,
-    "kills": 44736706,
-    "deaths": 42298368,
-    "suicides": 9486477,
+    "victories": 35549516,
+    "kills": 44736946,
+    "deaths": 42298721,
+    "suicides": 9486535,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 10,
+    "rank": 15,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -1219,7 +1219,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1586688568,
-    "lastLogin": 1797621319,
+    "lastLogin": 1797881351,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1766,10 +1766,10 @@
   {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
-    "victories": 40910,
-    "kills": 76904,
-    "deaths": 62660,
-    "suicides": 14117,
+    "victories": 40922,
+    "kills": 76942,
+    "deaths": 62678,
+    "suicides": 14125,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 27014,
-    "kills": 39982,
-    "deaths": 32071,
-    "suicides": 8271,
+    "victories": 27068,
+    "kills": 40045,
+    "deaths": 32190,
+    "suicides": 8295,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3179,7 +3179,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1587585065,
-    "lastLogin": 1797875869,
+    "lastLogin": 1797880113,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3187,10 +3187,10 @@
   {
     "playerId": "21098942",
     "username": "MoodyBlastGargoyle",
-    "victories": 2477,
-    "kills": 3815,
-    "deaths": 4292,
-    "suicides": 1163,
+    "victories": 2480,
+    "kills": 3819,
+    "deaths": 4303,
+    "suicides": 1164,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3220,7 +3220,7 @@
     "badge": "0",
     "premium": false,
     "rank": 242,
-    "xp": 174900,
+    "xp": 175090,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -3228,7 +3228,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1756999677,
-    "lastLogin": 1797877561,
+    "lastLogin": 1797879319,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8185,8 +8185,8 @@
   {
     "playerId": "8779272",
     "username": "Reverend",
-    "victories": 19347,
-    "kills": 36516,
+    "victories": 19350,
+    "kills": 36519,
     "deaths": 40701,
     "suicides": 12098,
     "experience": 0,
@@ -8226,7 +8226,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1589476617,
-    "lastLogin": 1797793415,
+    "lastLogin": 1797882237,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8381,10 +8381,10 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "victories": 7362,
-    "kills": 13366,
-    "deaths": 10037,
-    "suicides": 2971,
+    "victories": 7364,
+    "kills": 13375,
+    "deaths": 10043,
+    "suicides": 2973,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12342,7 +12342,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1585201834,
-    "lastLogin": 1797848802,
+    "lastLogin": 1797882163,
     "banned": false,
     "usernameApproved": true,
     "country": null
