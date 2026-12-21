@@ -2,32 +2,38 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1057,
-    "lastKill": "2026-12-21 04:58:44"
+    "kills": 1389,
+    "lastKill": "2026-12-21 05:54:08"
   },
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 186,
-    "lastKill": "2026-12-21 04:58:44"
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
-    "kills": 81,
-    "lastKill": "2026-12-21 04:58:44"
+    "kills": 244,
+    "lastKill": "2026-12-21 05:54:08"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 80,
-    "lastKill": "2026-12-21 04:58:44"
+    "kills": 147,
+    "lastKill": "2026-12-21 05:54:08"
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 130,
+    "lastKill": "2026-12-21 05:54:08"
   },
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 59,
-    "lastKill": "2026-12-21 04:58:44"
+    "kills": 112,
+    "lastKill": "2026-12-21 05:54:08"
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 56,
+    "lastKill": "2026-12-21 05:54:08"
   },
   {
     "playerId": "793356",
@@ -42,16 +48,22 @@
     "lastKill": "2026-12-21 04:58:44"
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 40,
+    "lastKill": "2026-12-21 05:54:08"
+  },
+  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 36,
     "lastKill": "2026-12-21 02:08:20"
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 31,
-    "lastKill": "2026-12-21 04:58:44"
+    "playerId": "22479485",
+    "username": "-_purup_-",
+    "kills": 33,
+    "lastKill": "2026-12-21 05:54:08"
   },
   {
     "playerId": "9066291",
@@ -78,6 +90,12 @@
     "lastKill": "2026-12-21 03:59:27"
   },
   {
+    "playerId": "3447584",
+    "username": "Will-Men",
+    "kills": 4,
+    "lastKill": "2026-12-21 05:54:08"
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 3,
@@ -94,12 +112,6 @@
     "username": "L_Shy_P",
     "kills": 2,
     "lastKill": "2026-12-21 04:58:44"
-  },
-  {
-    "playerId": "3447584",
-    "username": "Will-Men",
-    "kills": 2,
-    "lastKill": "2026-12-21 03:04:03"
   },
   {
     "playerId": "22710399",
@@ -362,12 +374,6 @@
   {
     "playerId": "3990108",
     "username": "Mandilindors",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22479485",
-    "username": "-_purup_-",
     "kills": 0,
     "lastKill": null
   },
@@ -860,12 +866,6 @@
   {
     "playerId": "1873422",
     "username": "Kerosene",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22105718",
-    "username": "Escape",
     "kills": 0,
     "lastKill": null
   },
