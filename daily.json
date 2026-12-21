@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4169,
-    "lastKill": "2026-12-20 18:19:20"
+    "kills": 4384,
+    "lastKill": "2026-12-20 19:23:39"
   },
   {
     "playerId": "22902607",
@@ -22,6 +22,12 @@
     "username": "Escape",
     "kills": 271,
     "lastKill": "2026-12-20 15:25:10"
+  },
+  {
+    "playerId": "22716354",
+    "username": "Alrighty_",
+    "kills": 267,
+    "lastKill": "2026-12-20 19:23:39"
   },
   {
     "playerId": "22694251",
@@ -52,12 +58,6 @@
     "username": "boogiemaster22",
     "kills": 203,
     "lastKill": "2026-12-20 17:22:38"
-  },
-  {
-    "playerId": "22716354",
-    "username": "Alrighty_",
-    "kills": 198,
-    "lastKill": "2026-12-20 18:19:20"
   },
   {
     "playerId": "19726920",
@@ -122,8 +122,8 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 90,
-    "lastKill": "2026-12-20 15:25:10"
+    "kills": 96,
+    "lastKill": "2026-12-20 19:23:39"
   },
   {
     "playerId": "2574833",
@@ -156,6 +156,12 @@
     "lastKill": "2026-12-20 16:23:30"
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 55,
+    "lastKill": "2026-12-20 19:23:39"
+  },
+  {
     "playerId": "878689",
     "username": "Gentleman",
     "kills": 52,
@@ -172,12 +178,6 @@
     "username": "interpreneur",
     "kills": 50,
     "lastKill": "2026-12-20 15:25:10"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 50,
-    "lastKill": "2026-12-20 18:19:20"
   },
   {
     "playerId": "12222122",
@@ -270,6 +270,12 @@
     "lastKill": "2026-12-20 08:39:21"
   },
   {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 2,
+    "lastKill": "2026-12-20 19:23:39"
+  },
+  {
     "playerId": "3447584",
     "username": "Will-Men",
     "kills": 1,
@@ -356,12 +362,6 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
     "kills": 0,
     "lastKill": null
   },
