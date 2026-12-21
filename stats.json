@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35546627,
-    "kills": 44733145,
-    "deaths": 42293874,
-    "suicides": 9485623,
+    "victories": 35546817,
+    "kills": 44733361,
+    "deaths": 42294171,
+    "suicides": 9485673,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 30,
+    "rank": 13,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1797812867,
+    "lastLogin": 1797843626,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6960,10 +6960,10 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "victories": 6910,
-    "kills": 15493,
-    "deaths": 12380,
-    "suicides": 3633,
+    "victories": 6922,
+    "kills": 15498,
+    "deaths": 12402,
+    "suicides": 3638,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -7001,7 +7001,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1788279741,
-    "lastLogin": 1797837535,
+    "lastLogin": 1797843382,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -7736,7 +7736,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1580928572,
-    "lastLogin": 1797765848,
+    "lastLogin": 1797840984,
     "banned": false,
     "usernameApproved": true,
     "country": "RU"
@@ -9459,10 +9459,10 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "victories": 10892,
-    "kills": 21810,
-    "deaths": 19933,
-    "suicides": 6112,
+    "victories": 10901,
+    "kills": 21830,
+    "deaths": 19950,
+    "suicides": 6118,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10881,9 +10881,9 @@
     "playerId": "9066291",
     "username": "The_Mayank",
     "victories": 21072,
-    "kills": 45383,
-    "deaths": 41574,
-    "suicides": 12091,
+    "kills": 45384,
+    "deaths": 41576,
+    "suicides": 12093,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10929,10 +10929,10 @@
   {
     "playerId": "3447584",
     "username": "Will-Men",
-    "victories": 19561,
-    "kills": 22620,
-    "deaths": 18124,
-    "suicides": 4322,
+    "victories": 19565,
+    "kills": 22622,
+    "deaths": 18127,
+    "suicides": 4323,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10970,7 +10970,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1523403335,
-    "lastLogin": 1797767580,
+    "lastLogin": 1797842639,
     "banned": false,
     "usernameApproved": true,
     "country": "US"

@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 349,
-    "lastKill": "2026-12-21 02:08:20"
+    "kills": 565,
+    "lastKill": "2026-12-21 03:04:03"
   },
   {
     "playerId": "793356",
@@ -20,14 +20,20 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 29,
-    "lastKill": "2026-12-21 02:08:20"
+    "kills": 34,
+    "lastKill": "2026-12-21 03:04:03"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 20,
+    "lastKill": "2026-12-21 03:04:03"
   },
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 14,
-    "lastKill": "2026-12-21 01:09:20"
+    "kills": 15,
+    "lastKill": "2026-12-21 03:04:03"
   },
   {
     "playerId": "22066578",
@@ -46,6 +52,12 @@
     "username": "Jaw",
     "kills": 3,
     "lastKill": "2026-12-21 01:09:20"
+  },
+  {
+    "playerId": "3447584",
+    "username": "Will-Men",
+    "kills": 2,
+    "lastKill": "2026-12-21 03:04:03"
   },
   {
     "playerId": "22710399",
@@ -1182,12 +1194,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0,
@@ -1346,12 +1352,6 @@
   {
     "playerId": "21890228",
     "username": "tsk",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3447584",
-    "username": "Will-Men",
     "kills": 0,
     "lastKill": null
   },
