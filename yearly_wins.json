@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 420240
+    "kills": 420385
   },
   {
     "playerId": "13173087",
@@ -22,7 +22,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 11489
+    "kills": 11535
   },
   {
     "playerId": "14892840",
@@ -47,7 +47,7 @@
   {
     "playerId": "17629928",
     "username": "Atomic",
-    "kills": 6603
+    "kills": 6604
   },
   {
     "playerId": "22472796",
@@ -157,7 +157,7 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "kills": 2693
+    "kills": 2700
   },
   {
     "playerId": "3660774",
@@ -165,24 +165,24 @@
     "kills": 2479
   },
   {
+    "playerId": "12107881",
+    "username": "Jaw",
+    "kills": 2441
+  },
+  {
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 2416
+  },
+  {
     "playerId": "706234",
     "username": "yxngdebz",
     "kills": 2396
   },
   {
-    "playerId": "8408190",
-    "username": "Invader",
-    "kills": 2394
-  },
-  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 2388
-  },
-  {
-    "playerId": "12107881",
-    "username": "Jaw",
-    "kills": 2379
   },
   {
     "playerId": "11769746",
@@ -217,7 +217,7 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 1875
+    "kills": 1880
   },
   {
     "playerId": "1051525",
@@ -542,16 +542,16 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 347
-  },
-  {
-    "playerId": "21462355",
-    "username": "PrehistoricPyroGhost",
-    "kills": 339
+    "kills": 348
   },
   {
     "playerId": "793356",
     "username": "Antiserum",
+    "kills": 345
+  },
+  {
+    "playerId": "21462355",
+    "username": "PrehistoricPyroGhost",
     "kills": 339
   },
   {
@@ -745,6 +745,11 @@
     "kills": 83
   },
   {
+    "playerId": "12745227",
+    "username": "Sr",
+    "kills": 82
+  },
+  {
     "playerId": "13825931",
     "username": "Tigers786",
     "kills": 81
@@ -753,11 +758,6 @@
     "playerId": "10132007",
     "username": "scientistt",
     "kills": 78
-  },
-  {
-    "playerId": "12745227",
-    "username": "Sr",
-    "kills": 76
   },
   {
     "playerId": "21967085",
@@ -795,6 +795,11 @@
     "kills": 66
   },
   {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 65
+  },
+  {
     "playerId": "20621274",
     "username": "ttw",
     "kills": 63
@@ -803,11 +808,6 @@
     "playerId": "3617624",
     "username": "Envy",
     "kills": 62
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 61
   },
   {
     "playerId": "22727575",
@@ -920,6 +920,11 @@
     "kills": 11
   },
   {
+    "playerId": "6522800",
+    "username": "Bowtie",
+    "kills": 11
+  },
+  {
     "playerId": "14891464",
     "username": "onion",
     "kills": 10
@@ -937,11 +942,6 @@
   {
     "playerId": "29695",
     "username": "77777",
-    "kills": 7
-  },
-  {
-    "playerId": "6522800",
-    "username": "Bowtie",
     "kills": 7
   },
   {
