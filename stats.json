@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35555256,
-    "kills": 44744224,
-    "deaths": 42307696,
-    "suicides": 9488269,
+    "victories": 35555431,
+    "kills": 44744419,
+    "deaths": 42307862,
+    "suicides": 9488304,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 21,
+    "rank": 22,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -1317,7 +1317,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1769308219,
-    "lastLogin": 1797957275,
+    "lastLogin": 1797978304,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1913,10 +1913,10 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "victories": 31516,
-    "kills": 31985,
-    "deaths": 51158,
-    "suicides": 15230,
+    "victories": 31529,
+    "kills": 31995,
+    "deaths": 51195,
+    "suicides": 15239,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1954,7 +1954,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1619054415,
-    "lastLogin": 1797962477,
+    "lastLogin": 1797979742,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -2550,10 +2550,10 @@
   {
     "playerId": "3147484",
     "username": "Lichen",
-    "victories": 24640,
-    "kills": 40546,
-    "deaths": 62500,
-    "suicides": 21716,
+    "victories": 24642,
+    "kills": 40548,
+    "deaths": 62505,
+    "suicides": 21717,
     "experience": 2606,
     "surrenders": 0,
     "turretColour": {
@@ -2591,7 +2591,7 @@
     "guest": false,
     "gmLevel": 5,
     "created": 1519511283,
-    "lastLogin": 1797975885,
+    "lastLogin": 1797978883,
     "banned": false,
     "usernameApproved": true,
     "country": "GB"
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 63244,
-    "kills": 108103,
-    "deaths": 110044,
-    "suicides": 28864,
+    "victories": 63257,
+    "kills": 108139,
+    "deaths": 110064,
+    "suicides": 28873,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4061,7 +4061,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1538257271,
-    "lastLogin": 1797969240,
+    "lastLogin": 1797979280,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -7246,7 +7246,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1585930969,
-    "lastLogin": 1796092928,
+    "lastLogin": 1797979723,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8971,8 +8971,8 @@
     "username": "kai-cj7",
     "victories": 19089,
     "kills": 26630,
-    "deaths": 16905,
-    "suicides": 6421,
+    "deaths": 16906,
+    "suicides": 6422,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10488,10 +10488,10 @@
   {
     "playerId": "2885724",
     "username": "Tankyy",
-    "victories": 61722,
-    "kills": 88910,
-    "deaths": 69011,
-    "suicides": 24788,
+    "victories": 61788,
+    "kills": 89017,
+    "deaths": 69104,
+    "suicides": 24821,
     "experience": 71485,
     "surrenders": 0,
     "turretColour": {
@@ -10529,7 +10529,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1511583932,
-    "lastLogin": 1797977139,
+    "lastLogin": 1797980205,
     "banned": false,
     "usernameApproved": true,
     "country": "MX"
@@ -10970,7 +10970,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1523403335,
-    "lastLogin": 1797842639,
+    "lastLogin": 1797979554,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -11754,7 +11754,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1603125914,
-    "lastLogin": 1797523102,
+    "lastLogin": 1797980219,
     "banned": false,
     "usernameApproved": true,
     "country": null
