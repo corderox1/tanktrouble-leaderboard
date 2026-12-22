@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5663
+    "kills": 6017
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 693
+    "kills": 704
   },
   {
     "playerId": "22902607",
@@ -15,14 +15,14 @@
     "kills": 408
   },
   {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 310
+  },
+  {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 298
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
-    "kills": 268
   },
   {
     "playerId": "13173087",
@@ -37,7 +37,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 146
+    "kills": 179
   },
   {
     "playerId": "21508277",
@@ -47,7 +47,7 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
-    "kills": 105
+    "kills": 112
   },
   {
     "playerId": "20297710",
@@ -85,6 +85,11 @@
     "kills": 66
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 61
+  },
+  {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 60
@@ -93,6 +98,11 @@
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 48
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 47
   },
   {
     "playerId": "20270104",
@@ -150,19 +160,9 @@
     "kills": 31
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 31
-  },
-  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 30
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 25
   },
   {
     "playerId": "4201869",
@@ -260,6 +260,11 @@
     "kills": 4
   },
   {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 3
+  },
+  {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 3
@@ -268,11 +273,6 @@
     "playerId": "8779272",
     "username": "Reverend",
     "kills": 3
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 2
   },
   {
     "playerId": "10794529",
