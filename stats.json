@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35551455,
-    "kills": 44739209,
-    "deaths": 42301736,
-    "suicides": 9487099,
+    "victories": 35551616,
+    "kills": 44739365,
+    "deaths": 42301900,
+    "suicides": 9487132,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3483,8 +3483,8 @@
     "username": "Invincible",
     "victories": 19355,
     "kills": 35062,
-    "deaths": 56006,
-    "suicides": 14674,
+    "deaths": 56012,
+    "suicides": 14675,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1797908361,
+    "lastLogin": 1797918050,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8381,7 +8381,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "victories": 7379,
+    "victories": 7408,
     "kills": 13375,
     "deaths": 10043,
     "suicides": 2973,
@@ -8418,11 +8418,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797917831,
+    "lastForumPost": 1797918790,
     "guest": false,
     "gmLevel": null,
     "created": 1785003941,
-    "lastLogin": 1797916500,
+    "lastLogin": 1797919065,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9753,10 +9753,10 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "victories": 2918,
-    "kills": 5528,
-    "deaths": 5873,
-    "suicides": 1517,
+    "victories": 2925,
+    "kills": 5537,
+    "deaths": 5882,
+    "suicides": 1520,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 21348,
-    "kills": 22607,
-    "deaths": 32692,
-    "suicides": 8498,
+    "victories": 21409,
+    "kills": 22675,
+    "deaths": 32772,
+    "suicides": 8514,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
