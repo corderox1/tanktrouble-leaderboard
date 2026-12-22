@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35554953,
-    "kills": 44743887,
-    "deaths": 42307352,
-    "suicides": 9488204,
+    "victories": 35555256,
+    "kills": 44744224,
+    "deaths": 42307696,
+    "suicides": 9488269,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 44,
+    "rank": 21,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -1415,7 +1415,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1610558160,
-    "lastLogin": 1797973199,
+    "lastLogin": 1797976599,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -2550,10 +2550,10 @@
   {
     "playerId": "3147484",
     "username": "Lichen",
-    "victories": 24635,
-    "kills": 40540,
-    "deaths": 62498,
-    "suicides": 21715,
+    "victories": 24640,
+    "kills": 40546,
+    "deaths": 62500,
+    "suicides": 21716,
     "experience": 2606,
     "surrenders": 0,
     "turretColour": {
@@ -2591,7 +2591,7 @@
     "guest": false,
     "gmLevel": 5,
     "created": 1519511283,
-    "lastLogin": 1797972205,
+    "lastLogin": 1797975885,
     "banned": false,
     "usernameApproved": true,
     "country": "GB"
@@ -3028,7 +3028,7 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1797629517,
+    "lastForumPost": 1797973858,
     "guest": false,
     "gmLevel": null,
     "created": 1765636468,
@@ -8030,7 +8030,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1758805968,
-    "lastLogin": 1797878478,
+    "lastLogin": 1797976464,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8871,10 +8871,10 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "victories": 6354,
-    "kills": 12633,
-    "deaths": 19710,
-    "suicides": 3786,
+    "victories": 6356,
+    "kills": 12637,
+    "deaths": 19717,
+    "suicides": 3788,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10529,7 +10529,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1511583932,
-    "lastLogin": 1797962412,
+    "lastLogin": 1797977139,
     "banned": false,
     "usernameApproved": true,
     "country": "MX"
