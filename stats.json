@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35551616,
-    "kills": 44739365,
-    "deaths": 42301900,
-    "suicides": 9487132,
+    "victories": 35551685,
+    "kills": 44739451,
+    "deaths": 42302017,
+    "suicides": 9487158,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -778,7 +778,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1739056728,
-    "lastLogin": 1797903426,
+    "lastLogin": 1797924480,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1415,7 +1415,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1610558160,
-    "lastLogin": 1797891576,
+    "lastLogin": 1797921584,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -2444,7 +2444,7 @@
     "guest": false,
     "gmLevel": 2,
     "created": 1530892307,
-    "lastLogin": 1797862506,
+    "lastLogin": 1797923292,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 27308,
-    "kills": 40378,
-    "deaths": 32338,
-    "suicides": 8335,
+    "victories": 27337,
+    "kills": 40418,
+    "deaths": 32369,
+    "suicides": 8340,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3179,7 +3179,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1587585065,
-    "lastLogin": 1797911638,
+    "lastLogin": 1797923020,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8187,7 +8187,7 @@
     "username": "Reverend",
     "victories": 19350,
     "kills": 36523,
-    "deaths": 40724,
+    "deaths": 40725,
     "suicides": 12108,
     "experience": 0,
     "surrenders": 0,
@@ -8226,7 +8226,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1589476617,
-    "lastLogin": 1797911652,
+    "lastLogin": 1797924583,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10529,7 +10529,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1511583932,
-    "lastLogin": 1797906945,
+    "lastLogin": 1797921911,
     "banned": false,
     "usernameApproved": true,
     "country": "MX"
