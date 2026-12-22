@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1716
+    "kills": 1967
   },
   {
     "playerId": "8590474",
@@ -10,14 +10,14 @@
     "kills": 361
   },
   {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 119
+  },
+  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 102
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 93
   },
   {
     "playerId": "8343413",
@@ -35,13 +35,18 @@
     "kills": 75
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 56
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 51
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
+    "playerId": "20111777",
+    "username": "Trizz",
     "kills": 44
   },
   {
@@ -57,6 +62,11 @@
   {
     "playerId": "22694251",
     "username": "CHITO",
+    "kills": 36
+  },
+  {
+    "playerId": "20270104",
+    "username": "3w0n",
     "kills": 33
   },
   {
@@ -65,9 +75,14 @@
     "kills": 33
   },
   {
-    "playerId": "20111777",
-    "username": "Trizz",
-    "kills": 27
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 32
+  },
+  {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 19
   },
   {
     "playerId": "19726920",
@@ -77,12 +92,17 @@
   {
     "playerId": "20297710",
     "username": "KD419",
-    "kills": 11
+    "kills": 14
   },
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 10
+  },
+  {
+    "playerId": "21103294",
+    "username": "FATAI169",
+    "kills": 9
   },
   {
     "playerId": "18625144",
@@ -95,14 +115,14 @@
     "kills": 8
   },
   {
-    "playerId": "20270104",
-    "username": "3w0n",
+    "playerId": "4201869",
+    "username": "dvi9311",
     "kills": 7
   },
   {
-    "playerId": "21103294",
-    "username": "FATAI169",
-    "kills": 6
+    "playerId": "21890228",
+    "username": "tsk",
+    "kills": 4
   },
   {
     "playerId": "20269995",
@@ -112,6 +132,11 @@
   {
     "playerId": "19425584",
     "username": "_Eddie_",
+    "kills": 1
+  },
+  {
+    "playerId": "15878197",
+    "username": "kamarov",
     "kills": 1
   },
   {
@@ -440,11 +465,6 @@
     "kills": 0
   },
   {
-    "playerId": "15878197",
-    "username": "kamarov",
-    "kills": 0
-  },
-  {
     "playerId": "21700920",
     "username": "seyi-vibez-jr",
     "kills": 0
@@ -472,11 +492,6 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 0
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
     "kills": 0
   },
   {
@@ -647,11 +662,6 @@
   {
     "playerId": "17794648",
     "username": "Quser",
-    "kills": 0
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
     "kills": 0
   },
   {
@@ -1045,11 +1055,6 @@
     "kills": 0
   },
   {
-    "playerId": "4201869",
-    "username": "dvi9311",
-    "kills": 0
-  },
-  {
     "playerId": "22845692",
     "username": "vincible",
     "kills": 0
@@ -1117,11 +1122,6 @@
   {
     "playerId": "21317975",
     "username": "NovaCore",
-    "kills": 0
-  },
-  {
-    "playerId": "21890228",
-    "username": "tsk",
     "kills": 0
   },
   {
