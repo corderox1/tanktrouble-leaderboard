@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 9745
+    "kills": 9895
   },
   {
     "playerId": "8590474",
@@ -17,7 +17,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 586
+    "kills": 587
   },
   {
     "playerId": "8343413",
@@ -65,6 +65,16 @@
     "kills": 150
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 145
+  },
+  {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 141
+  },
+  {
     "playerId": "22716354",
     "username": "Alrighty_",
     "kills": 141
@@ -83,11 +93,6 @@
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 111
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 110
   },
   {
     "playerId": "2885724",
@@ -135,11 +140,6 @@
     "kills": 76
   },
   {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 74
-  },
-  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 69
@@ -165,13 +165,13 @@
     "kills": 62
   },
   {
-    "playerId": "21940268",
-    "username": "nownow",
-    "kills": 59
-  },
-  {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
+    "kills": 62
+  },
+  {
+    "playerId": "21940268",
+    "username": "nownow",
     "kills": 59
   },
   {
@@ -290,6 +290,11 @@
     "kills": 7
   },
   {
+    "playerId": "23018256",
+    "username": "Zixiy",
+    "kills": 6
+  },
+  {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 5
@@ -307,11 +312,6 @@
   {
     "playerId": "21890228",
     "username": "tsk",
-    "kills": 4
-  },
-  {
-    "playerId": "23018256",
-    "username": "Zixiy",
     "kills": 4
   },
   {
