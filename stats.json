@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35557127,
-    "kills": 44746335,
-    "deaths": 42310207,
-    "suicides": 9488753,
+    "victories": 35557248,
+    "kills": 44746536,
+    "deaths": 42310465,
+    "suicides": 9488807,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 29,
+    "rank": 32,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -2354,10 +2354,10 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "victories": 143687,
-    "kills": 301975,
-    "deaths": 207581,
-    "suicides": 52339,
+    "victories": 143691,
+    "kills": 301984,
+    "deaths": 207589,
+    "suicides": 52342,
     "experience": 165259,
     "surrenders": 0,
     "turretColour": {
@@ -2395,7 +2395,7 @@
     "guest": false,
     "gmLevel": 6,
     "created": 1433585271,
-    "lastLogin": 1797941501,
+    "lastLogin": 1798011804,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3138,10 +3138,10 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "victories": 27669,
-    "kills": 40817,
-    "deaths": 32547,
-    "suicides": 8385,
+    "victories": 27678,
+    "kills": 40825,
+    "deaths": 32552,
+    "suicides": 8386,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3179,7 +3179,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1587585065,
-    "lastLogin": 1797932815,
+    "lastLogin": 1798014622,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -7548,9 +7548,9 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "victories": 11211,
-    "kills": 18765,
-    "deaths": 21142,
+    "victories": 11215,
+    "kills": 18767,
+    "deaths": 21144,
     "suicides": 4881,
     "experience": 0,
     "surrenders": 0,
@@ -8226,7 +8226,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1589476617,
-    "lastLogin": 1797924583,
+    "lastLogin": 1798014640,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8912,7 +8912,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1769621620,
-    "lastLogin": 1798006213,
+    "lastLogin": 1798013596,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 21692,
-    "kills": 23225,
-    "deaths": 33654,
-    "suicides": 8688,
+    "victories": 21714,
+    "kills": 23256,
+    "deaths": 33701,
+    "suicides": 8698,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
