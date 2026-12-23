@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 9996
+    "kills": 10525
   },
   {
     "playerId": "8590474",
@@ -12,7 +12,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 619
+    "kills": 626
   },
   {
     "playerId": "13173087",
@@ -40,6 +40,11 @@
     "kills": 329
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 205
+  },
+  {
     "playerId": "20375730",
     "username": "Dangel",
     "kills": 194
@@ -53,11 +58,6 @@
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 175
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 166
   },
   {
     "playerId": "10794529",
@@ -100,14 +100,14 @@
     "kills": 109
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 108
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 102
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 97
   },
   {
     "playerId": "20666777",
@@ -180,6 +180,11 @@
     "kills": 57
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 55
+  },
+  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 48
@@ -187,7 +192,7 @@
   {
     "playerId": "23018256",
     "username": "Zixiy",
-    "kills": 45
+    "kills": 46
   },
   {
     "playerId": "19425584",
@@ -197,11 +202,6 @@
   {
     "playerId": "20011985",
     "username": "BroUrDed",
-    "kills": 42
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
     "kills": 42
   },
   {
@@ -295,6 +295,11 @@
     "kills": 7
   },
   {
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 7
+  },
+  {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 5
@@ -357,11 +362,6 @@
   {
     "playerId": "22801100",
     "username": "NotInvincible",
-    "kills": 1
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
     "kills": 1
   },
   {
