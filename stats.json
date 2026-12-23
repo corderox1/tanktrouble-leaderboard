@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35560052,
-    "kills": 44750017,
-    "deaths": 42314804,
-    "suicides": 9489634,
+    "victories": 35560194,
+    "kills": 44750177,
+    "deaths": 42314974,
+    "suicides": 9489671,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 10,
+    "rank": 18,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 143048,
-    "kills": 197999,
-    "deaths": 194928,
-    "suicides": 49718,
+    "victories": 143062,
+    "kills": 198040,
+    "deaths": 194969,
+    "suicides": 49727,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2354,10 +2354,10 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "victories": 143712,
-    "kills": 302054,
-    "deaths": 207673,
-    "suicides": 52354,
+    "victories": 143740,
+    "kills": 302106,
+    "deaths": 207719,
+    "suicides": 52364,
     "experience": 165259,
     "surrenders": 0,
     "turretColour": {
@@ -2738,7 +2738,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1728937767,
-    "lastLogin": 1797810417,
+    "lastLogin": 1798066049,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3032,7 +3032,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765636468,
-    "lastLogin": 1798029498,
+    "lastLogin": 1798063990,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3481,10 +3481,10 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "victories": 19486,
+    "victories": 19504,
     "kills": 35288,
-    "deaths": 56491,
-    "suicides": 14743,
+    "deaths": 56498,
+    "suicides": 14745,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1798055728,
+    "lastLogin": 1798064084,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3728,8 +3728,8 @@
     "username": "kamarov",
     "victories": 93394,
     "kills": 100681,
-    "deaths": 82239,
-    "suicides": 19680,
+    "deaths": 82256,
+    "suicides": 19683,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3767,7 +3767,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1647780818,
-    "lastLogin": 1798047672,
+    "lastLogin": 1798066003,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5392,10 +5392,10 @@
   {
     "playerId": "21528366",
     "username": "killermax",
-    "victories": 16450,
-    "kills": 23179,
-    "deaths": 28232,
-    "suicides": 6042,
+    "victories": 16464,
+    "kills": 23236,
+    "deaths": 28286,
+    "suicides": 6054,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9937,7 +9937,7 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1798061942,
+    "lastForumPost": 1798063461,
     "guest": false,
     "gmLevel": null,
     "created": 1771181198,
