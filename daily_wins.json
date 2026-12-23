@@ -2,7 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2946
+    "kills": 3143
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 324
   },
   {
     "playerId": "8343413",
@@ -20,11 +25,6 @@
     "kills": 232
   },
   {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 227
-  },
-  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 142
@@ -40,6 +40,11 @@
     "kills": 110
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 105
+  },
+  {
     "playerId": "10794529",
     "username": "interstellar",
     "kills": 92
@@ -48,11 +53,6 @@
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 91
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 90
   },
   {
     "playerId": "13173087",
@@ -80,13 +80,13 @@
     "kills": 60
   },
   {
-    "playerId": "1145079",
-    "username": "purup",
-    "kills": 47
-  },
-  {
     "playerId": "1185396",
     "username": "rhak",
+    "kills": 50
+  },
+  {
+    "playerId": "1145079",
+    "username": "purup",
     "kills": 47
   },
   {
@@ -122,7 +122,7 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 33
+    "kills": 40
   },
   {
     "playerId": "13773720",
@@ -155,14 +155,14 @@
     "kills": 8
   },
   {
+    "playerId": "20843843",
+    "username": "Dark-Reaper99",
+    "kills": 7
+  },
+  {
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 6
-  },
-  {
-    "playerId": "20843843",
-    "username": "Dark-Reaper99",
-    "kills": 5
   },
   {
     "playerId": "7559374",
@@ -182,6 +182,11 @@
   {
     "playerId": "10132007",
     "username": "scientistt",
+    "kills": 1
+  },
+  {
+    "playerId": "21528366",
+    "username": "killermax",
     "kills": 1
   },
   {
@@ -642,11 +647,6 @@
   {
     "playerId": "255912",
     "username": "captainahvong",
-    "kills": 0
-  },
-  {
-    "playerId": "21528366",
-    "username": "killermax",
     "kills": 0
   },
   {
