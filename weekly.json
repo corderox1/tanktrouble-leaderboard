@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 14664,
-    "lastKill": "2026-12-23 06:29:14"
+    "kills": 14923,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1398,
-    "lastKill": "2026-12-23 06:29:14"
+    "kills": 1485,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "8590474",
@@ -20,8 +20,14 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 773,
-    "lastKill": "2026-12-23 06:29:14"
+    "kills": 798,
+    "lastKill": "2026-12-23 07:28:25"
+  },
+  {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 707,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "13173087",
@@ -32,20 +38,14 @@
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
-    "kills": 636,
-    "lastKill": "2026-12-23 06:29:14"
+    "kills": 671,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 576,
     "lastKill": "2026-12-22 06:24:18"
-  },
-  {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 516,
-    "lastKill": "2026-12-23 06:29:14"
   },
   {
     "playerId": "21508277",
@@ -68,8 +68,8 @@
   {
     "playerId": "20297710",
     "username": "KD419",
-    "kills": 334,
-    "lastKill": "2026-12-23 05:28:53"
+    "kills": 335,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "22716354",
@@ -104,8 +104,8 @@
   {
     "playerId": "22479485",
     "username": "-_purup_-",
-    "kills": 267,
-    "lastKill": "2026-12-23 06:29:14"
+    "kills": 270,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "20270104",
@@ -118,6 +118,12 @@
     "username": "interstellar",
     "kills": 256,
     "lastKill": "2026-12-22 21:48:58"
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 251,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "22066578",
@@ -154,12 +160,6 @@
     "username": "FATAI169",
     "kills": 182,
     "lastKill": "2026-12-22 13:14:25"
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 178,
-    "lastKill": "2026-12-23 06:29:14"
   },
   {
     "playerId": "4381511",
@@ -454,6 +454,12 @@
     "username": "Corderos",
     "kills": 1,
     "lastKill": "2026-12-22 18:00:13"
+  },
+  {
+    "playerId": "20843843",
+    "username": "Dark-Reaper99",
+    "kills": 1,
+    "lastKill": "2026-12-23 07:28:25"
   },
   {
     "playerId": "21443824",
@@ -1322,12 +1328,6 @@
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20843843",
-    "username": "Dark-Reaper99",
     "kills": 0,
     "lastKill": null
   },
