@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3534,
-    "lastKill": "2026-12-23 14:09:20"
+    "kills": 3812,
+    "lastKill": "2026-12-23 15:05:04"
   },
   {
     "playerId": "14892840",
@@ -26,8 +26,8 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 259,
-    "lastKill": "2026-12-23 14:09:20"
+    "kills": 276,
+    "lastKill": "2026-12-23 15:05:04"
   },
   {
     "playerId": "22066578",
@@ -40,6 +40,12 @@
     "username": "Escape",
     "kills": 189,
     "lastKill": "2026-12-23 13:08:43"
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 174,
+    "lastKill": "2026-12-23 15:05:04"
   },
   {
     "playerId": "20270104",
@@ -56,8 +62,8 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 148,
-    "lastKill": "2026-12-23 05:28:53"
+    "kills": 149,
+    "lastKill": "2026-12-23 15:05:04"
   },
   {
     "playerId": "18108574",
@@ -132,12 +138,6 @@
     "lastKill": "2026-12-23 13:08:43"
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 55,
-    "lastKill": "2026-12-23 12:13:10"
-  },
-  {
     "playerId": "22716354",
     "username": "Alrighty_",
     "kills": 53,
@@ -148,6 +148,12 @@
     "username": "Master_T-54",
     "kills": 53,
     "lastKill": "2026-12-23 09:19:21"
+  },
+  {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 47,
+    "lastKill": "2026-12-23 15:05:04"
   },
   {
     "playerId": "13825931",
@@ -162,28 +168,28 @@
     "lastKill": "2026-12-23 13:08:43"
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 36,
+    "lastKill": "2026-12-23 15:05:04"
+  },
+  {
     "playerId": "20011985",
     "username": "BroUrDed",
     "kills": 25,
     "lastKill": "2026-12-23 14:09:20"
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 21,
-    "lastKill": "2026-12-23 04:32:53"
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 13,
+    "lastKill": "2026-12-23 15:05:04"
   },
   {
     "playerId": "7559374",
     "username": "Catalyst",
     "kills": 6,
     "lastKill": "2026-12-23 11:14:10"
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 6,
-    "lastKill": "2026-12-23 14:09:20"
   },
   {
     "playerId": "21940268",
@@ -602,12 +608,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0,
     "lastKill": null
   },
