@@ -2,20 +2,26 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1691,
-    "lastKill": "2026-12-23 07:28:25"
+    "kills": 1926,
+    "lastKill": "2026-12-23 08:23:48"
   },
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 414,
-    "lastKill": "2026-12-23 07:28:25"
+    "kills": 580,
+    "lastKill": "2026-12-23 08:23:48"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 386,
-    "lastKill": "2026-12-23 07:28:25"
+    "kills": 452,
+    "lastKill": "2026-12-23 08:23:48"
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 286,
+    "lastKill": "2026-12-23 08:23:48"
   },
   {
     "playerId": "8590474",
@@ -30,16 +36,22 @@
     "lastKill": "2026-12-23 07:28:25"
   },
   {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
-    "kills": 118,
-    "lastKill": "2026-12-23 07:28:25"
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 104,
+    "lastKill": "2026-12-23 08:23:48"
   },
   {
     "playerId": "1185396",
     "username": "rhak",
     "kills": 103,
     "lastKill": "2026-12-23 06:29:14"
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 103,
+    "lastKill": "2026-12-23 08:23:48"
   },
   {
     "playerId": "20666777",
@@ -54,21 +66,9 @@
     "lastKill": "2026-12-23 07:28:25"
   },
   {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 84,
-    "lastKill": "2026-12-23 07:28:25"
-  },
-  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 68,
-    "lastKill": "2026-12-23 06:29:14"
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 58,
     "lastKill": "2026-12-23 06:29:14"
   },
   {
@@ -108,6 +108,12 @@
     "lastKill": "2026-12-23 07:28:25"
   },
   {
+    "playerId": "10132007",
+    "username": "scientistt",
+    "kills": 3,
+    "lastKill": "2026-12-23 08:23:48"
+  },
+  {
     "playerId": "8779272",
     "username": "Reverend",
     "kills": 3,
@@ -134,12 +140,6 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10132007",
-    "username": "scientistt",
     "kills": 0,
     "lastKill": null
   },
