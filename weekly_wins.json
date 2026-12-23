@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 9399
+    "kills": 9596
   },
   {
     "playerId": "8590474",
@@ -45,6 +45,11 @@
     "kills": 187
   },
   {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 175
+  },
+  {
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 175
@@ -68,11 +73,6 @@
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 121
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
-    "kills": 117
   },
   {
     "playerId": "12222122",
@@ -135,6 +135,11 @@
     "kills": 76
   },
   {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 74
+  },
+  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 69
@@ -158,11 +163,6 @@
     "playerId": "19583686",
     "username": "Raxlyr",
     "kills": 62
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 60
   },
   {
     "playerId": "21940268",
@@ -307,6 +307,11 @@
   {
     "playerId": "21890228",
     "username": "tsk",
+    "kills": 4
+  },
+  {
+    "playerId": "23018256",
+    "username": "Zixiy",
     "kills": 4
   },
   {
@@ -1287,11 +1292,6 @@
   {
     "playerId": "5930113",
     "username": "kistianl3",
-    "kills": 0
-  },
-  {
-    "playerId": "23018256",
-    "username": "Zixiy",
     "kills": 0
   }
 ]
