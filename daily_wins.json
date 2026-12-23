@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3959
+    "kills": 4167
+  },
+  {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 393
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 361
-  },
-  {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 338
   },
   {
     "playerId": "21508277",
@@ -90,6 +90,11 @@
     "kills": 61
   },
   {
+    "playerId": "3147484",
+    "username": "Lichen",
+    "kills": 57
+  },
+  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 56
@@ -100,9 +105,9 @@
     "kills": 56
   },
   {
-    "playerId": "3147484",
-    "username": "Lichen",
-    "kills": 54
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 51
   },
   {
     "playerId": "9066291",
@@ -113,11 +118,6 @@
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 45
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
-    "kills": 43
   },
   {
     "playerId": "21940268",
@@ -150,6 +150,11 @@
     "kills": 35
   },
   {
+    "playerId": "6522800",
+    "username": "Bowtie",
+    "kills": 33
+  },
+  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 26
@@ -178,6 +183,11 @@
     "playerId": "19726920",
     "username": "WillyWonkaBar",
     "kills": 19
+  },
+  {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 18
   },
   {
     "playerId": "11769746",
@@ -1055,11 +1065,6 @@
     "kills": 0
   },
   {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 0
-  },
-  {
     "playerId": "22845692",
     "username": "vincible",
     "kills": 0
@@ -1237,11 +1242,6 @@
   {
     "playerId": "594011",
     "username": "herio",
-    "kills": 0
-  },
-  {
-    "playerId": "6522800",
-    "username": "Bowtie",
     "kills": 0
   },
   {

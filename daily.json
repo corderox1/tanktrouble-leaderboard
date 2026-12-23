@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5317,
-    "lastKill": "2026-12-22 18:57:52"
+    "kills": 5536,
+    "lastKill": "2026-12-22 19:53:44"
   },
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 480,
-    "lastKill": "2026-12-22 18:57:52"
+    "kills": 538,
+    "lastKill": "2026-12-22 19:53:44"
   },
   {
     "playerId": "8590474",
@@ -96,6 +96,12 @@
     "lastKill": "2026-12-22 15:09:17"
   },
   {
+    "playerId": "3147484",
+    "username": "Lichen",
+    "kills": 143,
+    "lastKill": "2026-12-22 19:53:44"
+  },
+  {
     "playerId": "2574833",
     "username": "voloding",
     "kills": 139,
@@ -106,12 +112,6 @@
     "username": "The_Mayank",
     "kills": 131,
     "lastKill": "2026-12-22 07:24:17"
-  },
-  {
-    "playerId": "3147484",
-    "username": "Lichen",
-    "kills": 127,
-    "lastKill": "2026-12-22 18:57:52"
   },
   {
     "playerId": "4381511",
@@ -162,6 +162,12 @@
     "lastKill": "2026-12-22 13:14:25"
   },
   {
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 67,
+    "lastKill": "2026-12-22 19:53:44"
+  },
+  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 60,
@@ -192,12 +198,6 @@
     "lastKill": "2026-12-22 08:22:49"
   },
   {
-    "playerId": "20375730",
-    "username": "Dangel",
-    "kills": 52,
-    "lastKill": "2026-12-22 18:57:52"
-  },
-  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 43,
@@ -206,14 +206,26 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "kills": 39,
-    "lastKill": "2026-12-22 18:57:52"
+    "kills": 42,
+    "lastKill": "2026-12-22 19:53:44"
+  },
+  {
+    "playerId": "6522800",
+    "username": "Bowtie",
+    "kills": 35,
+    "lastKill": "2026-12-22 19:53:44"
   },
   {
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 22,
     "lastKill": "2026-12-22 11:19:30"
+  },
+  {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 22,
+    "lastKill": "2026-12-22 19:53:44"
   },
   {
     "playerId": "18625144",
@@ -1272,12 +1284,6 @@
     "lastKill": null
   },
   {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22845692",
     "username": "vincible",
     "kills": 0,
@@ -1484,12 +1490,6 @@
   {
     "playerId": "594011",
     "username": "herio",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "6522800",
-    "username": "Bowtie",
     "kills": 0,
     "lastKill": null
   },
