@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2402,
-    "lastKill": "2026-12-23 10:18:50"
+    "kills": 2665,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "14892840",
@@ -14,8 +14,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 517,
-    "lastKill": "2026-12-23 10:18:50"
+    "kills": 588,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "8343413",
@@ -26,8 +26,14 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 180,
-    "lastKill": "2026-12-23 10:18:50"
+    "kills": 213,
+    "lastKill": "2026-12-23 11:14:10"
+  },
+  {
+    "playerId": "20270104",
+    "username": "3w0n",
+    "kills": 173,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "8590474",
@@ -56,8 +62,8 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 95,
-    "lastKill": "2026-12-23 06:29:14"
+    "kills": 98,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "22479485",
@@ -66,10 +72,16 @@
     "lastKill": "2026-12-23 07:28:25"
   },
   {
-    "playerId": "20270104",
-    "username": "3w0n",
-    "kills": 92,
-    "lastKill": "2026-12-23 10:18:50"
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 86,
+    "lastKill": "2026-12-23 11:14:10"
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 78,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "20269995",
@@ -78,10 +90,22 @@
     "lastKill": "2026-12-23 10:18:50"
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 77,
-    "lastKill": "2026-12-23 10:18:50"
+    "playerId": "1145079",
+    "username": "purup",
+    "kills": 56,
+    "lastKill": "2026-12-23 11:14:10"
+  },
+  {
+    "playerId": "20297710",
+    "username": "KD419",
+    "kills": 55,
+    "lastKill": "2026-12-23 11:14:10"
+  },
+  {
+    "playerId": "22716354",
+    "username": "Alrighty_",
+    "kills": 53,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "22757188",
@@ -96,12 +120,6 @@
     "lastKill": "2026-12-23 06:29:14"
   },
   {
-    "playerId": "1145079",
-    "username": "purup",
-    "kills": 36,
-    "lastKill": "2026-12-23 10:18:50"
-  },
-  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 29,
@@ -114,10 +132,16 @@
     "lastKill": "2026-12-23 04:32:53"
   },
   {
-    "playerId": "20297710",
-    "username": "KD419",
-    "kills": 15,
-    "lastKill": "2026-12-23 10:18:50"
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 10,
+    "lastKill": "2026-12-23 11:14:10"
+  },
+  {
+    "playerId": "7559374",
+    "username": "Catalyst",
+    "kills": 6,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "13773720",
@@ -126,10 +150,10 @@
     "lastKill": "2026-12-23 10:18:50"
   },
   {
-    "playerId": "22716354",
-    "username": "Alrighty_",
-    "kills": 5,
-    "lastKill": "2026-12-23 10:18:50"
+    "playerId": "18108574",
+    "username": "ffgr",
+    "kills": 4,
+    "lastKill": "2026-12-23 11:14:10"
   },
   {
     "playerId": "10132007",
@@ -164,12 +188,6 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
     "kills": 0,
     "lastKill": null
   },
@@ -732,12 +750,6 @@
     "lastKill": null
   },
   {
-    "playerId": "7559374",
-    "username": "Catalyst",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "21528366",
     "username": "killermax",
     "kills": 0,
@@ -1140,12 +1152,6 @@
     "lastKill": null
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "10689052",
     "username": "TankDestroyah52",
     "kills": 0,
@@ -1502,12 +1508,6 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "18108574",
-    "username": "ffgr",
     "kills": 0,
     "lastKill": null
   },

@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 12322
+    "kills": 12594
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 858
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 836
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 824
   },
   {
     "playerId": "8343413",
@@ -22,7 +22,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 609
+    "kills": 611
   },
   {
     "playerId": "22105718",
@@ -45,19 +45,19 @@
     "kills": 329
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 224
-  },
-  {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 205
+    "kills": 248
   },
   {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 199
+    "kills": 235
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 226
   },
   {
     "playerId": "20375730",
@@ -70,29 +70,34 @@
     "kills": 175
   },
   {
+    "playerId": "20297710",
+    "username": "KD419",
+    "kills": 172
+  },
+  {
     "playerId": "10794529",
     "username": "interstellar",
     "kills": 163
   },
   {
-    "playerId": "20297710",
-    "username": "KD419",
-    "kills": 154
+    "playerId": "22716354",
+    "username": "Alrighty_",
+    "kills": 163
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 147
-  },
-  {
-    "playerId": "22716354",
-    "username": "Alrighty_",
-    "kills": 143
+    "kills": 148
   },
   {
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 141
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 135
   },
   {
     "playerId": "20269995",
@@ -103,11 +108,6 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 129
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 126
   },
   {
     "playerId": "22479485",
@@ -155,14 +155,14 @@
     "kills": 80
   },
   {
+    "playerId": "1145079",
+    "username": "purup",
+    "kills": 78
+  },
+  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 72
-  },
-  {
-    "playerId": "1145079",
-    "username": "purup",
-    "kills": 69
   },
   {
     "playerId": "20111777",
@@ -328,6 +328,11 @@
     "playerId": "21890228",
     "username": "tsk",
     "kills": 4
+  },
+  {
+    "playerId": "7559374",
+    "username": "Catalyst",
+    "kills": 3
   },
   {
     "playerId": "21178768",
@@ -737,11 +742,6 @@
   {
     "playerId": "255912",
     "username": "captainahvong",
-    "kills": 0
-  },
-  {
-    "playerId": "7559374",
-    "username": "Catalyst",
     "kills": 0
   },
   {
