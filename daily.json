@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2278,
-    "lastKill": "2026-12-24 10:29:11"
+    "kills": 2637,
+    "lastKill": "2026-12-24 11:29:17"
   },
   {
     "playerId": "14892840",
@@ -14,8 +14,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 402,
-    "lastKill": "2026-12-24 10:29:11"
+    "kills": 426,
+    "lastKill": "2026-12-24 11:29:17"
   },
   {
     "playerId": "20297710",
@@ -44,8 +44,14 @@
   {
     "playerId": "21178768",
     "username": "ISAH",
-    "kills": 131,
-    "lastKill": "2026-12-24 10:29:11"
+    "kills": 135,
+    "lastKill": "2026-12-24 11:29:17"
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 127,
+    "lastKill": "2026-12-24 11:29:17"
   },
   {
     "playerId": "13173087",
@@ -54,22 +60,28 @@
     "lastKill": "2026-12-24 08:38:23"
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 108,
+    "lastKill": "2026-12-24 11:29:17"
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 100,
     "lastKill": "2026-12-24 09:33:38"
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 71,
-    "lastKill": "2026-12-24 10:29:11"
-  },
-  {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 66,
     "lastKill": "2026-12-24 05:38:30"
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 56,
+    "lastKill": "2026-12-24 11:29:17"
   },
   {
     "playerId": "21956820",
@@ -150,10 +162,22 @@
     "lastKill": "2026-12-24 01:48:09"
   },
   {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 16,
+    "lastKill": "2026-12-24 11:29:17"
+  },
+  {
     "playerId": "22066578",
     "username": "job",
     "kills": 16,
     "lastKill": "2026-12-24 03:42:35"
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 10,
+    "lastKill": "2026-12-24 11:29:17"
   },
   {
     "playerId": "20984454",
@@ -166,12 +190,6 @@
     "username": "MoodyBlastGargoyle",
     "kills": 6,
     "lastKill": "2026-12-24 04:39:32"
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 5,
-    "lastKill": "2026-12-24 09:33:38"
   },
   {
     "playerId": "22780555",
@@ -200,12 +218,6 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
     "kills": 0,
     "lastKill": null
   },
@@ -332,12 +344,6 @@
   {
     "playerId": "17136803",
     "username": "Slatt",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
     "kills": 0,
     "lastKill": null
   },
@@ -1010,12 +1016,6 @@
   {
     "playerId": "4422058",
     "username": "YuriDior",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
     "kills": 0,
     "lastKill": null
   },
