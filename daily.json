@@ -2,8 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 225,
-    "lastKill": "2026-12-24 01:48:09"
+    "kills": 390,
+    "lastKill": "2026-12-24 02:44:09"
+  },
+  {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 100,
+    "lastKill": "2026-12-24 02:44:09"
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 53,
+    "lastKill": "2026-12-24 02:44:09"
   },
   {
     "playerId": "22902607",
@@ -12,16 +24,16 @@
     "lastKill": "2026-12-24 01:48:09"
   },
   {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 22,
-    "lastKill": "2026-12-24 01:48:09"
-  },
-  {
     "playerId": "18108574",
     "username": "II-Dead_Star-II",
     "kills": 19,
     "lastKill": "2026-12-24 01:48:09"
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 1,
+    "lastKill": "2026-12-24 02:44:09"
   },
   {
     "playerId": "22710399",
@@ -1496,18 +1508,6 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
     "kills": 0,
     "lastKill": null
   },
