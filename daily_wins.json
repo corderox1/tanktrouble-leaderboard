@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2109
+    "kills": 2247
   },
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
-    "kills": 293
+    "kills": 339
   },
   {
     "playerId": "14892840",
@@ -20,14 +20,19 @@
     "kills": 173
   },
   {
+    "playerId": "22710399",
+    "username": "Corderox1",
+    "kills": 172
+  },
+  {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 133
+    "kills": 172
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 132
+    "kills": 138
   },
   {
     "playerId": "13173087",
@@ -55,9 +60,14 @@
     "kills": 66
   },
   {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 55
+  },
+  {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 48
+    "kills": 52
   },
   {
     "playerId": "6776098",
@@ -70,14 +80,9 @@
     "kills": 47
   },
   {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 40
-  },
-  {
     "playerId": "2574833",
     "username": "voloding",
-    "kills": 39
+    "kills": 42
   },
   {
     "playerId": "1145079",
@@ -160,6 +165,11 @@
     "kills": 4
   },
   {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
+    "kills": 4
+  },
+  {
     "playerId": "18108574",
     "username": "II-Dead_Star-II",
     "kills": 3
@@ -170,8 +180,18 @@
     "kills": 2
   },
   {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 1
+  },
+  {
     "playerId": "8779272",
     "username": "Reverend",
+    "kills": 1
+  },
+  {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
     "kills": 1
   },
   {
@@ -183,11 +203,6 @@
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 1
-  },
-  {
-    "playerId": "22710399",
-    "username": "Corderox1",
-    "kills": 0
   },
   {
     "playerId": "10132007",
@@ -202,11 +217,6 @@
   {
     "playerId": "13819102",
     "username": "Sir-Nightmare",
-    "kills": 0
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
     "kills": 0
   },
   {
@@ -965,11 +975,6 @@
     "kills": 0
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 0
-  },
-  {
     "playerId": "10689052",
     "username": "TankDestroyah52",
     "kills": 0
@@ -1277,11 +1282,6 @@
   {
     "playerId": "22977486",
     "username": "PRACTICE-MODE-BETA-VERSION",
-    "kills": 0
-  },
-  {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
     "kills": 0
   },
   {
