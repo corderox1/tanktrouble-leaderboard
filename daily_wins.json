@@ -2,22 +2,22 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2719
+    "kills": 2818
+  },
+  {
+    "playerId": "22710399",
+    "username": "Corderox1",
+    "kills": 699
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 390
+    "kills": 397
   },
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
     "kills": 339
-  },
-  {
-    "playerId": "22710399",
-    "username": "Corderox1",
-    "kills": 333
   },
   {
     "playerId": "14892840",
@@ -42,7 +42,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 132
+    "kills": 163
   },
   {
     "playerId": "20297710",
@@ -95,6 +95,11 @@
     "kills": 42
   },
   {
+    "playerId": "21251653",
+    "username": "Antikure",
+    "kills": 37
+  },
+  {
     "playerId": "20011985",
     "username": "BroUrDed",
     "kills": 31
@@ -102,6 +107,11 @@
   {
     "playerId": "1145079",
     "username": "purup",
+    "kills": 30
+  },
+  {
+    "playerId": "4201869",
+    "username": "dvi9311",
     "kills": 30
   },
   {
@@ -113,11 +123,6 @@
     "playerId": "22479485",
     "username": "-_purup_-",
     "kills": 23
-  },
-  {
-    "playerId": "21251653",
-    "username": "Antikure",
-    "kills": 22
   },
   {
     "playerId": "21465536",
@@ -140,6 +145,11 @@
     "kills": 16
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 15
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 13
@@ -155,8 +165,13 @@
     "kills": 10
   },
   {
-    "playerId": "4201869",
-    "username": "dvi9311",
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 10
+  },
+  {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
     "kills": 9
   },
   {
@@ -175,19 +190,9 @@
     "kills": 6
   },
   {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 6
-  },
-  {
     "playerId": "22066578",
     "username": "job",
     "kills": 6
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 5
   },
   {
     "playerId": "22077521",
@@ -517,11 +522,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0
   },
   {
