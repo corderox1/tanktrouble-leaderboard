@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35561288,
-    "kills": 44751613,
-    "deaths": 42317016,
-    "suicides": 9490061,
+    "victories": 35561484,
+    "kills": 44751812,
+    "deaths": 42317329,
+    "suicides": 9490120,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 3,
+    "rank": 11,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -2060,10 +2060,10 @@
   {
     "playerId": "21452912",
     "username": "x",
-    "victories": 11819,
-    "kills": 20381,
-    "deaths": 22534,
-    "suicides": 4855,
+    "victories": 11896,
+    "kills": 20480,
+    "deaths": 22631,
+    "suicides": 4877,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4363,10 +4363,10 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 34954,
-    "kills": 52284,
-    "deaths": 62766,
-    "suicides": 16402,
+    "victories": 34955,
+    "kills": 52290,
+    "deaths": 62773,
+    "suicides": 16404,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9941,7 +9941,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1771181198,
-    "lastLogin": 1798071375,
+    "lastLogin": 1798094856,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10921,7 +10921,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1592061769,
-    "lastLogin": 1798027868,
+    "lastLogin": 1798092016,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 21922,
-    "kills": 23832,
-    "deaths": 34649,
-    "suicides": 8896,
+    "victories": 21951,
+    "kills": 23868,
+    "deaths": 34701,
+    "suicides": 8906,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12203,10 +12203,10 @@
   {
     "playerId": "18108574",
     "username": "II-Dead_Star-II",
-    "victories": 17960,
-    "kills": 28839,
-    "deaths": 30213,
-    "suicides": 10480,
+    "victories": 17962,
+    "kills": 28845,
+    "deaths": 30223,
+    "suicides": 10483,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12244,7 +12244,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1685045953,
-    "lastLogin": 1798054467,
+    "lastLogin": 1798093976,
     "banned": false,
     "usernameApproved": true,
     "country": null
