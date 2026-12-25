@@ -2,7 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1554
+    "kills": 1678
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 168
   },
   {
     "playerId": "22710399",
@@ -10,14 +15,9 @@
     "kills": 160
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 147
-  },
-  {
     "playerId": "19425584",
     "username": "_Eddie_",
-    "kills": 83
+    "kills": 107
   },
   {
     "playerId": "19138057",
@@ -62,7 +62,17 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 20
+    "kills": 21
+  },
+  {
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 16
+  },
+  {
+    "playerId": "20270104",
+    "username": "3w0n",
+    "kills": 15
   },
   {
     "playerId": "7559374",
@@ -70,13 +80,13 @@
     "kills": 11
   },
   {
-    "playerId": "20270104",
-    "username": "3w0n",
-    "kills": 6
-  },
-  {
     "playerId": "20269995",
     "username": "Rapid",
+    "kills": 3
+  },
+  {
+    "playerId": "12222122",
+    "username": "--Eddie--",
     "kills": 3
   },
   {
@@ -270,11 +280,6 @@
     "kills": 0
   },
   {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 0
-  },
-  {
     "playerId": "1051525",
     "username": "NoonooKJ",
     "kills": 0
@@ -372,11 +377,6 @@
   {
     "playerId": "878689",
     "username": "Gentleman",
-    "kills": 0
-  },
-  {
-    "playerId": "21465536",
-    "username": "Alternator",
     "kills": 0
   },
   {
