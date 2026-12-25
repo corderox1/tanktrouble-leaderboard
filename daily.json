@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3360,
-    "lastKill": "2026-12-25 15:38:36"
+    "kills": 3508,
+    "lastKill": "2026-12-25 16:38:38"
   },
   {
     "playerId": "22902607",
@@ -14,26 +14,26 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 515,
-    "lastKill": "2026-12-25 15:38:36"
+    "kills": 541,
+    "lastKill": "2026-12-25 16:38:38"
   },
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 444,
-    "lastKill": "2026-12-25 15:38:36"
+    "kills": 466,
+    "lastKill": "2026-12-25 16:38:38"
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 403,
+    "lastKill": "2026-12-25 16:38:38"
   },
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
     "kills": 363,
     "lastKill": "2026-12-25 13:44:10"
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 347,
-    "lastKill": "2026-12-25 15:38:36"
   },
   {
     "playerId": "22479485",
@@ -174,6 +174,12 @@
     "lastKill": "2026-12-25 13:44:10"
   },
   {
+    "playerId": "21940268",
+    "username": "nownow",
+    "kills": 23,
+    "lastKill": "2026-12-25 16:38:38"
+  },
+  {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 22,
@@ -192,10 +198,10 @@
     "lastKill": "2026-12-25 10:58:16"
   },
   {
-    "playerId": "21940268",
-    "username": "nownow",
-    "kills": 17,
-    "lastKill": "2026-12-25 13:44:10"
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 15,
+    "lastKill": "2026-12-25 16:38:38"
   },
   {
     "playerId": "12222122",
@@ -232,6 +238,12 @@
     "username": "L_Shy_P",
     "kills": 2,
     "lastKill": "2026-12-25 02:50:04"
+  },
+  {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 2,
+    "lastKill": "2026-12-25 16:38:38"
   },
   {
     "playerId": "22651240",
@@ -1122,12 +1134,6 @@
     "lastKill": null
   },
   {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "21739597",
     "username": "Illuminate",
     "kills": 0,
@@ -1178,12 +1184,6 @@
   {
     "playerId": "20869330",
     "username": "-Blackjack-",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
     "kills": 0,
     "lastKill": null
   },
