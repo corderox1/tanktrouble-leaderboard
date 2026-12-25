@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 116202
+    "kills": 116324
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 12700
+    "kills": 12714
   },
   {
     "playerId": "13173087",
@@ -22,7 +22,7 @@
   {
     "playerId": "14892840",
     "username": "L_Shy_P",
-    "kills": 3872
+    "kills": 3877
   },
   {
     "playerId": "22710399",
@@ -222,7 +222,7 @@
   {
     "playerId": "21452912",
     "username": "x",
-    "kills": 542
+    "kills": 555
   },
   {
     "playerId": "11769746",
@@ -282,7 +282,7 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "kills": 319
+    "kills": 332
   },
   {
     "playerId": "20297710",
@@ -425,6 +425,11 @@
     "kills": 125
   },
   {
+    "playerId": "22735235",
+    "username": "wo0",
+    "kills": 125
+  },
+  {
     "playerId": "18985660",
     "username": "volodymyr77",
     "kills": 120
@@ -433,11 +438,6 @@
     "playerId": "17629928",
     "username": "Atomic",
     "kills": 120
-  },
-  {
-    "playerId": "22735235",
-    "username": "wo0",
-    "kills": 116
   },
   {
     "playerId": "22651240",
@@ -687,6 +687,11 @@
   {
     "playerId": "3162693",
     "username": "commander",
+    "kills": 8
+  },
+  {
+    "playerId": "21598862",
+    "username": "LongDen",
     "kills": 8
   },
   {
@@ -1027,11 +1032,6 @@
   {
     "playerId": "19635407",
     "username": "Mashin",
-    "kills": 0
-  },
-  {
-    "playerId": "21598862",
-    "username": "LongDen",
     "kills": 0
   },
   {

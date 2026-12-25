@@ -8,8 +8,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4574,
-    "lastKill": "2026-12-24 22:59:07"
+    "kills": 4701,
+    "lastKill": "2026-12-24 23:54:21"
+  },
+  {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 605,
+    "lastKill": "2026-12-24 23:54:21"
   },
   {
     "playerId": "8590474",
@@ -18,16 +24,10 @@
     "lastKill": "2026-12-24 17:14:04"
   },
   {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 583,
-    "lastKill": "2026-12-24 09:33:38"
-  },
-  {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 517,
-    "lastKill": "2026-12-24 22:59:07"
+    "kills": 570,
+    "lastKill": "2026-12-24 23:54:21"
   },
   {
     "playerId": "10794529",
@@ -138,6 +138,12 @@
     "lastKill": "2026-12-24 13:23:20"
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 60,
+    "lastKill": "2026-12-24 23:54:21"
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 59,
@@ -160,6 +166,12 @@
     "username": "-_purup_-",
     "kills": 49,
     "lastKill": "2026-12-24 09:33:38"
+  },
+  {
+    "playerId": "22735235",
+    "username": "wo0",
+    "kills": 45,
+    "lastKill": "2026-12-24 23:54:21"
   },
   {
     "playerId": "20011985",
@@ -186,22 +198,16 @@
     "lastKill": "2026-12-24 09:33:38"
   },
   {
-    "playerId": "22735235",
-    "username": "wo0",
-    "kills": 31,
-    "lastKill": "2026-12-24 08:38:23"
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 31,
-    "lastKill": "2026-12-24 22:59:07"
-  },
-  {
     "playerId": "21890228",
     "username": "tsk",
     "kills": 28,
     "lastKill": "2026-12-24 08:38:23"
+  },
+  {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 26,
+    "lastKill": "2026-12-24 23:54:21"
   },
   {
     "playerId": "706234",
@@ -238,6 +244,12 @@
     "username": "II-Dead_Star-II",
     "kills": 19,
     "lastKill": "2026-12-24 01:48:09"
+  },
+  {
+    "playerId": "21598862",
+    "username": "LongDen",
+    "kills": 17,
+    "lastKill": "2026-12-24 23:54:21"
   },
   {
     "playerId": "20269995",
@@ -482,12 +494,6 @@
   {
     "playerId": "21462355",
     "username": "PrehistoricPyroGhost",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
     "kills": 0,
     "lastKill": null
   },
@@ -884,12 +890,6 @@
   {
     "playerId": "19635407",
     "username": "Mashin",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21598862",
-    "username": "LongDen",
     "kills": 0,
     "lastKill": null
   },
