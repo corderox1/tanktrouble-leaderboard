@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 20354
+    "kills": 20467
   },
   {
     "playerId": "22710399",
@@ -17,7 +17,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 1355
+    "kills": 1360
   },
   {
     "playerId": "8590474",
@@ -27,7 +27,7 @@
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
-    "kills": 1064
+    "kills": 1111
   },
   {
     "playerId": "14617724",
@@ -42,7 +42,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 623
+    "kills": 628
   },
   {
     "playerId": "22105718",
@@ -115,6 +115,11 @@
     "kills": 177
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 176
+  },
+  {
     "playerId": "21452912",
     "username": "x",
     "kills": 175
@@ -145,19 +150,14 @@
     "kills": 165
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
+    "playerId": "22479485",
+    "username": "-_purup_-",
     "kills": 164
   },
   {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 149
-  },
-  {
-    "playerId": "22479485",
-    "username": "-_purup_-",
-    "kills": 145
   },
   {
     "playerId": "22066578",
@@ -265,6 +265,11 @@
     "kills": 50
   },
   {
+    "playerId": "21465536",
+    "username": "Alternator",
+    "kills": 49
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 48
@@ -303,11 +308,6 @@
     "playerId": "8870546",
     "username": "Bleed",
     "kills": 37
-  },
-  {
-    "playerId": "21465536",
-    "username": "Alternator",
-    "kills": 36
   },
   {
     "playerId": "22899152",
