@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1147
+    "kills": 1355
   },
   {
     "playerId": "22710399",
@@ -10,14 +10,14 @@
     "kills": 160
   },
   {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 50
-  },
-  {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 48
+    "kills": 77
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 52
   },
   {
     "playerId": "22053927",
@@ -43,6 +43,11 @@
     "playerId": "22967370",
     "username": "SouIEater",
     "kills": 35
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 22
   },
   {
     "playerId": "22757188",
@@ -77,6 +82,11 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
+    "kills": 1
+  },
+  {
+    "playerId": "13173087",
+    "username": "kai-cj7",
     "kills": 1
   },
   {
@@ -950,11 +960,6 @@
     "kills": 0
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 0
-  },
-  {
     "playerId": "10689052",
     "username": "TankDestroyah52",
     "kills": 0
@@ -992,11 +997,6 @@
   {
     "playerId": "19173281",
     "username": "citicaca",
-    "kills": 0
-  },
-  {
-    "playerId": "19138057",
-    "username": "Flamescion",
     "kills": 0
   },
   {
