@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3964
+    "kills": 4581
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 327
+    "kills": 362
   },
   {
     "playerId": "22902607",
@@ -60,6 +60,11 @@
     "kills": 88
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 86
+  },
+  {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 80
@@ -68,11 +73,6 @@
     "playerId": "13173087",
     "username": "kai-cj7",
     "kills": 66
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 65
   },
   {
     "playerId": "21465536",
@@ -115,6 +115,21 @@
     "kills": 35
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 28
+  },
+  {
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 28
+  },
+  {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 21
+  },
+  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 21
@@ -123,11 +138,6 @@
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 20
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 17
   },
   {
     "playerId": "1145079",
@@ -155,11 +165,6 @@
     "kills": 9
   },
   {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
-    "kills": 9
-  },
-  {
     "playerId": "21940268",
     "username": "nownow",
     "kills": 9
@@ -172,7 +177,12 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 3
+    "kills": 5
+  },
+  {
+    "playerId": "18985660",
+    "username": "volodymyr77",
+    "kills": 5
   },
   {
     "playerId": "21231891",
@@ -680,11 +690,6 @@
     "kills": 0
   },
   {
-    "playerId": "20011985",
-    "username": "BroUrDed",
-    "kills": 0
-  },
-  {
     "playerId": "16735132",
     "username": "heckerwastaken",
     "kills": 0
@@ -707,11 +712,6 @@
   {
     "playerId": "4501113",
     "username": "feed",
-    "kills": 0
-  },
-  {
-    "playerId": "18985660",
-    "username": "volodymyr77",
     "kills": 0
   },
   {
