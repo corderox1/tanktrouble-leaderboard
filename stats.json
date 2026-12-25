@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35565761,
-    "kills": 44757373,
-    "deaths": 42324557,
-    "suicides": 9491508,
+    "victories": 35565867,
+    "kills": 44757493,
+    "deaths": 42324727,
+    "suicides": 9491546,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 27,
+    "rank": 8,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -3228,7 +3228,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1756999677,
-    "lastLogin": 1798134337,
+    "lastLogin": 1798196378,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1798184845,
+    "lastLogin": 1798194107,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5343,10 +5343,10 @@
   {
     "playerId": "7559374",
     "username": "Catalyst",
-    "victories": 41940,
-    "kills": 68015,
-    "deaths": 78114,
-    "suicides": 23064,
+    "victories": 41951,
+    "kills": 68048,
+    "deaths": 78131,
+    "suicides": 23067,
     "experience": 1291,
     "surrenders": 0,
     "turretColour": {
@@ -5375,7 +5375,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 73,
+    "rank": 69,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -5384,7 +5384,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1577362470,
-    "lastLogin": 1798044421,
+    "lastLogin": 1798193818,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5441,10 +5441,10 @@
   {
     "playerId": "13825931",
     "username": "Tigers786",
-    "victories": 37218,
-    "kills": 62888,
-    "deaths": 81724,
-    "suicides": 20144,
+    "victories": 37219,
+    "kills": 62889,
+    "deaths": 81727,
+    "suicides": 20147,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -5482,7 +5482,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1631255814,
-    "lastLogin": 1798188901,
+    "lastLogin": 1798195174,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10096,10 +10096,10 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "victories": 4151,
-    "kills": 6547,
-    "deaths": 6718,
-    "suicides": 1670,
+    "victories": 4161,
+    "kills": 6564,
+    "deaths": 6729,
+    "suicides": 1674,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10137,7 +10137,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1790519714,
-    "lastLogin": 1798191669,
+    "lastLogin": 1798194124,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10978,10 +10978,10 @@
   {
     "playerId": "22053927",
     "username": "Cozy",
-    "victories": 9663,
-    "kills": 15858,
-    "deaths": 18089,
-    "suicides": 4574,
+    "victories": 9670,
+    "kills": 15869,
+    "deaths": 18100,
+    "suicides": 4578,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11558,7 +11558,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794555582,
-    "lastLogin": 1798188682,
+    "lastLogin": 1798195666,
     "banned": false,
     "usernameApproved": true,
     "country": null
