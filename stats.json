@@ -2,10 +2,10 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "victories": 11871,
-    "kills": 24002,
-    "deaths": 7127,
-    "suicides": 1671,
+    "victories": 12245,
+    "kills": 24755,
+    "deaths": 7131,
+    "suicides": 1672,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -43,7 +43,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1788876266,
-    "lastLogin": 1798159051,
+    "lastLogin": 1798163785,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35564461,
-    "kills": 44755946,
-    "deaths": 42322977,
-    "suicides": 9491193,
+    "victories": 35564523,
+    "kills": 44756055,
+    "deaths": 42323239,
+    "suicides": 9491226,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -345,10 +345,10 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "victories": 20939,
-    "kills": 40314,
-    "deaths": 50207,
-    "suicides": 9737,
+    "victories": 20954,
+    "kills": 40337,
+    "deaths": 50237,
+    "suicides": 9746,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1376,8 +1376,8 @@
     "username": "interstellar",
     "victories": 81237,
     "kills": 149227,
-    "deaths": 92013,
-    "suicides": 25777,
+    "deaths": 92023,
+    "suicides": 25778,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1611,7 +1611,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1388111138,
-    "lastLogin": 1798038645,
+    "lastLogin": 1798162803,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67670,
-    "kills": 143066,
-    "deaths": 101789,
-    "suicides": 31523,
+    "victories": 67677,
+    "kills": 143122,
+    "deaths": 101849,
+    "suicides": 31539,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3677,23 +3677,23 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "victories": 8391,
-    "kills": 12981,
-    "deaths": 6592,
-    "suicides": 1367,
+    "victories": 8394,
+    "kills": 12987,
+    "deaths": 6598,
+    "suicides": 1369,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
       "type": "image",
-      "rawValue": "0x019200 107",
-      "numericValue": "0x019200",
-      "imageValue": "107"
+      "rawValue": "0xb80000 110",
+      "numericValue": "0xb80000",
+      "imageValue": "110"
     },
     "treadColour": {
       "type": "image",
-      "rawValue": "0xddb135 43",
-      "numericValue": "0xddb135",
-      "imageValue": "43"
+      "rawValue": "0xb80000 110",
+      "numericValue": "0xb80000",
+      "imageValue": "110"
     },
     "baseColour": {
       "type": "image",
@@ -3701,9 +3701,9 @@
       "numericValue": "0xb80000",
       "imageValue": "110"
     },
-    "turretAccessory": "114",
-    "barrelAccessory": "111",
-    "frontAccessory": "25",
+    "turretAccessory": "108",
+    "barrelAccessory": "24",
+    "frontAccessory": "112",
     "backAccessory": "108",
     "treadAccessory": "0",
     "backgroundAccessory": "0",
@@ -3718,7 +3718,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1789068508,
-    "lastLogin": 1798144825,
+    "lastLogin": 1798163455,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 63385,
-    "kills": 108413,
-    "deaths": 110328,
-    "suicides": 28939,
+    "victories": 63449,
+    "kills": 108512,
+    "deaths": 110414,
+    "suicides": 28973,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4363,16 +4363,16 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 34961,
-    "kills": 52302,
-    "deaths": 62792,
-    "suicides": 16407,
+    "victories": 35005,
+    "kills": 52359,
+    "deaths": 62857,
+    "suicides": 16422,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
       "type": "numeric",
-      "rawValue": "0xa2c4ff",
-      "numericValue": "0xa2c4ff",
+      "rawValue": "0x666666",
+      "numericValue": "0x666666",
       "imageValue": ""
     },
     "treadColour": {
@@ -4395,7 +4395,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 58,
+    "rank": 30,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -5963,7 +5963,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": true,
-    "rank": 13,
+    "rank": 11,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -5972,7 +5972,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1623523060,
-    "lastLogin": 1797642756,
+    "lastLogin": 1798163053,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -7695,9 +7695,9 @@
   {
     "playerId": "7936247",
     "username": "98Flow",
-    "victories": 146342,
+    "victories": 146343,
     "kills": 154594,
-    "deaths": 44517,
+    "deaths": 44518,
     "suicides": 9995,
     "experience": 124084,
     "surrenders": 0,
@@ -7940,10 +7940,10 @@
   {
     "playerId": "21251653",
     "username": "Antikure",
-    "victories": 42020,
-    "kills": 56068,
-    "deaths": 47173,
-    "suicides": 10548,
+    "victories": 42040,
+    "kills": 56093,
+    "deaths": 47222,
+    "suicides": 10554,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8969,10 +8969,10 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "victories": 19893,
-    "kills": 27342,
-    "deaths": 17323,
-    "suicides": 6631,
+    "victories": 19908,
+    "kills": 27367,
+    "deaths": 17350,
+    "suicides": 6639,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9001,7 +9001,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": true,
-    "rank": 4128,
+    "rank": 4139,
     "xp": 190000,
     "beta": false,
     "verified": true,
