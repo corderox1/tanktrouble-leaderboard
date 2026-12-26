@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 126053
+    "kills": 126258
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 13101
+    "kills": 13115
   },
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 5578
+    "kills": 5783
   },
   {
     "playerId": "8590474",
@@ -42,7 +42,7 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 2514
+    "kills": 2526
   },
   {
     "playerId": "21508277",
@@ -77,17 +77,22 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 1785
+    "kills": 1801
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 1698
+    "kills": 1704
   },
   {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 1632
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 1571
   },
   {
     "playerId": "22937547",
@@ -98,11 +103,6 @@
     "playerId": "22899152",
     "username": "Mithrajeeth",
     "kills": 1555
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 1507
   },
   {
     "playerId": "14752951",
@@ -122,7 +122,7 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 1008
+    "kills": 1031
   },
   {
     "playerId": "20270104",
@@ -232,7 +232,7 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 496
+    "kills": 497
   },
   {
     "playerId": "21700920",
@@ -252,7 +252,7 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 436
+    "kills": 439
   },
   {
     "playerId": "20375730",
@@ -580,6 +580,11 @@
     "kills": 35
   },
   {
+    "playerId": "19173281",
+    "username": "citicaca",
+    "kills": 33
+  },
+  {
     "playerId": "17953682",
     "username": "hohi",
     "kills": 28
@@ -603,11 +608,6 @@
     "playerId": "402303",
     "username": "domo12",
     "kills": 24
-  },
-  {
-    "playerId": "19173281",
-    "username": "citicaca",
-    "kills": 23
   },
   {
     "playerId": "22688887",
@@ -760,6 +760,11 @@
     "kills": 1
   },
   {
+    "playerId": "19068893",
+    "username": "YahyatheBest",
+    "kills": 1
+  },
+  {
     "playerId": "21796745",
     "username": "Sleeze",
     "kills": 1
@@ -847,11 +852,6 @@
   {
     "playerId": "9881740",
     "username": "lichens",
-    "kills": 0
-  },
-  {
-    "playerId": "19068893",
-    "username": "YahyatheBest",
     "kills": 0
   },
   {
