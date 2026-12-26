@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3183,
-    "lastKill": "2026-12-26 12:58:17"
+    "kills": 3479,
+    "lastKill": "2026-12-26 13:54:11"
   },
   {
     "playerId": "22902607",
@@ -26,8 +26,8 @@
   {
     "playerId": "22105718",
     "username": "Escape",
-    "kills": 205,
-    "lastKill": "2026-12-26 12:58:17"
+    "kills": 206,
+    "lastKill": "2026-12-26 13:54:11"
   },
   {
     "playerId": "13173087",
@@ -54,15 +54,15 @@
     "lastKill": "2026-12-26 11:03:59"
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 152,
+    "lastKill": "2026-12-26 13:54:11"
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 145,
-    "lastKill": "2026-12-26 12:58:17"
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 136,
     "lastKill": "2026-12-26 12:58:17"
   },
   {
@@ -70,6 +70,12 @@
     "username": "II-ATC-II",
     "kills": 136,
     "lastKill": "2026-12-26 12:58:17"
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 128,
+    "lastKill": "2026-12-26 13:54:11"
   },
   {
     "playerId": "22077521",
@@ -108,10 +114,10 @@
     "lastKill": "2026-12-26 10:07:48"
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
+    "playerId": "22066578",
+    "username": "job",
     "kills": 81,
-    "lastKill": "2026-12-26 12:58:17"
+    "lastKill": "2026-12-26 13:54:11"
   },
   {
     "playerId": "8408190",
@@ -140,20 +146,14 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 48,
-    "lastKill": "2026-12-26 11:03:59"
+    "kills": 50,
+    "lastKill": "2026-12-26 13:54:11"
   },
   {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 47,
     "lastKill": "2026-12-26 11:59:16"
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 39,
-    "lastKill": "2026-12-26 12:58:17"
   },
   {
     "playerId": "22716354",
@@ -168,6 +168,12 @@
     "lastKill": "2026-12-26 11:59:16"
   },
   {
+    "playerId": "20270104",
+    "username": "3w0n",
+    "kills": 24,
+    "lastKill": "2026-12-26 13:54:11"
+  },
+  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 24,
@@ -178,12 +184,6 @@
     "username": "AriX",
     "kills": 19,
     "lastKill": "2026-12-26 09:08:54"
-  },
-  {
-    "playerId": "20270104",
-    "username": "3w0n",
-    "kills": 18,
-    "lastKill": "2026-12-26 11:03:59"
   },
   {
     "playerId": "22757188",
@@ -202,6 +202,12 @@
     "username": "ISAH",
     "kills": 14,
     "lastKill": "2026-12-26 06:14:06"
+  },
+  {
+    "playerId": "10008978",
+    "username": "FlappyBetaPhoenix",
+    "kills": 12,
+    "lastKill": "2026-12-26 13:54:11"
   },
   {
     "playerId": "21231891",
@@ -1454,12 +1460,6 @@
   {
     "playerId": "402303",
     "username": "domo12",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10008978",
-    "username": "FlappyBetaPhoenix",
     "kills": 0,
     "lastKill": null
   },
