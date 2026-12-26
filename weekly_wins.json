@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 26031
+    "kills": 26343
   },
   {
     "playerId": "22710399",
     "username": "Corderox1",
     "kills": 2542
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 1500
   },
   {
     "playerId": "22902607",
@@ -20,11 +25,6 @@
     "kills": 1397
   },
   {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 1360
-  },
-  {
     "playerId": "8343413",
     "username": "II-ATC-II",
     "kills": 1310
@@ -32,7 +32,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 1257
+    "kills": 1275
   },
   {
     "playerId": "10794529",
@@ -47,7 +47,7 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "kills": 582
+    "kills": 610
   },
   {
     "playerId": "22105718",
@@ -55,13 +55,13 @@
     "kills": 497
   },
   {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 452
-  },
-  {
     "playerId": "19138057",
     "username": "Flamescion",
+    "kills": 476
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
     "kills": 452
   },
   {
@@ -105,6 +105,11 @@
     "kills": 240
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 225
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 213
@@ -117,11 +122,6 @@
   {
     "playerId": "20269995",
     "username": "Rapid",
-    "kills": 197
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
     "kills": 197
   },
   {
@@ -165,6 +165,11 @@
     "kills": 167
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 163
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 149
@@ -175,6 +180,11 @@
     "kills": 149
   },
   {
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 147
+  },
+  {
     "playerId": "22066578",
     "username": "job",
     "kills": 141
@@ -183,11 +193,6 @@
     "playerId": "1185396",
     "username": "rhak",
     "kills": 140
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
-    "kills": 134
   },
   {
     "playerId": "1145079",
@@ -220,6 +225,11 @@
     "kills": 97
   },
   {
+    "playerId": "13825931",
+    "username": "Tigers786",
+    "kills": 97
+  },
+  {
     "playerId": "18985660",
     "username": "volodymyr77",
     "kills": 96
@@ -228,16 +238,6 @@
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 95
-  },
-  {
-    "playerId": "13825931",
-    "username": "Tigers786",
-    "kills": 94
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 87
   },
   {
     "playerId": "21465536",
@@ -253,6 +253,11 @@
     "playerId": "18108574",
     "username": "II-Dead_Star-II",
     "kills": 76
+  },
+  {
+    "playerId": "3660774",
+    "username": "Sc4r",
+    "kills": 75
   },
   {
     "playerId": "793356",
@@ -288,11 +293,6 @@
     "playerId": "20644558",
     "username": "k",
     "kills": 60
-  },
-  {
-    "playerId": "3660774",
-    "username": "Sc4r",
-    "kills": 55
   },
   {
     "playerId": "21178768",
