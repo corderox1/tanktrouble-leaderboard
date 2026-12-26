@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6104
+    "kills": 6220
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 418
+    "kills": 424
   },
   {
     "playerId": "22902607",
@@ -30,14 +30,14 @@
     "kills": 203
   },
   {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 186
+  },
+  {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 173
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 161
   },
   {
     "playerId": "4201869",
@@ -120,6 +120,11 @@
     "kills": 41
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 38
+  },
+  {
     "playerId": "13825931",
     "username": "Tigers786",
     "kills": 35
@@ -135,14 +140,14 @@
     "kills": 35
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 29
-  },
-  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 29
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 26
   },
   {
     "playerId": "20011985",
@@ -152,6 +157,11 @@
   {
     "playerId": "20269995",
     "username": "Rapid",
+    "kills": 20
+  },
+  {
+    "playerId": "8408190",
+    "username": "Invader",
     "kills": 20
   },
   {
@@ -170,13 +180,13 @@
     "kills": 16
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 12
-  },
-  {
     "playerId": "21614515",
     "username": "III__E-74__III",
+    "kills": 13
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
     "kills": 12
   },
   {
@@ -188,6 +198,11 @@
     "playerId": "7559374",
     "username": "Catalyst",
     "kills": 11
+  },
+  {
+    "playerId": "3617624",
+    "username": "Envy",
+    "kills": 10
   },
   {
     "playerId": "21797119",
@@ -312,11 +327,6 @@
   {
     "playerId": "8502796",
     "username": "_-YourDestruction-_",
-    "kills": 0
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
     "kills": 0
   },
   {
@@ -575,11 +585,6 @@
     "kills": 0
   },
   {
-    "playerId": "3617624",
-    "username": "Envy",
-    "kills": 0
-  },
-  {
     "playerId": "6694888",
     "username": "Jellican",
     "kills": 0
@@ -787,11 +792,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0
   },
   {

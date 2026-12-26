@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35571164,
-    "kills": 44760764,
-    "deaths": 42329292,
-    "suicides": 9492391,
+    "victories": 35571280,
+    "kills": 44760892,
+    "deaths": 42329488,
+    "suicides": 9492434,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 32,
+    "rank": 7,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 143675,
-    "kills": 199118,
-    "deaths": 195794,
-    "suicides": 49917,
+    "victories": 143681,
+    "kills": 199141,
+    "deaths": 195828,
+    "suicides": 49923,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -190,7 +190,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1636936786,
-    "lastLogin": 1798247792,
+    "lastLogin": 1798254085,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1227,10 +1227,10 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "victories": 83103,
-    "kills": 125008,
-    "deaths": 144756,
-    "suicides": 30993,
+    "victories": 83123,
+    "kills": 125061,
+    "deaths": 144817,
+    "suicides": 31011,
     "experience": 1222,
     "surrenders": 0,
     "turretColour": {
@@ -1268,7 +1268,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1585761105,
-    "lastLogin": 1798175677,
+    "lastLogin": 1798252928,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67708,
-    "kills": 143228,
-    "deaths": 101923,
-    "suicides": 31563,
+    "victories": 67717,
+    "kills": 143243,
+    "deaths": 101927,
+    "suicides": 31564,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4363,10 +4363,10 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 35265,
-    "kills": 52705,
-    "deaths": 63143,
-    "suicides": 16502,
+    "victories": 35290,
+    "kills": 52761,
+    "deaths": 63185,
+    "suicides": 16514,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4461,10 +4461,10 @@
   {
     "playerId": "3617624",
     "username": "Envy",
-    "victories": 37534,
-    "kills": 80539,
-    "deaths": 90425,
-    "suicides": 21315,
+    "victories": 37544,
+    "kills": 80570,
+    "deaths": 90457,
+    "suicides": 21320,
     "experience": 3119,
     "surrenders": 0,
     "turretColour": {
@@ -4502,7 +4502,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1525533989,
-    "lastLogin": 1797451526,
+    "lastLogin": 1798252774,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -6764,10 +6764,10 @@
   {
     "playerId": "1341685",
     "username": "supervolcano",
-    "victories": 54740,
-    "kills": 81849,
-    "deaths": 57496,
-    "suicides": 14357,
+    "victories": 54766,
+    "kills": 81906,
+    "deaths": 57567,
+    "suicides": 14365,
     "experience": 246977,
     "surrenders": 0,
     "turretColour": {
@@ -8871,10 +8871,10 @@
   {
     "playerId": "21614515",
     "username": "III__E-74__III",
-    "victories": 6417,
-    "kills": 12770,
-    "deaths": 20021,
-    "suicides": 3839,
+    "victories": 6418,
+    "kills": 12775,
+    "deaths": 20024,
+    "suicides": 3840,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {

@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 27968,
-    "lastKill": "2026-12-25 20:33:32"
+    "kills": 28096,
+    "lastKill": "2026-12-25 21:29:01"
   },
   {
     "playerId": "22710399",
@@ -20,8 +20,8 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 1833,
-    "lastKill": "2026-12-25 19:34:10"
+    "kills": 1856,
+    "lastKill": "2026-12-25 21:29:01"
   },
   {
     "playerId": "8590474",
@@ -96,16 +96,16 @@
     "lastKill": "2026-12-24 16:14:17"
   },
   {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 628,
+    "lastKill": "2026-12-25 21:29:01"
+  },
+  {
     "playerId": "20270104",
     "username": "3w0n",
     "kills": 613,
     "lastKill": "2026-12-25 14:42:22"
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 572,
-    "lastKill": "2026-12-25 20:33:32"
   },
   {
     "playerId": "22716354",
@@ -122,8 +122,8 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 503,
-    "lastKill": "2026-12-25 20:33:32"
+    "kills": 518,
+    "lastKill": "2026-12-25 21:29:01"
   },
   {
     "playerId": "2574833",
@@ -252,16 +252,16 @@
     "lastKill": "2026-12-25 01:53:49"
   },
   {
+    "playerId": "21614515",
+    "username": "III__E-74__III",
+    "kills": 193,
+    "lastKill": "2026-12-25 21:29:01"
+  },
+  {
     "playerId": "21940268",
     "username": "nownow",
     "kills": 190,
     "lastKill": "2026-12-25 16:38:38"
-  },
-  {
-    "playerId": "21614515",
-    "username": "III__E-74__III",
-    "kills": 188,
-    "lastKill": "2026-12-25 19:34:10"
   },
   {
     "playerId": "21103294",
@@ -390,6 +390,18 @@
     "lastKill": "2026-12-25 20:33:32"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 57,
+    "lastKill": "2026-12-25 21:29:01"
+  },
+  {
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 56,
+    "lastKill": "2026-12-25 21:29:01"
+  },
+  {
     "playerId": "18985660",
     "username": "volodymyr77",
     "kills": 54,
@@ -448,6 +460,12 @@
     "username": "tsk",
     "kills": 35,
     "lastKill": "2026-12-24 08:38:23"
+  },
+  {
+    "playerId": "3617624",
+    "username": "Envy",
+    "kills": 31,
+    "lastKill": "2026-12-25 21:29:01"
   },
   {
     "playerId": "12107881",
@@ -544,12 +562,6 @@
     "username": "Will-Men",
     "kills": 4,
     "lastKill": "2026-12-21 05:54:08"
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
-    "kills": 3,
-    "lastKill": "2026-12-24 22:03:40"
   },
   {
     "playerId": "10653124",
@@ -870,12 +882,6 @@
     "lastKill": null
   },
   {
-    "playerId": "3617624",
-    "username": "Envy",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "6694888",
     "username": "Jellican",
     "kills": 0,
@@ -1094,12 +1100,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0,
     "lastKill": null
   },
