@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35573991,
-    "kills": 44762467,
-    "deaths": 42331277,
-    "suicides": 9492749,
+    "victories": 35574190,
+    "kills": 44762694,
+    "deaths": 42331683,
+    "suicides": 9492820,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 15,
+    "rank": 0,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 22567,
-    "kills": 25271,
-    "deaths": 36781,
-    "suicides": 9355,
+    "victories": 22570,
+    "kills": 25304,
+    "deaths": 36837,
+    "suicides": 9370,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
