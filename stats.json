@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35571280,
-    "kills": 44760892,
-    "deaths": 42329488,
-    "suicides": 9492434,
+    "victories": 35571736,
+    "kills": 44761041,
+    "deaths": 42329594,
+    "suicides": 9492464,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 7,
+    "rank": 5,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 143681,
-    "kills": 199141,
-    "deaths": 195828,
-    "suicides": 49923,
+    "victories": 143715,
+    "kills": 199221,
+    "deaths": 195910,
+    "suicides": 49938,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1227,10 +1227,10 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "victories": 83123,
-    "kills": 125061,
-    "deaths": 144817,
-    "suicides": 31011,
+    "victories": 83173,
+    "kills": 125145,
+    "deaths": 144925,
+    "suicides": 31025,
     "experience": 1222,
     "surrenders": 0,
     "turretColour": {
@@ -4363,10 +4363,10 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 35290,
-    "kills": 52761,
-    "deaths": 63185,
-    "suicides": 16514,
+    "victories": 35359,
+    "kills": 52855,
+    "deaths": 63273,
+    "suicides": 16530,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -6764,10 +6764,10 @@
   {
     "playerId": "1341685",
     "username": "supervolcano",
-    "victories": 54766,
-    "kills": 81906,
-    "deaths": 57567,
-    "suicides": 14365,
+    "victories": 54794,
+    "kills": 81962,
+    "deaths": 57639,
+    "suicides": 14377,
     "experience": 246977,
     "surrenders": 0,
     "turretColour": {
@@ -6805,7 +6805,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1273792602,
-    "lastLogin": 1798251714,
+    "lastLogin": 1798256967,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -10137,7 +10137,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1790519714,
-    "lastLogin": 1798249109,
+    "lastLogin": 1798258196,
     "banned": false,
     "usernameApproved": true,
     "country": null
