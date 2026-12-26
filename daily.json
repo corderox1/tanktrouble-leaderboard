@@ -2,8 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 690,
-    "lastKill": "2026-12-26 03:18:59"
+    "kills": 943,
+    "lastKill": "2026-12-26 04:19:20"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 158,
+    "lastKill": "2026-12-26 04:19:20"
   },
   {
     "playerId": "21452912",
@@ -42,12 +48,6 @@
     "lastKill": "2026-12-26 01:19:11"
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 35,
-    "lastKill": "2026-12-26 03:18:59"
-  },
-  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 33,
@@ -58,6 +58,12 @@
     "username": "supervolcano",
     "kills": 24,
     "lastKill": "2026-12-26 01:19:11"
+  },
+  {
+    "playerId": "20297710",
+    "username": "KD419",
+    "kills": 20,
+    "lastKill": "2026-12-26 04:19:20"
   },
   {
     "playerId": "22757188",
@@ -290,12 +296,6 @@
   {
     "playerId": "21109495",
     "username": "Yaghoubi",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20297710",
-    "username": "KD419",
     "kills": 0,
     "lastKill": null
   },
