@@ -2,12 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1593
+    "kills": 1893
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 70
+    "kills": 77
+  },
+  {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 55
   },
   {
     "playerId": "12517909",
@@ -25,9 +30,14 @@
     "kills": 37
   },
   {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 30
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 28
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 28
   },
   {
     "playerId": "8408190",
@@ -40,9 +50,9 @@
     "kills": 23
   },
   {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 20
+    "playerId": "19173281",
+    "username": "citicaca",
+    "kills": 23
   },
   {
     "playerId": "1341685",
@@ -55,9 +65,29 @@
     "kills": 17
   },
   {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 14
+  },
+  {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 14
+  },
+  {
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 7
+  },
+  {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 5
+  },
+  {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 4
   },
   {
     "playerId": "21231891",
@@ -107,11 +137,6 @@
   {
     "playerId": "13819102",
     "username": "Sir-Nightmare",
-    "kills": 0
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
     "kills": 0
   },
   {
@@ -372,11 +397,6 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 0
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
     "kills": 0
   },
   {
@@ -700,11 +720,6 @@
     "kills": 0
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 0
-  },
-  {
     "playerId": "18625144",
     "username": "Orc-T72",
     "kills": 0
@@ -870,11 +885,6 @@
     "kills": 0
   },
   {
-    "playerId": "21516705",
-    "username": "AriX",
-    "kills": 0
-  },
-  {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
     "kills": 0
@@ -977,11 +987,6 @@
   {
     "playerId": "9184666",
     "username": "-I-",
-    "kills": 0
-  },
-  {
-    "playerId": "19173281",
-    "username": "citicaca",
     "kills": 0
   },
   {
@@ -1252,11 +1257,6 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 0
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
     "kills": 0
   },
   {
