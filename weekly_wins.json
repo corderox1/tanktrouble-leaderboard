@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 23257
+    "kills": 23683
   },
   {
     "playerId": "22710399",
@@ -32,12 +32,12 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 1100
+    "kills": 1127
   },
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 828
+    "kills": 849
   },
   {
     "playerId": "14892840",
@@ -65,6 +65,11 @@
     "kills": 440
   },
   {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 423
+  },
+  {
     "playerId": "20270104",
     "username": "3w0n",
     "kills": 375
@@ -75,14 +80,14 @@
     "kills": 353
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 345
-  },
-  {
     "playerId": "20297710",
     "username": "KD419",
     "kills": 299
+  },
+  {
+    "playerId": "12517909",
+    "username": "Crip",
+    "kills": 276
   },
   {
     "playerId": "22716354",
@@ -93,11 +98,6 @@
     "playerId": "2574833",
     "username": "voloding",
     "kills": 255
-  },
-  {
-    "playerId": "12517909",
-    "username": "Crip",
-    "kills": 242
   },
   {
     "playerId": "22479485",
@@ -130,6 +130,11 @@
     "kills": 194
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 179
+  },
+  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 176
@@ -143,11 +148,6 @@
     "playerId": "22694251",
     "username": "CHITO",
     "kills": 175
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 173
   },
   {
     "playerId": "9066291",
@@ -192,7 +192,12 @@
   {
     "playerId": "20011985",
     "username": "BroUrDed",
-    "kills": 113
+    "kills": 116
+  },
+  {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 116
   },
   {
     "playerId": "2885724",
@@ -245,11 +250,6 @@
     "kills": 73
   },
   {
-    "playerId": "4201869",
-    "username": "dvi9311",
-    "kills": 72
-  },
-  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 69
@@ -268,6 +268,11 @@
     "playerId": "19583686",
     "username": "Raxlyr",
     "kills": 62
+  },
+  {
+    "playerId": "8899024",
+    "username": "PurpleSpaceBaboon",
+    "kills": 52
   },
   {
     "playerId": "21178768",
@@ -328,11 +333,6 @@
     "playerId": "22809750",
     "username": "zRok",
     "kills": 31
-  },
-  {
-    "playerId": "8899024",
-    "username": "PurpleSpaceBaboon",
-    "kills": 28
   },
   {
     "playerId": "3660774",

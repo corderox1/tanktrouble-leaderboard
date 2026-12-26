@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35569641,
-    "kills": 44760274,
-    "deaths": 42328701,
-    "suicides": 9492268,
+    "victories": 35570067,
+    "kills": 44760480,
+    "deaths": 42328992,
+    "suicides": 9492334,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 7,
+    "rank": 14,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 143619,
-    "kills": 198966,
-    "deaths": 195624,
-    "suicides": 49883,
+    "victories": 143646,
+    "kills": 199052,
+    "deaths": 195702,
+    "suicides": 49898,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1374,10 +1374,10 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "victories": 81442,
-    "kills": 149630,
-    "deaths": 92226,
-    "suicides": 25827,
+    "victories": 81463,
+    "kills": 149637,
+    "deaths": 92229,
+    "suicides": 25828,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1913,10 +1913,10 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "victories": 31591,
-    "kills": 32104,
-    "deaths": 51335,
-    "suicides": 15269,
+    "victories": 31597,
+    "kills": 32130,
+    "deaths": 51392,
+    "suicides": 15274,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 63535,
-    "kills": 108640,
-    "deaths": 110506,
-    "suicides": 29000,
+    "victories": 63613,
+    "kills": 108728,
+    "deaths": 110584,
+    "suicides": 29028,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4363,10 +4363,10 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 35104,
-    "kills": 52513,
-    "deaths": 62961,
-    "suicides": 16451,
+    "victories": 35138,
+    "kills": 52555,
+    "deaths": 62992,
+    "suicides": 16456,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4383,8 +4383,8 @@
     },
     "baseColour": {
       "type": "numeric",
-      "rawValue": "0xff1000",
-      "numericValue": "0xff1000",
+      "rawValue": "0x010243",
+      "numericValue": "0x010243",
       "imageValue": ""
     },
     "turretAccessory": "166",
@@ -4404,7 +4404,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1620859696,
-    "lastLogin": 1798159773,
+    "lastLogin": 1798244121,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5784,9 +5784,9 @@
   {
     "playerId": "20011985",
     "username": "BroUrDed",
-    "victories": 3022,
-    "kills": 4778,
-    "deaths": 8559,
+    "victories": 3025,
+    "kills": 4783,
+    "deaths": 8563,
     "suicides": 1902,
     "experience": 0,
     "surrenders": 0,
@@ -5972,7 +5972,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1623523060,
-    "lastLogin": 1798170352,
+    "lastLogin": 1798244346,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8332,10 +8332,10 @@
   {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
-    "victories": 49605,
-    "kills": 86890,
-    "deaths": 90557,
-    "suicides": 23574,
+    "victories": 49629,
+    "kills": 86958,
+    "deaths": 90643,
+    "suicides": 23590,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8373,7 +8373,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1590515111,
-    "lastLogin": 1798237774,
+    "lastLogin": 1798242867,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10047,16 +10047,16 @@
   {
     "playerId": "4201869",
     "username": "dvi9311",
-    "victories": 51387,
-    "kills": 73854,
-    "deaths": 64053,
-    "suicides": 20412,
+    "victories": 51431,
+    "kills": 73924,
+    "deaths": 64091,
+    "suicides": 20416,
     "experience": 4775,
     "surrenders": 0,
     "turretColour": {
       "type": "numeric",
-      "rawValue": "0xa2c4ff",
-      "numericValue": "0xa2c4ff",
+      "rawValue": "0x81fefd",
+      "numericValue": "0x81fefd",
       "imageValue": ""
     },
     "treadColour": {
@@ -10088,7 +10088,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1534971439,
-    "lastLogin": 1798202225,
+    "lastLogin": 1798244479,
     "banned": false,
     "usernameApproved": true,
     "country": null
