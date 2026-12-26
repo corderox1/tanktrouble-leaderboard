@@ -2,7 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2295
+    "kills": 2440
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 363
   },
   {
     "playerId": "13173087",
@@ -10,19 +15,34 @@
     "kills": 247
   },
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 229
+    "playerId": "23018256",
+    "username": "Zixiy",
+    "kills": 143
+  },
+  {
+    "playerId": "22105718",
+    "username": "Escape",
+    "kills": 94
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 87
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 78
+    "kills": 87
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 66
+    "kills": 83
+  },
+  {
+    "playerId": "21251653",
+    "username": "Antikure",
+    "kills": 54
   },
   {
     "playerId": "12517909",
@@ -30,13 +50,8 @@
     "kills": 51
   },
   {
-    "playerId": "22105718",
-    "username": "Escape",
-    "kills": 50
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
+    "playerId": "9066291",
+    "username": "The_Mayank",
     "kills": 47
   },
   {
@@ -45,23 +60,23 @@
     "kills": 44
   },
   {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 38
+  },
+  {
     "playerId": "1185396",
     "username": "rhak",
     "kills": 37
   },
   {
-    "playerId": "23018256",
-    "username": "Zixiy",
-    "kills": 36
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 33
   },
   {
     "playerId": "19173281",
     "username": "citicaca",
-    "kills": 33
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
     "kills": 33
   },
   {
@@ -70,13 +85,18 @@
     "kills": 32
   },
   {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 29
+  },
+  {
     "playerId": "8408190",
     "username": "Invader",
     "kills": 27
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
+    "playerId": "11769746",
+    "username": "boogiemaster22",
     "kills": 24
   },
   {
@@ -85,19 +105,9 @@
     "kills": 23
   },
   {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 22
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
+    "playerId": "22479485",
+    "username": "-_purup_-",
     "kills": 20
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 18
   },
   {
     "playerId": "1341685",
@@ -115,19 +125,19 @@
     "kills": 14
   },
   {
-    "playerId": "22479485",
-    "username": "-_purup_-",
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
     "kills": 13
   },
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 9
+    "kills": 10
   },
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 8
+    "kills": 9
   },
   {
     "playerId": "21516705",
@@ -152,6 +162,11 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
+    "kills": 1
+  },
+  {
+    "playerId": "20270104",
+    "username": "3w0n",
     "kills": 1
   },
   {
@@ -260,11 +275,6 @@
     "kills": 0
   },
   {
-    "playerId": "20270104",
-    "username": "3w0n",
-    "kills": 0
-  },
-  {
     "playerId": "8502796",
     "username": "_-YourDestruction-_",
     "kills": 0
@@ -307,11 +317,6 @@
   {
     "playerId": "8146384",
     "username": "itachi",
-    "kills": 0
-  },
-  {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
     "kills": 0
   },
   {
@@ -872,11 +877,6 @@
   {
     "playerId": "17629928",
     "username": "Atomic",
-    "kills": 0
-  },
-  {
-    "playerId": "21251653",
-    "username": "Antikure",
     "kills": 0
   },
   {
