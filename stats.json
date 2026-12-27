@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35576935,
-    "kills": 44766186,
-    "deaths": 42335983,
-    "suicides": 9493592,
+    "victories": 35577016,
+    "kills": 44766331,
+    "deaths": 42336142,
+    "suicides": 9493628,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 33,
+    "rank": 35,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 143794,
-    "kills": 199334,
-    "deaths": 196021,
-    "suicides": 49970,
+    "victories": 143797,
+    "kills": 199338,
+    "deaths": 196024,
+    "suicides": 49971,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -190,7 +190,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1636936786,
-    "lastLogin": 1798260396,
+    "lastLogin": 1798342584,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -239,7 +239,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1604519043,
-    "lastLogin": 1798336437,
+    "lastLogin": 1798341820,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1268,7 +1268,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1585761105,
-    "lastLogin": 1798319299,
+    "lastLogin": 1798341157,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -1513,7 +1513,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1526083311,
-    "lastLogin": 1798334621,
+    "lastLogin": 1798342618,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67799,
-    "kills": 143448,
-    "deaths": 102046,
-    "suicides": 31593,
+    "victories": 67803,
+    "kills": 143461,
+    "deaths": 102060,
+    "suicides": 31599,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3718,7 +3718,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1789068508,
-    "lastLogin": 1798326965,
+    "lastLogin": 1798342058,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3763,11 +3763,11 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1798305845,
+    "lastForumPost": 1798342301,
     "guest": false,
     "gmLevel": null,
     "created": 1647780818,
-    "lastLogin": 1798305431,
+    "lastLogin": 1798342073,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6764,8 +6764,8 @@
   {
     "playerId": "1341685",
     "username": "supervolcano",
-    "victories": 54921,
-    "kills": 82138,
+    "victories": 54922,
+    "kills": 82140,
     "deaths": 57850,
     "suicides": 14443,
     "experience": 246977,
@@ -6805,7 +6805,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1273792602,
-    "lastLogin": 1798316359,
+    "lastLogin": 1798342817,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -9998,10 +9998,10 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "victories": 62266,
-    "kills": 113514,
-    "deaths": 114017,
-    "suicides": 37738,
+    "victories": 62276,
+    "kills": 113528,
+    "deaths": 114028,
+    "suicides": 37744,
     "experience": 14871,
     "surrenders": 0,
     "turretColour": {
@@ -11558,7 +11558,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794555582,
-    "lastLogin": 1798297735,
+    "lastLogin": 1798341899,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12146,7 +12146,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1566162253,
-    "lastLogin": 1798227052,
+    "lastLogin": 1798342974,
     "banned": false,
     "usernameApproved": true,
     "country": null

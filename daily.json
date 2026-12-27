@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4662,
-    "lastKill": "2026-12-26 20:49:04"
+    "kills": 4807,
+    "lastKill": "2026-12-26 21:45:04"
   },
   {
     "playerId": "22902607",
@@ -30,6 +30,12 @@
     "lastKill": "2026-12-26 12:58:17"
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 218,
+    "lastKill": "2026-12-26 21:45:04"
+  },
+  {
     "playerId": "1185396",
     "username": "rhak",
     "kills": 206,
@@ -40,12 +46,6 @@
     "username": "Escape",
     "kills": 206,
     "lastKill": "2026-12-26 13:54:11"
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 205,
-    "lastKill": "2026-12-26 18:48:45"
   },
   {
     "playerId": "22077521",
@@ -210,6 +210,12 @@
     "lastKill": "2026-12-26 11:03:59"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 26,
+    "lastKill": "2026-12-26 21:45:04"
+  },
+  {
     "playerId": "20297710",
     "username": "KD419",
     "kills": 25,
@@ -220,12 +226,6 @@
     "username": "3w0n",
     "kills": 24,
     "lastKill": "2026-12-26 13:54:11"
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 24,
-    "lastKill": "2026-12-26 01:19:11"
   },
   {
     "playerId": "21940268",
@@ -270,6 +270,12 @@
     "lastKill": "2026-12-26 06:14:06"
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 14,
+    "lastKill": "2026-12-26 21:45:04"
+  },
+  {
     "playerId": "10008978",
     "username": "FlappyBetaPhoenix",
     "kills": 12,
@@ -312,16 +318,16 @@
     "lastKill": "2026-12-26 02:18:37"
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 4,
+    "lastKill": "2026-12-26 21:45:04"
+  },
+  {
     "playerId": "8779272",
     "username": "Reverend",
     "kills": 1,
     "lastKill": "2026-12-26 14:54:21"
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 0,
-    "lastKill": null
   },
   {
     "playerId": "21443824",
@@ -1280,12 +1286,6 @@
   {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
     "kills": 0,
     "lastKill": null
   },
