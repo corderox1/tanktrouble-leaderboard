@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 130204
+    "kills": 130418
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 14013
+    "kills": 14067
   },
   {
     "playerId": "13173087",
@@ -47,7 +47,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 2389
+    "kills": 2418
   },
   {
     "playerId": "10794529",
@@ -92,7 +92,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 1647
+    "kills": 1676
   },
   {
     "playerId": "22937547",
@@ -127,7 +127,7 @@
   {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 1023
+    "kills": 1025
   },
   {
     "playerId": "12222122",
@@ -150,6 +150,11 @@
     "kills": 985
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 909
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 908
@@ -158,11 +163,6 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 907
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 901
   },
   {
     "playerId": "13773720",
@@ -232,7 +232,7 @@
   {
     "playerId": "19583686",
     "username": "Raxlyr",
-    "kills": 546
+    "kills": 550
   },
   {
     "playerId": "11769746",
@@ -307,7 +307,7 @@
   {
     "playerId": "20297710",
     "username": "KD419",
-    "kills": 348
+    "kills": 349
   },
   {
     "playerId": "22780555",
@@ -317,7 +317,7 @@
   {
     "playerId": "22479485",
     "username": "-_purup_-",
-    "kills": 264
+    "kills": 271
   },
   {
     "playerId": "21673346",
@@ -325,13 +325,18 @@
     "kills": 246
   },
   {
+    "playerId": "21178768",
+    "username": "ISAH",
+    "kills": 242
+  },
+  {
     "playerId": "22066578",
     "username": "job",
     "kills": 242
   },
   {
-    "playerId": "21178768",
-    "username": "ISAH",
+    "playerId": "21940268",
+    "username": "nownow",
     "kills": 231
   },
   {
@@ -362,11 +367,6 @@
   {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
-    "kills": 205
-  },
-  {
-    "playerId": "21940268",
-    "username": "nownow",
     "kills": 205
   },
   {
@@ -490,14 +490,14 @@
     "kills": 83
   },
   {
+    "playerId": "22053927",
+    "username": "Cozy",
+    "kills": 78
+  },
+  {
     "playerId": "22845692",
     "username": "vincible",
     "kills": 74
-  },
-  {
-    "playerId": "22053927",
-    "username": "Cozy",
-    "kills": 73
   },
   {
     "playerId": "6919151",
@@ -707,6 +707,11 @@
   {
     "playerId": "14891464",
     "username": "onion",
+    "kills": 10
+  },
+  {
+    "playerId": "19848905",
+    "username": "8Rax",
     "kills": 10
   },
   {
@@ -1247,11 +1252,6 @@
   {
     "playerId": "9857606",
     "username": "Ira",
-    "kills": 0
-  },
-  {
-    "playerId": "19848905",
-    "username": "8Rax",
     "kills": 0
   },
   {
