@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 35483,
-    "lastKill": "2026-12-27 06:28:23"
+    "kills": 35668,
+    "lastKill": "2026-12-27 07:29:04"
   },
   {
     "playerId": "22710399",
@@ -14,8 +14,8 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 3983,
-    "lastKill": "2026-12-27 06:28:23"
+    "kills": 4004,
+    "lastKill": "2026-12-27 07:29:04"
   },
   {
     "playerId": "8590474",
@@ -198,6 +198,18 @@
     "lastKill": "2026-12-26 20:49:04"
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 415,
+    "lastKill": "2026-12-27 07:29:04"
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 409,
+    "lastKill": "2026-12-27 07:29:04"
+  },
+  {
     "playerId": "23018256",
     "username": "Zixiy",
     "kills": 404,
@@ -208,18 +220,6 @@
     "username": "CHITO",
     "kills": 389,
     "lastKill": "2026-12-22 12:18:38"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 365,
-    "lastKill": "2026-12-27 00:39:10"
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 359,
-    "lastKill": "2026-12-25 14:42:23"
   },
   {
     "playerId": "12222122",
@@ -640,6 +640,12 @@
     "username": "Mittu",
     "kills": 2,
     "lastKill": "2026-12-21 11:54:26"
+  },
+  {
+    "playerId": "22950287",
+    "username": "WiIIyWonkaBar",
+    "kills": 2,
+    "lastKill": "2026-12-27 07:29:04"
   },
   {
     "playerId": "22752688",
@@ -1568,12 +1574,6 @@
   {
     "playerId": "1975096",
     "username": "AL_B_SURE",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22950287",
-    "username": "WiIIyWonkaBar",
     "kills": 0,
     "lastKill": null
   }

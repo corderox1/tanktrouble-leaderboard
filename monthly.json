@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 161445,
-    "lastKill": "2026-12-27 06:28:23"
+    "kills": 161630,
+    "lastKill": "2026-12-27 07:29:04"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 14182,
-    "lastKill": "2026-12-27 06:28:23"
+    "kills": 14203,
+    "lastKill": "2026-12-27 07:29:04"
   },
   {
     "playerId": "14892840",
@@ -210,16 +210,16 @@
     "lastKill": "2026-12-26 11:03:59"
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 1584,
+    "lastKill": "2026-12-27 07:29:04"
+  },
+  {
     "playerId": "21103294",
     "username": "FATAI169",
     "kills": 1572,
     "lastKill": "2026-12-22 13:14:25"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 1540,
-    "lastKill": "2026-12-27 00:39:10"
   },
   {
     "playerId": "8408190",
@@ -236,8 +236,8 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 1410,
-    "lastKill": "2026-12-25 14:42:23"
+    "kills": 1466,
+    "lastKill": "2026-12-27 07:29:04"
   },
   {
     "playerId": "21452912",
@@ -912,6 +912,12 @@
     "lastKill": "2026-12-21 11:54:26"
   },
   {
+    "playerId": "22950287",
+    "username": "WiIIyWonkaBar",
+    "kills": 2,
+    "lastKill": "2026-12-27 07:29:04"
+  },
+  {
     "playerId": "13819102",
     "username": "Sir-Nightmare",
     "kills": 1,
@@ -1568,12 +1574,6 @@
   {
     "playerId": "1975096",
     "username": "AL_B_SURE",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22950287",
-    "username": "WiIIyWonkaBar",
     "kills": 0,
     "lastKill": null
   }
