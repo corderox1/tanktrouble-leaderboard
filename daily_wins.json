@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 942
+    "kills": 1132
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 279
+    "kills": 296
   },
   {
     "playerId": "1185396",
@@ -20,29 +20,44 @@
     "kills": 90
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 41
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 34
+  },
+  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 30
   },
   {
-    "playerId": "22757188",
-    "username": "Master_T-54",
+    "playerId": "20269995",
+    "username": "Rapid",
     "kills": 29
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 28
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 22
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 17
+    "kills": 27
+  },
+  {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 24
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 24
+  },
+  {
+    "playerId": "19583686",
+    "username": "Raxlyr",
+    "kills": 21
   },
   {
     "playerId": "21098942",
@@ -57,11 +72,6 @@
   {
     "playerId": "12107881",
     "username": "Jaw",
-    "kills": 15
-  },
-  {
-    "playerId": "19583686",
-    "username": "Raxlyr",
     "kills": 15
   },
   {
@@ -95,9 +105,24 @@
     "kills": 11
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 11
+  },
+  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 9
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 9
+  },
+  {
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 6
   },
   {
     "playerId": "19138057",
@@ -108,6 +133,21 @@
     "playerId": "14617724",
     "username": "Astra",
     "kills": 2
+  },
+  {
+    "playerId": "20843843",
+    "username": "Dark-Reaper99",
+    "kills": 2
+  },
+  {
+    "playerId": "22950287",
+    "username": "WiIIyWonkaBar",
+    "kills": 2
+  },
+  {
+    "playerId": "20297710",
+    "username": "KD419",
+    "kills": 1
   },
   {
     "playerId": "22710399",
@@ -200,11 +240,6 @@
     "kills": 0
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 0
-  },
-  {
     "playerId": "20621274",
     "username": "ttw",
     "kills": 0
@@ -272,11 +307,6 @@
   {
     "playerId": "21109495",
     "username": "Yaghoubi",
-    "kills": 0
-  },
-  {
-    "playerId": "20297710",
-    "username": "KD419",
     "kills": 0
   },
   {
@@ -425,11 +455,6 @@
     "kills": 0
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 0
-  },
-  {
     "playerId": "16092601",
     "username": "fyrenado",
     "kills": 0
@@ -477,11 +502,6 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 0
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
     "kills": 0
   },
   {
@@ -1030,11 +1050,6 @@
     "kills": 0
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 0
-  },
-  {
     "playerId": "22735235",
     "username": "wo0",
     "kills": 0
@@ -1047,16 +1062,6 @@
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 0
-  },
-  {
-    "playerId": "20843843",
-    "username": "Dark-Reaper99",
-    "kills": 0
-  },
-  {
-    "playerId": "4201869",
-    "username": "dvi9311",
     "kills": 0
   },
   {
@@ -1302,11 +1307,6 @@
   {
     "playerId": "1975096",
     "username": "AL_B_SURE",
-    "kills": 0
-  },
-  {
-    "playerId": "22950287",
-    "username": "WiIIyWonkaBar",
     "kills": 0
   },
   {
