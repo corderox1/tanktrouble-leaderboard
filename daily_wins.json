@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2216
+    "kills": 2406
   },
   {
     "playerId": "22902607",
@@ -12,12 +12,17 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 155
+    "kills": 175
   },
   {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 139
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 134
   },
   {
     "playerId": "22472796",
@@ -52,11 +57,16 @@
   {
     "playerId": "4201869",
     "username": "dvi9311",
-    "kills": 76
+    "kills": 79
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 77
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
     "kills": 61
   },
   {
@@ -90,11 +100,6 @@
     "kills": 34
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 31
-  },
-  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 30
@@ -105,18 +110,23 @@
     "kills": 30
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 25
+  },
+  {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 24
   },
   {
-    "playerId": "22479485",
-    "username": "-_purup_-",
-    "kills": 20
+    "playerId": "20375730",
+    "username": "Dangel",
+    "kills": 21
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
+    "playerId": "22479485",
+    "username": "-_purup_-",
     "kills": 20
   },
   {
@@ -150,6 +160,11 @@
     "kills": 14
   },
   {
+    "playerId": "17629928",
+    "username": "Atomic",
+    "kills": 14
+  },
+  {
     "playerId": "22066578",
     "username": "job",
     "kills": 14
@@ -160,6 +175,16 @@
     "kills": 13
   },
   {
+    "playerId": "3660774",
+    "username": "Sc4r",
+    "kills": 13
+  },
+  {
+    "playerId": "22042037",
+    "username": "N-A",
+    "kills": 13
+  },
+  {
     "playerId": "1975096",
     "username": "AL_B_SURE",
     "kills": 13
@@ -167,11 +192,6 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 12
-  },
-  {
-    "playerId": "22042037",
-    "username": "N-A",
     "kills": 12
   },
   {
@@ -200,16 +220,6 @@
     "kills": 9
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 8
-  },
-  {
-    "playerId": "3660774",
-    "username": "Sc4r",
-    "kills": 5
-  },
-  {
     "playerId": "20297710",
     "username": "KD419",
     "kills": 4
@@ -218,6 +228,11 @@
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 4
+  },
+  {
+    "playerId": "22710399",
+    "username": "Corderox1",
+    "kills": 3
   },
   {
     "playerId": "19425584",
@@ -248,11 +263,6 @@
     "playerId": "1145079",
     "username": "purup",
     "kills": 1
-  },
-  {
-    "playerId": "22710399",
-    "username": "Corderox1",
-    "kills": 0
   },
   {
     "playerId": "10132007",
@@ -297,11 +307,6 @@
   {
     "playerId": "19691813",
     "username": "Jhxjan",
-    "kills": 0
-  },
-  {
-    "playerId": "20375730",
-    "username": "Dangel",
     "kills": 0
   },
   {
@@ -917,11 +922,6 @@
   {
     "playerId": "635946",
     "username": "iNf4MouS",
-    "kills": 0
-  },
-  {
-    "playerId": "17629928",
-    "username": "Atomic",
     "kills": 0
   },
   {
