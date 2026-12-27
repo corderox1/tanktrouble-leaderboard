@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35576443,
-    "kills": 44765628,
-    "deaths": 42335147,
-    "suicides": 9493445,
+    "victories": 35576554,
+    "kills": 44765738,
+    "deaths": 42335322,
+    "suicides": 9493479,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1415,7 +1415,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1610558160,
-    "lastLogin": 1798317127,
+    "lastLogin": 1798331958,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1472,10 +1472,10 @@
   {
     "playerId": "3660774",
     "username": "Sc4r",
-    "victories": 69909,
-    "kills": 115952,
-    "deaths": 121516,
-    "suicides": 26677,
+    "victories": 69932,
+    "kills": 116001,
+    "deaths": 121558,
+    "suicides": 26687,
     "experience": 11078,
     "surrenders": 0,
     "turretColour": {
@@ -1513,7 +1513,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1526083311,
-    "lastLogin": 1798316645,
+    "lastLogin": 1798329986,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -3277,7 +3277,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1354345150,
-    "lastLogin": 1798312645,
+    "lastLogin": 1798332221,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67767,
-    "kills": 143349,
-    "deaths": 101994,
-    "suicides": 31578,
+    "victories": 67799,
+    "kills": 143448,
+    "deaths": 102046,
+    "suicides": 31593,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4020,10 +4020,10 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "victories": 63663,
-    "kills": 108779,
-    "deaths": 110667,
-    "suicides": 29051,
+    "victories": 63695,
+    "kills": 108833,
+    "deaths": 110751,
+    "suicides": 29079,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4069,10 +4069,10 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "victories": 9862,
-    "kills": 15259,
-    "deaths": 12443,
-    "suicides": 2582,
+    "victories": 9878,
+    "kills": 15293,
+    "deaths": 12468,
+    "suicides": 2587,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4110,7 +4110,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1766801701,
-    "lastLogin": 1798323077,
+    "lastLogin": 1798330937,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -4698,7 +4698,7 @@
     "guest": false,
     "gmLevel": 6,
     "created": 1379254903,
-    "lastLogin": 1798107462,
+    "lastLogin": 1798332112,
     "banned": false,
     "usernameApproved": true,
     "country": "GB"
@@ -7981,7 +7981,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1760471943,
-    "lastLogin": 1798319364,
+    "lastLogin": 1798330378,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8912,7 +8912,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1769621620,
-    "lastLogin": 1798247871,
+    "lastLogin": 1798331531,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8969,10 +8969,10 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "victories": 20437,
-    "kills": 27881,
-    "deaths": 17697,
-    "suicides": 6783,
+    "victories": 20474,
+    "kills": 27921,
+    "deaths": 17729,
+    "suicides": 6799,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9116,10 +9116,10 @@
   {
     "playerId": "22042037",
     "username": "N-A",
-    "victories": 663,
-    "kills": 1153,
-    "deaths": 1960,
-    "suicides": 423,
+    "victories": 691,
+    "kills": 1187,
+    "deaths": 1989,
+    "suicides": 429,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9149,7 +9149,7 @@
     "badge": "0",
     "premium": false,
     "rank": 57,
-    "xp": 45880,
+    "xp": 47620,
     "beta": false,
     "verified": false,
     "newsSubscriber": false,
@@ -9157,7 +9157,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781195470,
-    "lastLogin": 1797971529,
+    "lastLogin": 1798331876,
     "banned": false,
     "usernameApproved": true,
     "country": null
