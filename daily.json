@@ -2,25 +2,25 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 545,
-    "lastKill": "2026-12-27 03:29:27"
+    "kills": 812,
+    "lastKill": "2026-12-27 04:29:14"
   },
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 161,
-    "lastKill": "2026-12-27 03:29:27"
+    "kills": 219,
+    "lastKill": "2026-12-27 04:29:14"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 192,
+    "lastKill": "2026-12-27 04:29:14"
   },
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
     "kills": 158,
-    "lastKill": "2026-12-27 03:29:27"
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 155,
     "lastKill": "2026-12-27 03:29:27"
   },
   {
@@ -70,6 +70,12 @@
     "username": "Astra",
     "kills": 16,
     "lastKill": "2026-12-27 01:34:26"
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 3,
+    "lastKill": "2026-12-27 04:29:14"
   },
   {
     "playerId": "22710399",
@@ -1052,12 +1058,6 @@
   {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
     "kills": 0,
     "lastKill": null
   },
