@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 128967
+    "kills": 129033
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 13846
+    "kills": 13864
   },
   {
     "playerId": "13173087",
@@ -52,12 +52,12 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 2128
+    "kills": 2137
   },
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
-    "kills": 2055
+    "kills": 2092
   },
   {
     "playerId": "14617724",
@@ -180,6 +180,11 @@
     "kills": 809
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 808
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 806
@@ -188,11 +193,6 @@
     "playerId": "8408190",
     "username": "Invader",
     "kills": 799
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 781
   },
   {
     "playerId": "19726920",
@@ -285,14 +285,14 @@
     "kills": 398
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 396
+  },
+  {
     "playerId": "20946847",
     "username": "3w0n2",
     "kills": 381
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 372
   },
   {
     "playerId": "3447584",
@@ -325,13 +325,13 @@
     "kills": 246
   },
   {
-    "playerId": "21178768",
-    "username": "ISAH",
-    "kills": 228
-  },
-  {
     "playerId": "22066578",
     "username": "job",
+    "kills": 231
+  },
+  {
+    "playerId": "21178768",
+    "username": "ISAH",
     "kills": 228
   },
   {
