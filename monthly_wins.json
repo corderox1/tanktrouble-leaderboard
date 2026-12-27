@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 128548
+    "kills": 128653
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 13608
+    "kills": 13650
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 4375
+    "kills": 4439
   },
   {
     "playerId": "14892840",
@@ -62,7 +62,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 1956
+    "kills": 1972
   },
   {
     "playerId": "22077521",
@@ -82,7 +82,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 1752
+    "kills": 1759
   },
   {
     "playerId": "4381511",
@@ -162,7 +162,7 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 858
+    "kills": 871
   },
   {
     "playerId": "4201869",
@@ -190,6 +190,11 @@
     "kills": 761
   },
   {
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 754
+  },
+  {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
     "kills": 753
@@ -203,11 +208,6 @@
     "playerId": "22716354",
     "username": "Alrighty_",
     "kills": 695
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
-    "kills": 667
   },
   {
     "playerId": "21452912",
@@ -237,7 +237,7 @@
   {
     "playerId": "1341685",
     "username": "supervolcano",
-    "kills": 479
+    "kills": 493
   },
   {
     "playerId": "9066291",
@@ -253,6 +253,11 @@
     "playerId": "19583686",
     "username": "Raxlyr",
     "kills": 447
+  },
+  {
+    "playerId": "3660774",
+    "username": "Sc4r",
+    "kills": 444
   },
   {
     "playerId": "20375730",
@@ -292,7 +297,7 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "kills": 356
+    "kills": 358
   },
   {
     "playerId": "19425584",
@@ -303,11 +308,6 @@
     "playerId": "20297710",
     "username": "KD419",
     "kills": 345
-  },
-  {
-    "playerId": "3660774",
-    "username": "Sc4r",
-    "kills": 333
   },
   {
     "playerId": "22780555",
@@ -752,6 +752,11 @@
   {
     "playerId": "20962476",
     "username": "Mittu",
+    "kills": 2
+  },
+  {
+    "playerId": "22976528",
+    "username": "Kill_me_Fast",
     "kills": 2
   },
   {
@@ -1280,11 +1285,6 @@
     "kills": 0
   },
   {
-    "playerId": "22976528",
-    "username": "Kill_me_Fast",
-    "kills": 0
-  },
-  {
     "playerId": "22977486",
     "username": "PRACTICE-MODE-BETA-VERSION",
     "kills": 0
@@ -1292,6 +1292,26 @@
   {
     "playerId": "5930113",
     "username": "kistianl3",
+    "kills": 0
+  },
+  {
+    "playerId": "1975096",
+    "username": "AL_B_SURE",
+    "kills": 0
+  },
+  {
+    "playerId": "22950287",
+    "username": "WiIIyWonkaBar",
+    "kills": 0
+  },
+  {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 0
+  },
+  {
+    "playerId": "22981907",
+    "username": "Learner",
     "kills": 0
   }
 ]

@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 571049,
-    "lastKill": "2026-12-26 22:43:41"
+    "kills": 571167,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 25364,
-    "lastKill": "2026-12-26 22:43:41"
+    "kills": 25501,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "14892840",
@@ -38,14 +38,14 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 13804,
-    "lastKill": "2026-12-26 22:43:41"
+    "kills": 13894,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 13491,
-    "lastKill": "2026-12-26 12:58:17"
+    "kills": 13519,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "22472796",
@@ -68,8 +68,8 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 10862,
-    "lastKill": "2026-12-26 22:43:41"
+    "kills": 10930,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "17629928",
@@ -210,22 +210,28 @@
     "lastKill": "2026-12-19 13:08:34"
   },
   {
+    "playerId": "3660774",
+    "username": "Sc4r",
+    "kills": 4620,
+    "lastKill": "2026-12-26 23:39:27"
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 4596,
     "lastKill": "2026-12-26 14:54:21"
   },
   {
-    "playerId": "3660774",
-    "username": "Sc4r",
-    "kills": 4504,
-    "lastKill": "2026-12-26 22:43:41"
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 4385,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 4338,
-    "lastKill": "2026-12-26 19:49:05"
+    "kills": 4371,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "706234",
@@ -238,12 +244,6 @@
     "username": "Mandilindors",
     "kills": 4332,
     "lastKill": "2026-12-19 13:08:34"
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
-    "kills": 4297,
-    "lastKill": "2026-12-26 22:43:41"
   },
   {
     "playerId": "21103294",
@@ -516,6 +516,12 @@
     "lastKill": "2026-12-19 03:23:57"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 1126,
+    "lastKill": "2026-12-26 23:39:27"
+  },
+  {
     "playerId": "18985660",
     "username": "volodymyr77",
     "kills": 1107,
@@ -526,12 +532,6 @@
     "username": "Trizz",
     "kills": 1093,
     "lastKill": "2026-12-22 15:09:17"
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 1085,
-    "lastKill": "2026-12-26 22:43:41"
   },
   {
     "playerId": "10502780",
@@ -608,8 +608,8 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "kills": 741,
-    "lastKill": "2026-12-26 22:43:41"
+    "kills": 748,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "22066578",
@@ -1028,8 +1028,8 @@
   {
     "playerId": "6522800",
     "username": "Bowtie",
-    "kills": 76,
-    "lastKill": "2026-12-26 22:43:41"
+    "kills": 78,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "21739597",
@@ -1140,6 +1140,12 @@
     "lastKill": "2026-11-04 12:33:55"
   },
   {
+    "playerId": "22976528",
+    "username": "Kill_me_Fast",
+    "kills": 9,
+    "lastKill": "2026-12-26 23:39:27"
+  },
+  {
     "playerId": "10513943",
     "username": "GALAXYSNIPER",
     "kills": 7,
@@ -1168,6 +1174,12 @@
     "username": "Mittu",
     "kills": 3,
     "lastKill": "2026-12-21 11:54:26"
+  },
+  {
+    "playerId": "22981907",
+    "username": "Learner",
+    "kills": 3,
+    "lastKill": "2026-12-26 23:39:27"
   },
   {
     "playerId": "13819102",
@@ -1554,12 +1566,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22976528",
-    "username": "Kill_me_Fast",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22977486",
     "username": "PRACTICE-MODE-BETA-VERSION",
     "kills": 0,
@@ -1568,6 +1574,24 @@
   {
     "playerId": "5930113",
     "username": "kistianl3",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "1975096",
+    "username": "AL_B_SURE",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22950287",
+    "username": "WiIIyWonkaBar",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "22039066",
+    "username": "Prokatz",
     "kills": 0,
     "lastKill": null
   }
