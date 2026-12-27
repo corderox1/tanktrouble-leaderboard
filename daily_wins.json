@@ -1,23 +1,23 @@
 [
   {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 166
-  },
-  {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 142
+    "kills": 289
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 47
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 185
   },
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
-    "kills": 44
+    "kills": 90
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 87
   },
   {
     "playerId": "793356",
@@ -30,6 +30,16 @@
     "kills": 22
   },
   {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 14
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 14
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 12
@@ -40,19 +50,9 @@
     "kills": 11
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 9
-  },
-  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 9
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 3
   },
   {
     "playerId": "14617724",
