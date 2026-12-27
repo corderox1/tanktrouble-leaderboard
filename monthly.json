@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 160866,
-    "lastKill": "2026-12-27 04:29:14"
+    "kills": 161168,
+    "lastKill": "2026-12-27 05:28:37"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 14134,
-    "lastKill": "2026-12-27 04:29:14"
+    "kills": 14157,
+    "lastKill": "2026-12-27 05:28:37"
   },
   {
     "playerId": "14892840",
@@ -128,8 +128,8 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 2700,
-    "lastKill": "2026-12-27 04:29:14"
+    "kills": 2749,
+    "lastKill": "2026-12-27 05:28:37"
   },
   {
     "playerId": "6776098",
@@ -282,6 +282,12 @@
     "lastKill": "2026-12-21 17:43:30"
   },
   {
+    "playerId": "21956820",
+    "username": "KringeKing",
+    "kills": 1040,
+    "lastKill": "2026-12-27 05:28:37"
+  },
+  {
     "playerId": "21465536",
     "username": "Alternator",
     "kills": 1030,
@@ -292,12 +298,6 @@
     "username": "supervolcano",
     "kills": 995,
     "lastKill": "2026-12-27 01:34:26"
-  },
-  {
-    "playerId": "21956820",
-    "username": "KringeKing",
-    "kills": 980,
-    "lastKill": "2026-12-26 20:49:04"
   },
   {
     "playerId": "22666818",
@@ -360,6 +360,12 @@
     "lastKill": "2026-12-26 11:03:59"
   },
   {
+    "playerId": "19583686",
+    "username": "Raxlyr",
+    "kills": 577,
+    "lastKill": "2026-12-27 05:28:37"
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 576,
@@ -370,12 +376,6 @@
     "username": "_Eddie_",
     "kills": 562,
     "lastKill": "2026-12-25 09:58:36"
-  },
-  {
-    "playerId": "19583686",
-    "username": "Raxlyr",
-    "kills": 544,
-    "lastKill": "2026-12-22 12:18:38"
   },
   {
     "playerId": "21178768",
@@ -438,16 +438,16 @@
     "lastKill": "2026-12-15 06:28:11"
   },
   {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 394,
+    "lastKill": "2026-12-27 05:28:37"
+  },
+  {
     "playerId": "20011985",
     "username": "BroUrDed",
     "kills": 394,
     "lastKill": "2026-12-25 18:37:22"
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 364,
-    "lastKill": "2026-12-26 11:03:59"
   },
   {
     "playerId": "706234",
@@ -904,6 +904,12 @@
     "username": "Mittu",
     "kills": 2,
     "lastKill": "2026-12-21 11:54:26"
+  },
+  {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 2,
+    "lastKill": "2026-12-27 05:28:37"
   },
   {
     "playerId": "13819102",
@@ -1568,12 +1574,6 @@
   {
     "playerId": "22950287",
     "username": "WiIIyWonkaBar",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22039066",
-    "username": "Prokatz",
     "kills": 0,
     "lastKill": null
   }
