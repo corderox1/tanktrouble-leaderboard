@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 458172
+    "kills": 458317
   },
   {
     "playerId": "13173087",
@@ -47,7 +47,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 7585
+    "kills": 7589
   },
   {
     "playerId": "22472796",
@@ -57,7 +57,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 6912
+    "kills": 6927
   },
   {
     "playerId": "17629928",
@@ -422,7 +422,7 @@
   {
     "playerId": "1341685",
     "username": "supervolcano",
-    "kills": 800
+    "kills": 810
   },
   {
     "playerId": "10502780",
@@ -442,7 +442,7 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 625
+    "kills": 651
   },
   {
     "playerId": "19583686",
@@ -465,6 +465,11 @@
     "kills": 599
   },
   {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 584
+  },
+  {
     "playerId": "3147484",
     "username": "Lichen",
     "kills": 582
@@ -473,11 +478,6 @@
     "playerId": "22479485",
     "username": "-_purup_-",
     "kills": 575
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 573
   },
   {
     "playerId": "793356",
@@ -570,6 +570,11 @@
     "kills": 339
   },
   {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 308
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 297
@@ -578,11 +583,6 @@
     "playerId": "12331664",
     "username": "Reds",
     "kills": 295
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 293
   },
   {
     "playerId": "21609912",
@@ -690,6 +690,11 @@
     "kills": 166
   },
   {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 166
+  },
+  {
     "playerId": "22915824",
     "username": "Perfectionist",
     "kills": 165
@@ -708,11 +713,6 @@
     "playerId": "18969891",
     "username": "AlmaMater",
     "kills": 145
-  },
-  {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 144
   },
   {
     "playerId": "22081323",
@@ -900,6 +900,11 @@
     "kills": 21
   },
   {
+    "playerId": "1975096",
+    "username": "AL_B_SURE",
+    "kills": 21
+  },
+  {
     "playerId": "9156179",
     "username": "EHS",
     "kills": 18
@@ -917,11 +922,6 @@
   {
     "playerId": "499659",
     "username": "foxter",
-    "kills": 13
-  },
-  {
-    "playerId": "1975096",
-    "username": "AL_B_SURE",
     "kills": 13
   },
   {

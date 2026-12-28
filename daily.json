@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3807,
-    "lastKill": "2026-12-28 13:40:46"
+    "kills": 4014,
+    "lastKill": "2026-12-28 14:39:50"
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 433,
+    "lastKill": "2026-12-28 14:39:50"
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 392,
     "lastKill": "2026-12-28 11:43:33"
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 369,
-    "lastKill": "2026-12-28 13:40:46"
   },
   {
     "playerId": "22902607",
@@ -36,6 +36,12 @@
     "lastKill": "2026-12-28 13:40:46"
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 201,
+    "lastKill": "2026-12-28 14:39:50"
+  },
+  {
     "playerId": "1950197",
     "username": "Spiros04",
     "kills": 197,
@@ -48,10 +54,10 @@
     "lastKill": "2026-12-28 13:40:46"
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 167,
-    "lastKill": "2026-12-28 13:40:46"
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 174,
+    "lastKill": "2026-12-28 14:39:50"
   },
   {
     "playerId": "20666777",
@@ -66,10 +72,16 @@
     "lastKill": "2026-12-28 13:40:46"
   },
   {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 159,
-    "lastKill": "2026-12-28 13:40:46"
+    "playerId": "20111777",
+    "username": "Trizz",
+    "kills": 154,
+    "lastKill": "2026-12-28 14:39:50"
+  },
+  {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 149,
+    "lastKill": "2026-12-28 14:39:50"
   },
   {
     "playerId": "8590474",
@@ -84,22 +96,16 @@
     "lastKill": "2026-12-28 12:44:21"
   },
   {
-    "playerId": "20111777",
-    "username": "Trizz",
-    "kills": 132,
-    "lastKill": "2026-12-28 13:40:46"
-  },
-  {
     "playerId": "20946847",
     "username": "3w0n2",
     "kills": 126,
     "lastKill": "2026-12-28 12:44:21"
   },
   {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 115,
-    "lastKill": "2026-12-28 04:00:11"
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 96,
+    "lastKill": "2026-12-28 14:39:50"
   },
   {
     "playerId": "13173087",
@@ -123,12 +129,6 @@
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 76,
-    "lastKill": "2026-12-28 13:40:46"
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 69,
     "lastKill": "2026-12-28 13:40:46"
   },
   {
@@ -160,6 +160,12 @@
     "username": "nownow",
     "kills": 37,
     "lastKill": "2026-12-28 13:40:46"
+  },
+  {
+    "playerId": "1975096",
+    "username": "AL_B_SURE",
+    "kills": 32,
+    "lastKill": "2026-12-28 14:39:50"
   },
   {
     "playerId": "9066291",
@@ -1562,12 +1568,6 @@
   {
     "playerId": "23018256",
     "username": "Zixiy",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "1975096",
-    "username": "AL_B_SURE",
     "kills": 0,
     "lastKill": null
   },

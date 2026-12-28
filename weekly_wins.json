@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2852
+    "kills": 2997
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 219
+    "kills": 234
   },
   {
     "playerId": "22472796",
@@ -22,7 +22,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 148
+    "kills": 152
   },
   {
     "playerId": "13173087",
@@ -50,6 +50,16 @@
     "kills": 84
   },
   {
+    "playerId": "20111777",
+    "username": "Trizz",
+    "kills": 80
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 76
+  },
+  {
     "playerId": "12222122",
     "username": "--Eddie--",
     "kills": 75
@@ -70,9 +80,14 @@
     "kills": 67
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
+    "playerId": "22066578",
+    "username": "job",
     "kills": 66
+  },
+  {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 63
   },
   {
     "playerId": "22479485",
@@ -80,23 +95,13 @@
     "kills": 62
   },
   {
-    "playerId": "20111777",
-    "username": "Trizz",
-    "kills": 54
-  },
-  {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 51
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 45
   },
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 41
-  },
-  {
-    "playerId": "22039066",
-    "username": "Prokatz",
     "kills": 41
   },
   {
@@ -113,11 +118,6 @@
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 35
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 34
   },
   {
     "playerId": "3990108",
@@ -153,6 +153,11 @@
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 10
+  },
+  {
+    "playerId": "1975096",
+    "username": "AL_B_SURE",
+    "kills": 8
   },
   {
     "playerId": "21178768",
@@ -1302,11 +1307,6 @@
   {
     "playerId": "23018256",
     "username": "Zixiy",
-    "kills": 0
-  },
-  {
-    "playerId": "1975096",
-    "username": "AL_B_SURE",
     "kills": 0
   },
   {
