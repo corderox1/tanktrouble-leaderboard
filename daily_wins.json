@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3251
+    "kills": 3584
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 283
+    "kills": 352
   },
   {
     "playerId": "22472796",
@@ -27,7 +27,12 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 136
+    "kills": 139
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 125
   },
   {
     "playerId": "21508277",
@@ -40,24 +45,19 @@
     "kills": 104
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 98
-  },
-  {
     "playerId": "1950197",
     "username": "Spiros04",
     "kills": 96
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 85
+  },
+  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 81
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 79
   },
   {
     "playerId": "1341685",
@@ -75,6 +75,11 @@
     "kills": 72
   },
   {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 68
+  },
+  {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 67
@@ -85,14 +90,14 @@
     "kills": 66
   },
   {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 63
-  },
-  {
     "playerId": "22479485",
     "username": "-_purup_-",
     "kills": 62
+  },
+  {
+    "playerId": "16736853",
+    "username": "Saucy",
+    "kills": 46
   },
   {
     "playerId": "21098942",
@@ -120,6 +125,11 @@
     "kills": 35
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 29
+  },
+  {
     "playerId": "3990108",
     "username": "Mandilindors",
     "kills": 24
@@ -143,11 +153,6 @@
     "playerId": "1975096",
     "username": "AL_B_SURE",
     "kills": 15
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 12
   },
   {
     "playerId": "22047175",
@@ -180,9 +185,19 @@
     "kills": 4
   },
   {
+    "playerId": "19425584",
+    "username": "_Eddie_",
+    "kills": 3
+  },
+  {
     "playerId": "21673346",
     "username": "KaneKalon",
     "kills": 3
+  },
+  {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 2
   },
   {
     "playerId": "8779272",
@@ -252,11 +267,6 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 0
-  },
-  {
-    "playerId": "19425584",
-    "username": "_Eddie_",
     "kills": 0
   },
   {
@@ -442,11 +452,6 @@
   {
     "playerId": "19068893",
     "username": "YahyatheBest",
-    "kills": 0
-  },
-  {
-    "playerId": "16736853",
-    "username": "Saucy",
     "kills": 0
   },
   {
@@ -1107,11 +1112,6 @@
   {
     "playerId": "8870546",
     "username": "Bleed",
-    "kills": 0
-  },
-  {
-    "playerId": "2885724",
-    "username": "Tankyy",
     "kills": 0
   },
   {
