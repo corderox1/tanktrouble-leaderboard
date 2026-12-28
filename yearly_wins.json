@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 454198
+    "kills": 454239
   },
   {
     "playerId": "13173087",
@@ -47,7 +47,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 7295
+    "kills": 7320
   },
   {
     "playerId": "22472796",
@@ -67,12 +67,12 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 6150
+    "kills": 6203
   },
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 5831
+    "kills": 5835
   },
   {
     "playerId": "22077521",
@@ -157,7 +157,7 @@
   {
     "playerId": "8408190",
     "username": "Invader",
-    "kills": 2775
+    "kills": 2777
   },
   {
     "playerId": "3660774",
@@ -387,7 +387,7 @@
   {
     "playerId": "21940268",
     "username": "nownow",
-    "kills": 947
+    "kills": 955
   },
   {
     "playerId": "21109495",
@@ -472,7 +472,7 @@
   {
     "playerId": "3147484",
     "username": "Lichen",
-    "kills": 526
+    "kills": 533
   },
   {
     "playerId": "22056849",
@@ -485,14 +485,14 @@
     "kills": 513
   },
   {
+    "playerId": "1001669",
+    "username": "Mud",
+    "kills": 501
+  },
+  {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
     "kills": 500
-  },
-  {
-    "playerId": "1001669",
-    "username": "Mud",
-    "kills": 499
   },
   {
     "playerId": "20644558",
@@ -520,6 +520,11 @@
     "kills": 437
   },
   {
+    "playerId": "3162693",
+    "username": "commander",
+    "kills": 435
+  },
+  {
     "playerId": "1145079",
     "username": "purup",
     "kills": 433
@@ -533,11 +538,6 @@
     "playerId": "23018256",
     "username": "Zixiy",
     "kills": 429
-  },
-  {
-    "playerId": "3162693",
-    "username": "commander",
-    "kills": 418
   },
   {
     "playerId": "3447584",
