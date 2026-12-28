@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 135458
+    "kills": 135604
   },
   {
     "playerId": "22902607",
@@ -12,7 +12,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 6275
+    "kills": 6285
   },
   {
     "playerId": "8590474",
@@ -35,14 +35,14 @@
     "kills": 2757
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 2665
+  },
+  {
     "playerId": "22105718",
     "username": "Escape",
     "kills": 2642
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
-    "kills": 2588
   },
   {
     "playerId": "21601349",
@@ -52,12 +52,12 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 2527
+    "kills": 2552
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 2344
+    "kills": 2353
   },
   {
     "playerId": "8343413",
@@ -112,7 +112,7 @@
   {
     "playerId": "20269995",
     "username": "Rapid",
-    "kills": 1343
+    "kills": 1353
   },
   {
     "playerId": "6776098",
@@ -137,12 +137,12 @@
   {
     "playerId": "2574833",
     "username": "voloding",
-    "kills": 1059
+    "kills": 1066
   },
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 1017
+    "kills": 1020
   },
   {
     "playerId": "18108574",
@@ -207,7 +207,7 @@
   {
     "playerId": "1341685",
     "username": "supervolcano",
-    "kills": 705
+    "kills": 714
   },
   {
     "playerId": "22716354",
@@ -272,7 +272,7 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "kills": 433
+    "kills": 441
   },
   {
     "playerId": "23018256",
@@ -317,7 +317,7 @@
   {
     "playerId": "21940268",
     "username": "nownow",
-    "kills": 298
+    "kills": 326
   },
   {
     "playerId": "22780555",
@@ -327,17 +327,17 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 260
+    "kills": 293
+  },
+  {
+    "playerId": "20111777",
+    "username": "Trizz",
+    "kills": 285
   },
   {
     "playerId": "21178768",
     "username": "ISAH",
     "kills": 250
-  },
-  {
-    "playerId": "20111777",
-    "username": "Trizz",
-    "kills": 249
   },
   {
     "playerId": "21673346",
@@ -385,6 +385,11 @@
     "kills": 193
   },
   {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 178
+  },
+  {
     "playerId": "8084329",
     "username": "Cicada3301",
     "kills": 178
@@ -393,11 +398,6 @@
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 174
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 172
   },
   {
     "playerId": "3923647",
