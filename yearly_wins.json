@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 456845
+    "kills": 457139
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 14330
+    "kills": 14345
   },
   {
     "playerId": "14892840",
@@ -52,7 +52,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 7288
+    "kills": 7300
   },
   {
     "playerId": "14617724",
@@ -117,7 +117,7 @@
   {
     "playerId": "20269995",
     "username": "Rapid",
-    "kills": 3767
+    "kills": 3772
   },
   {
     "playerId": "22105718",
@@ -222,7 +222,7 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 2008
+    "kills": 2019
   },
   {
     "playerId": "2885724",
@@ -310,6 +310,11 @@
     "kills": 1390
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 1333
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 1323
@@ -318,11 +323,6 @@
     "playerId": "19173281",
     "username": "citicaca",
     "kills": 1320
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 1298
   },
   {
     "playerId": "22845692",
@@ -467,12 +467,12 @@
   {
     "playerId": "20111777",
     "username": "Trizz",
-    "kills": 571
+    "kills": 573
   },
   {
     "playerId": "22479485",
     "username": "-_purup_-",
-    "kills": 566
+    "kills": 568
   },
   {
     "playerId": "21098942",
@@ -600,13 +600,13 @@
     "kills": 252
   },
   {
-    "playerId": "15878197",
-    "username": "kamarov",
-    "kills": 242
-  },
-  {
     "playerId": "22066578",
     "username": "job",
+    "kills": 248
+  },
+  {
+    "playerId": "15878197",
+    "username": "kamarov",
     "kills": 242
   },
   {
@@ -890,6 +890,11 @@
     "kills": 22
   },
   {
+    "playerId": "22950287",
+    "username": "WiIIyWonkaBar",
+    "kills": 22
+  },
+  {
     "playerId": "22922068",
     "username": "Larper",
     "kills": 21
@@ -997,11 +1002,6 @@
   {
     "playerId": "8870656",
     "username": "Dont_kill_me",
-    "kills": 3
-  },
-  {
-    "playerId": "22950287",
-    "username": "WiIIyWonkaBar",
     "kills": 3
   },
   {
