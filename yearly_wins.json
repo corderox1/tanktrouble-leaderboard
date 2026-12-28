@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 456531
+    "kills": 456845
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 14292
+    "kills": 14330
   },
   {
     "playerId": "14892840",
@@ -47,12 +47,12 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 7437
+    "kills": 7454
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 7232
+    "kills": 7288
   },
   {
     "playerId": "14617724",
@@ -67,7 +67,7 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "kills": 6252
+    "kills": 6256
   },
   {
     "playerId": "4381511",
@@ -137,7 +137,7 @@
   {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
-    "kills": 3454
+    "kills": 3472
   },
   {
     "playerId": "2574833",
@@ -172,12 +172,17 @@
   {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 2623
+    "kills": 2662
   },
   {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 2473
+  },
+  {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 2445
   },
   {
     "playerId": "11769746",
@@ -188,11 +193,6 @@
     "playerId": "706234",
     "username": "yxngdebz",
     "kills": 2407
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 2370
   },
   {
     "playerId": "6776098",
@@ -222,7 +222,7 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 2000
+    "kills": 2008
   },
   {
     "playerId": "2885724",
@@ -400,14 +400,14 @@
     "kills": 889
   },
   {
+    "playerId": "21673346",
+    "username": "KaneKalon",
+    "kills": 857
+  },
+  {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
     "kills": 856
-  },
-  {
-    "playerId": "21673346",
-    "username": "KaneKalon",
-    "kills": 854
   },
   {
     "playerId": "10523030",
@@ -457,7 +457,7 @@
   {
     "playerId": "22047175",
     "username": "biscuit",
-    "kills": 588
+    "kills": 599
   },
   {
     "playerId": "3147484",
@@ -472,7 +472,7 @@
   {
     "playerId": "22479485",
     "username": "-_purup_-",
-    "kills": 539
+    "kills": 566
   },
   {
     "playerId": "21098942",
@@ -1000,6 +1000,11 @@
     "kills": 3
   },
   {
+    "playerId": "22950287",
+    "username": "WiIIyWonkaBar",
+    "kills": 3
+  },
+  {
     "playerId": "19635407",
     "username": "Mashin",
     "kills": 2
@@ -1012,11 +1017,6 @@
   {
     "playerId": "22976528",
     "username": "Kill_me_Fast",
-    "kills": 2
-  },
-  {
-    "playerId": "22950287",
-    "username": "WiIIyWonkaBar",
     "kills": 2
   },
   {
