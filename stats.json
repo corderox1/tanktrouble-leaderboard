@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35580906,
-    "kills": 44771874,
-    "deaths": 42343102,
-    "suicides": 9494939,
+    "victories": 35580948,
+    "kills": 44772012,
+    "deaths": 42343297,
+    "suicides": 9494979,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1268,7 +1268,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1585761105,
-    "lastLogin": 1798425782,
+    "lastLogin": 1798427084,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -1513,7 +1513,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1526083311,
-    "lastLogin": 1798426324,
+    "lastLogin": 1798427814,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67830,
-    "kills": 143541,
-    "deaths": 102124,
-    "suicides": 31615,
+    "victories": 67836,
+    "kills": 143552,
+    "deaths": 102127,
+    "suicides": 31617,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -6764,10 +6764,10 @@
   {
     "playerId": "1341685",
     "username": "supervolcano",
-    "victories": 55039,
-    "kills": 82464,
-    "deaths": 58122,
-    "suicides": 14488,
+    "victories": 55074,
+    "kills": 82508,
+    "deaths": 58143,
+    "suicides": 14494,
     "experience": 246977,
     "surrenders": 0,
     "turretColour": {
@@ -6805,7 +6805,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1273792602,
-    "lastLogin": 1798420571,
+    "lastLogin": 1798429092,
     "banned": false,
     "usernameApproved": true,
     "country": "US"
@@ -9998,10 +9998,10 @@
   {
     "playerId": "793356",
     "username": "Antiserum",
-    "victories": 62350,
-    "kills": 113692,
-    "deaths": 114221,
-    "suicides": 37785,
+    "victories": 62360,
+    "kills": 113711,
+    "deaths": 114246,
+    "suicides": 37790,
     "experience": 14871,
     "surrenders": 0,
     "turretColour": {
