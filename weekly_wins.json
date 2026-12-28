@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 33854
+    "kills": 33967
   },
   {
     "playerId": "22902607",
@@ -37,7 +37,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 1082
+    "kills": 1124
   },
   {
     "playerId": "21508277",
@@ -67,7 +67,7 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 596
+    "kills": 623
   },
   {
     "playerId": "20666777",
@@ -120,6 +120,11 @@
     "kills": 317
   },
   {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 294
+  },
+  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 292
@@ -140,19 +145,14 @@
     "kills": 276
   },
   {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 273
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 270
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
-    "kills": 269
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 264
   },
   {
     "playerId": "9066291",
@@ -220,6 +220,11 @@
     "kills": 161
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 157
+  },
+  {
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 154
@@ -228,11 +233,6 @@
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 151
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 137
   },
   {
     "playerId": "1145079",
@@ -247,12 +247,12 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 124
+    "kills": 131
   },
   {
     "playerId": "3147484",
     "username": "Lichen",
-    "kills": 104
+    "kills": 114
   },
   {
     "playerId": "21103294",
@@ -273,6 +273,11 @@
     "playerId": "21614515",
     "username": "III__E-74__III",
     "kills": 96
+  },
+  {
+    "playerId": "3162693",
+    "username": "commander",
+    "kills": 88
   },
   {
     "playerId": "21098942",
@@ -320,11 +325,6 @@
     "kills": 60
   },
   {
-    "playerId": "3162693",
-    "username": "commander",
-    "kills": 59
-  },
-  {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
     "kills": 48
@@ -352,7 +352,7 @@
   {
     "playerId": "6522800",
     "username": "Bowtie",
-    "kills": 40
+    "kills": 41
   },
   {
     "playerId": "17629928",

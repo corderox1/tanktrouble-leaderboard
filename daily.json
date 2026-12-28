@@ -2,14 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4231,
-    "lastKill": "2026-12-27 18:09:36"
+    "kills": 4360,
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
     "kills": 683,
     "lastKill": "2026-12-27 13:18:41"
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 379,
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "1185396",
@@ -36,10 +42,10 @@
     "lastKill": "2026-12-27 18:09:36"
   },
   {
-    "playerId": "10794529",
-    "username": "interstellar",
-    "kills": 273,
-    "lastKill": "2026-12-27 18:09:36"
+    "playerId": "3162693",
+    "username": "commander",
+    "kills": 251,
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "22472796",
@@ -60,10 +66,10 @@
     "lastKill": "2026-12-27 18:09:36"
   },
   {
-    "playerId": "3162693",
-    "username": "commander",
-    "kills": 190,
-    "lastKill": "2026-12-27 18:09:36"
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 201,
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "19583686",
@@ -78,10 +84,10 @@
     "lastKill": "2026-12-27 03:29:27"
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 149,
-    "lastKill": "2026-12-27 18:09:36"
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 146,
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "22039066",
@@ -102,10 +108,10 @@
     "lastKill": "2026-12-27 12:19:22"
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 106,
-    "lastKill": "2026-12-27 15:13:56"
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 82,
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "20269995",
@@ -162,6 +168,12 @@
     "lastKill": "2026-12-27 05:28:37"
   },
   {
+    "playerId": "3147484",
+    "username": "Lichen",
+    "kills": 60,
+    "lastKill": "2026-12-27 19:08:47"
+  },
+  {
     "playerId": "8408190",
     "username": "Invader",
     "kills": 55,
@@ -178,12 +190,6 @@
     "username": "BroUrDed",
     "kills": 51,
     "lastKill": "2026-12-27 17:09:08"
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 49,
-    "lastKill": "2026-12-27 02:33:19"
   },
   {
     "playerId": "20666777",
@@ -228,22 +234,28 @@
     "lastKill": "2026-12-27 15:13:56"
   },
   {
-    "playerId": "3147484",
-    "username": "Lichen",
-    "kills": 26,
-    "lastKill": "2026-12-27 18:09:36"
-  },
-  {
     "playerId": "22066578",
     "username": "job",
     "kills": 26,
     "lastKill": "2026-12-27 03:29:27"
   },
   {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 22,
+    "lastKill": "2026-12-27 19:08:47"
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 22,
     "lastKill": "2026-12-27 14:14:27"
+  },
+  {
+    "playerId": "21452912",
+    "username": "x",
+    "kills": 21,
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "22479485",
@@ -336,10 +348,10 @@
     "lastKill": "2026-12-27 12:19:22"
   },
   {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
+    "playerId": "6522800",
+    "username": "Bowtie",
     "kills": 1,
-    "lastKill": "2026-12-27 18:09:36"
+    "lastKill": "2026-12-27 19:08:47"
   },
   {
     "playerId": "10132007",
@@ -482,12 +494,6 @@
   {
     "playerId": "21462355",
     "username": "PrehistoricPyroGhost",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21452912",
-    "username": "x",
     "kills": 0,
     "lastKill": null
   },
@@ -1508,12 +1514,6 @@
   {
     "playerId": "594011",
     "username": "herio",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "6522800",
-    "username": "Bowtie",
     "kills": 0,
     "lastKill": null
   },
