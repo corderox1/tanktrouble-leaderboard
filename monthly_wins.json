@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 141011
+    "kills": 141429
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 14638
+    "kills": 14658
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 5413
+    "kills": 5441
   },
   {
     "playerId": "14892840",
@@ -47,7 +47,7 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 2635
+    "kills": 2638
   },
   {
     "playerId": "14617724",
@@ -62,7 +62,7 @@
   {
     "playerId": "8343413",
     "username": "II-ATC-II",
-    "kills": 2156
+    "kills": 2157
   },
   {
     "playerId": "22077521",
@@ -72,7 +72,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 1918
+    "kills": 1920
   },
   {
     "playerId": "4381511",
@@ -112,7 +112,7 @@
   {
     "playerId": "20269995",
     "username": "Rapid",
-    "kills": 1382
+    "kills": 1387
   },
   {
     "playerId": "6776098",
@@ -237,7 +237,7 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 569
+    "kills": 580
   },
   {
     "playerId": "19583686",
@@ -327,7 +327,7 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 308
+    "kills": 309
   },
   {
     "playerId": "22780555",
@@ -337,7 +337,7 @@
   {
     "playerId": "22039066",
     "username": "Prokatz",
-    "kills": 258
+    "kills": 270
   },
   {
     "playerId": "21673346",
@@ -365,14 +365,14 @@
     "kills": 224
   },
   {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 221
+  },
+  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 212
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 211
   },
   {
     "playerId": "22706369",
@@ -407,6 +407,11 @@
   {
     "playerId": "21797119",
     "username": "SilentSpaceSergeant",
+    "kills": 174
+  },
+  {
+    "playerId": "19173281",
+    "username": "citicaca",
     "kills": 174
   },
   {
@@ -445,13 +450,13 @@
     "kills": 154
   },
   {
-    "playerId": "19173281",
-    "username": "citicaca",
-    "kills": 153
-  },
-  {
     "playerId": "22056849",
     "username": "Preww",
+    "kills": 150
+  },
+  {
+    "playerId": "22735235",
+    "username": "wo0",
     "kills": 150
   },
   {
@@ -463,11 +468,6 @@
     "playerId": "1950197",
     "username": "Spiros04",
     "kills": 144
-  },
-  {
-    "playerId": "22735235",
-    "username": "wo0",
-    "kills": 141
   },
   {
     "playerId": "20843843",
@@ -575,9 +575,19 @@
     "kills": 52
   },
   {
+    "playerId": "7936247",
+    "username": "98Flow",
+    "kills": 49
+  },
+  {
     "playerId": "12632496",
     "username": "Volta123",
     "kills": 45
+  },
+  {
+    "playerId": "19848905",
+    "username": "8Rax",
+    "kills": 40
   },
   {
     "playerId": "8779272",
@@ -705,11 +715,6 @@
     "kills": 13
   },
   {
-    "playerId": "7936247",
-    "username": "98Flow",
-    "kills": 12
-  },
-  {
     "playerId": "12946672",
     "username": "Agitate",
     "kills": 11
@@ -722,11 +727,6 @@
   {
     "playerId": "14891464",
     "username": "onion",
-    "kills": 10
-  },
-  {
-    "playerId": "19848905",
-    "username": "8Rax",
     "kills": 10
   },
   {

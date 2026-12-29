@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 8259
+    "kills": 8677
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 858
+    "kills": 886
   },
   {
     "playerId": "14617724",
@@ -17,7 +17,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 409
+    "kills": 429
   },
   {
     "playerId": "13173087",
@@ -27,12 +27,12 @@
   {
     "playerId": "10794529",
     "username": "interstellar",
-    "kills": 231
+    "kills": 234
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 213
+    "kills": 215
   },
   {
     "playerId": "21508277",
@@ -40,19 +40,19 @@
     "kills": 171
   },
   {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 167
+  },
+  {
     "playerId": "1185396",
     "username": "rhak",
     "kills": 156
   },
   {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 155
-  },
-  {
     "playerId": "19173281",
     "username": "citicaca",
-    "kills": 120
+    "kills": 141
   },
   {
     "playerId": "793356",
@@ -80,6 +80,11 @@
     "kills": 81
   },
   {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 77
+  },
+  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 76
@@ -105,9 +110,9 @@
     "kills": 72
   },
   {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 67
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 69
   },
   {
     "playerId": "20666777",
@@ -117,12 +122,7 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 66
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 64
+    "kills": 67
   },
   {
     "playerId": "22479485",
@@ -165,6 +165,16 @@
     "kills": 40
   },
   {
+    "playerId": "7936247",
+    "username": "98Flow",
+    "kills": 37
+  },
+  {
+    "playerId": "19848905",
+    "username": "8Rax",
+    "kills": 30
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 30
@@ -185,6 +195,11 @@
     "kills": 21
   },
   {
+    "playerId": "8343413",
+    "username": "II-ATC-II",
+    "kills": 19
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 18
@@ -192,11 +207,6 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 18
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
     "kills": 18
   },
   {
@@ -208,6 +218,11 @@
     "playerId": "1975096",
     "username": "AL_B_SURE",
     "kills": 15
+  },
+  {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 11
   },
   {
     "playerId": "22047175",
@@ -227,6 +242,11 @@
   {
     "playerId": "20270104",
     "username": "3w0n",
+    "kills": 10
+  },
+  {
+    "playerId": "22735235",
+    "username": "wo0",
     "kills": 10
   },
   {
@@ -265,11 +285,6 @@
     "kills": 1
   },
   {
-    "playerId": "22735235",
-    "username": "wo0",
-    "kills": 1
-  },
-  {
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
     "kills": 1
@@ -297,11 +312,6 @@
   {
     "playerId": "13819102",
     "username": "Sir-Nightmare",
-    "kills": 0
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
     "kills": 0
   },
   {
@@ -910,11 +920,6 @@
     "kills": 0
   },
   {
-    "playerId": "7936247",
-    "username": "98Flow",
-    "kills": 0
-  },
-  {
     "playerId": "8478955",
     "username": "Boagrius",
     "kills": 0
@@ -1142,11 +1147,6 @@
   {
     "playerId": "12745227",
     "username": "Sr",
-    "kills": 0
-  },
-  {
-    "playerId": "19848905",
-    "username": "8Rax",
     "kills": 0
   },
   {
