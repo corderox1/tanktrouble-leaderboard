@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 9394
+    "kills": 9552
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 913
+    "kills": 938
   },
   {
     "playerId": "14617724",
@@ -17,12 +17,12 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 447
+    "kills": 475
   },
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 303
+    "kills": 328
   },
   {
     "playerId": "13173087",
@@ -42,7 +42,7 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 171
+    "kills": 175
   },
   {
     "playerId": "22039066",
@@ -58,6 +58,11 @@
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 106
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
+    "kills": 105
   },
   {
     "playerId": "19848905",
@@ -85,14 +90,19 @@
     "kills": 81
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 81
+  },
+  {
     "playerId": "21098942",
     "username": "MoodyBlastGargoyle",
     "kills": 77
   },
   {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 76
+    "playerId": "2574833",
+    "username": "voloding",
+    "kills": 74
   },
   {
     "playerId": "4381511",
@@ -110,19 +120,9 @@
     "kills": 72
   },
   {
-    "playerId": "2574833",
-    "username": "voloding",
-    "kills": 72
-  },
-  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 69
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 67
   },
   {
     "playerId": "22066578",
@@ -160,14 +160,14 @@
     "kills": 46
   },
   {
+    "playerId": "21940268",
+    "username": "nownow",
+    "kills": 42
+  },
+  {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
     "kills": 41
-  },
-  {
-    "playerId": "21940268",
-    "username": "nownow",
-    "kills": 40
   },
   {
     "playerId": "7936247",
@@ -180,6 +180,11 @@
     "kills": 30
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 27
+  },
+  {
     "playerId": "22950287",
     "username": "WiIIyWonkaBar",
     "kills": 25
@@ -188,11 +193,6 @@
     "playerId": "3990108",
     "username": "Mandilindors",
     "kills": 24
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 23
   },
   {
     "playerId": "2885724",
@@ -248,6 +248,11 @@
     "playerId": "22735235",
     "username": "wo0",
     "kills": 10
+  },
+  {
+    "playerId": "3961628",
+    "username": "Mishka",
+    "kills": 8
   },
   {
     "playerId": "21178768",
@@ -1217,11 +1222,6 @@
   {
     "playerId": "22945539",
     "username": "Natty",
-    "kills": 0
-  },
-  {
-    "playerId": "3961628",
-    "username": "Mishka",
     "kills": 0
   },
   {
