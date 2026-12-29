@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 616
+    "kills": 810
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 304
+    "kills": 387
   },
   {
     "playerId": "19173281",
@@ -17,7 +17,12 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 62
+    "kills": 84
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 26
   },
   {
     "playerId": "4142755",
@@ -25,8 +30,8 @@
     "kills": 18
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
+    "playerId": "8343413",
+    "username": "II-ATC-II",
     "kills": 18
   },
   {
@@ -55,9 +60,19 @@
     "kills": 9
   },
   {
+    "playerId": "20270104",
+    "username": "3w0n",
+    "kills": 6
+  },
+  {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 5
+  },
+  {
+    "playerId": "21673346",
+    "username": "KaneKalon",
+    "kills": 3
   },
   {
     "playerId": "22666818",
@@ -162,11 +177,6 @@
   {
     "playerId": "20621274",
     "username": "ttw",
-    "kills": 0
-  },
-  {
-    "playerId": "20270104",
-    "username": "3w0n",
     "kills": 0
   },
   {
@@ -1030,11 +1040,6 @@
     "kills": 0
   },
   {
-    "playerId": "21673346",
-    "username": "KaneKalon",
-    "kills": 0
-  },
-  {
     "playerId": "20843843",
     "username": "Dark-Reaper99",
     "kills": 0
@@ -1262,11 +1267,6 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 0
-  },
-  {
-    "playerId": "8343413",
-    "username": "II-ATC-II",
     "kills": 0
   },
   {
