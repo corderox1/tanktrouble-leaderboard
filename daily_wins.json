@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5523
+    "kills": 5619
   },
   {
     "playerId": "14617724",
@@ -17,7 +17,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 205
+    "kills": 217
   },
   {
     "playerId": "22472796",
@@ -42,7 +42,7 @@
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 110
+    "kills": 133
   },
   {
     "playerId": "1950197",
@@ -105,6 +105,11 @@
     "kills": 62
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 58
+  },
+  {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 56
@@ -148,11 +153,6 @@
     "playerId": "8408190",
     "username": "Invader",
     "kills": 35
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 29
   },
   {
     "playerId": "3990108",
@@ -230,13 +230,13 @@
     "kills": 3
   },
   {
-    "playerId": "20644558",
-    "username": "k",
-    "kills": 1
-  },
-  {
     "playerId": "8779272",
     "username": "Reverend",
+    "kills": 2
+  },
+  {
+    "playerId": "20644558",
+    "username": "k",
     "kills": 1
   },
   {
