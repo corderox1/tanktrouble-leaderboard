@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3791,
-    "lastKill": "2026-12-29 13:44:26"
+    "kills": 4018,
+    "lastKill": "2026-12-29 14:44:27"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 949,
-    "lastKill": "2026-12-29 11:49:38"
+    "kills": 960,
+    "lastKill": "2026-12-29 14:44:27"
   },
   {
     "playerId": "22902607",
@@ -54,6 +54,12 @@
     "lastKill": "2026-12-29 13:44:26"
   },
   {
+    "playerId": "20111777",
+    "username": "Trizz",
+    "kills": 100,
+    "lastKill": "2026-12-29 14:44:27"
+  },
+  {
     "playerId": "10794529",
     "username": "interstellar",
     "kills": 99,
@@ -63,12 +69,6 @@
     "playerId": "21098942",
     "username": "MoodyBlastGargoyle",
     "kills": 92,
-    "lastKill": "2026-12-29 13:44:26"
-  },
-  {
-    "playerId": "20111777",
-    "username": "Trizz",
-    "kills": 80,
     "lastKill": "2026-12-29 13:44:26"
   },
   {
@@ -162,6 +162,12 @@
     "lastKill": "2026-12-29 01:08:58"
   },
   {
+    "playerId": "793356",
+    "username": "Antiserum",
+    "kills": 25,
+    "lastKill": "2026-12-29 14:44:27"
+  },
+  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 23,
@@ -178,12 +184,6 @@
     "username": "II-ATC-II",
     "kills": 19,
     "lastKill": "2026-12-29 08:57:41"
-  },
-  {
-    "playerId": "793356",
-    "username": "Antiserum",
-    "kills": 17,
-    "lastKill": "2026-12-29 13:44:26"
   },
   {
     "playerId": "22735235",
@@ -220,6 +220,12 @@
     "username": "job",
     "kills": 3,
     "lastKill": "2026-12-29 08:57:41"
+  },
+  {
+    "playerId": "15878197",
+    "username": "kamarov",
+    "kills": 2,
+    "lastKill": "2026-12-29 14:44:27"
   },
   {
     "playerId": "13825931",
@@ -590,12 +596,6 @@
   {
     "playerId": "22716354",
     "username": "Alrighty_",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "15878197",
-    "username": "kamarov",
     "kills": 0,
     "lastKill": null
   },
