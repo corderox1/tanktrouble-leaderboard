@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6732,
-    "lastKill": "2026-12-29 01:08:58"
+    "kills": 6851,
+    "lastKill": "2026-12-29 02:07:45"
   },
   {
     "playerId": "14617724",
@@ -14,14 +14,14 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 580,
-    "lastKill": "2026-12-29 01:08:58"
+    "kills": 654,
+    "lastKill": "2026-12-29 02:07:45"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 513,
-    "lastKill": "2026-12-29 01:08:58"
+    "kills": 651,
+    "lastKill": "2026-12-29 02:07:45"
   },
   {
     "playerId": "22472796",
@@ -150,6 +150,12 @@
     "lastKill": "2026-12-28 11:43:33"
   },
   {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 85,
+    "lastKill": "2026-12-29 02:07:45"
+  },
+  {
     "playerId": "20269995",
     "username": "Rapid",
     "kills": 76,
@@ -160,12 +166,6 @@
     "username": "Saucy",
     "kills": 73,
     "lastKill": "2026-12-28 17:36:02"
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 67,
-    "lastKill": "2026-12-29 00:13:21"
   },
   {
     "playerId": "1975096",
@@ -196,6 +196,12 @@
     "username": "Tankyy",
     "kills": 54,
     "lastKill": "2026-12-28 17:36:02"
+  },
+  {
+    "playerId": "19173281",
+    "username": "citicaca",
+    "kills": 53,
+    "lastKill": "2026-12-29 02:07:45"
   },
   {
     "playerId": "22950287",
@@ -1232,12 +1238,6 @@
   {
     "playerId": "9184666",
     "username": "-I-",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "19173281",
-    "username": "citicaca",
     "kills": 0,
     "lastKill": null
   },

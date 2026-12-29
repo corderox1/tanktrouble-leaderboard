@@ -2,7 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 6155
+    "kills": 6216
+  },
+  {
+    "playerId": "8590474",
+    "username": "Novocaine",
+    "kills": 522
   },
   {
     "playerId": "14617724",
@@ -10,14 +15,9 @@
     "kills": 480
   },
   {
-    "playerId": "8590474",
-    "username": "Novocaine",
-    "kills": 412
-  },
-  {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 274
+    "kills": 302
   },
   {
     "playerId": "13173087",
@@ -95,6 +95,11 @@
     "kills": 72
   },
   {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 69
+  },
+  {
     "playerId": "20666777",
     "username": "Invincible",
     "kills": 67
@@ -113,11 +118,6 @@
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 56
-  },
-  {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 54
   },
   {
     "playerId": "8408190",
@@ -148,6 +148,11 @@
     "playerId": "22757188",
     "username": "Master_T-54",
     "kills": 39
+  },
+  {
+    "playerId": "19173281",
+    "username": "citicaca",
+    "kills": 37
   },
   {
     "playerId": "20269995",
@@ -237,6 +242,11 @@
   {
     "playerId": "20644558",
     "username": "k",
+    "kills": 1
+  },
+  {
+    "playerId": "22666818",
+    "username": "VengefulDeathBazooka",
     "kills": 1
   },
   {
@@ -1025,11 +1035,6 @@
     "kills": 0
   },
   {
-    "playerId": "19173281",
-    "username": "citicaca",
-    "kills": 0
-  },
-  {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 0
@@ -1292,11 +1297,6 @@
   {
     "playerId": "22977486",
     "username": "PRACTICE-MODE-BETA-VERSION",
-    "kills": 0
-  },
-  {
-    "playerId": "22666818",
-    "username": "VengefulDeathBazooka",
     "kills": 0
   },
   {
