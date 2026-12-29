@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1046,
-    "lastKill": "2026-12-29 05:02:44"
+    "kills": 1353,
+    "lastKill": "2026-12-29 05:59:27"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 610,
-    "lastKill": "2026-12-29 05:02:44"
+    "kills": 686,
+    "lastKill": "2026-12-29 05:59:27"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 229,
-    "lastKill": "2026-12-29 05:02:44"
+    "kills": 295,
+    "lastKill": "2026-12-29 05:59:27"
   },
   {
     "playerId": "19173281",
@@ -24,10 +24,22 @@
     "lastKill": "2026-12-29 03:04:32"
   },
   {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 83,
+    "lastKill": "2026-12-29 05:59:27"
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 66,
     "lastKill": "2026-12-29 05:02:44"
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 46,
+    "lastKill": "2026-12-29 05:59:27"
   },
   {
     "playerId": "12107881",
@@ -54,22 +66,16 @@
     "lastKill": "2026-12-29 01:08:58"
   },
   {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 24,
-    "lastKill": "2026-12-29 01:08:58"
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 19,
-    "lastKill": "2026-12-29 01:08:58"
-  },
-  {
     "playerId": "8343413",
     "username": "II-ATC-II",
     "kills": 18,
     "lastKill": "2026-12-29 05:02:44"
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 15,
+    "lastKill": "2026-12-29 05:59:27"
   },
   {
     "playerId": "19138057",
@@ -86,8 +92,14 @@
   {
     "playerId": "21673346",
     "username": "KaneKalon",
-    "kills": 5,
-    "lastKill": "2026-12-29 05:02:44"
+    "kills": 7,
+    "lastKill": "2026-12-29 05:59:27"
+  },
+  {
+    "playerId": "22735235",
+    "username": "wo0",
+    "kills": 3,
+    "lastKill": "2026-12-29 05:59:27"
   },
   {
     "playerId": "22710399",
@@ -972,12 +984,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22744888",
     "username": "fester",
     "kills": 0,
@@ -1226,12 +1232,6 @@
   {
     "playerId": "21102229",
     "username": "Palestinene",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22735235",
-    "username": "wo0",
     "kills": 0,
     "lastKill": null
   },

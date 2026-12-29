@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 810
+    "kills": 960
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 387
+    "kills": 431
   },
   {
     "playerId": "19173281",
@@ -17,7 +17,12 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 84
+    "kills": 116
+  },
+  {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 36
   },
   {
     "playerId": "22809750",
@@ -35,6 +40,11 @@
     "kills": 18
   },
   {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 17
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 15
@@ -50,14 +60,9 @@
     "kills": 11
   },
   {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 10
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 9
+    "playerId": "21673346",
+    "username": "KaneKalon",
+    "kills": 8
   },
   {
     "playerId": "20270104",
@@ -70,9 +75,14 @@
     "kills": 5
   },
   {
-    "playerId": "21673346",
-    "username": "KaneKalon",
-    "kills": 3
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 2
+  },
+  {
+    "playerId": "22735235",
+    "username": "wo0",
+    "kills": 1
   },
   {
     "playerId": "22666818",
@@ -815,11 +825,6 @@
     "kills": 0
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 0
-  },
-  {
     "playerId": "22744888",
     "username": "fester",
     "kills": 0
@@ -1027,11 +1032,6 @@
   {
     "playerId": "21102229",
     "username": "Palestinene",
-    "kills": 0
-  },
-  {
-    "playerId": "22735235",
-    "username": "wo0",
     "kills": 0
   },
   {
