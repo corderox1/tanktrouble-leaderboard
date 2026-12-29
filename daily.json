@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1678,
-    "lastKill": "2026-12-29 06:59:29"
+    "kills": 2049,
+    "lastKill": "2026-12-29 07:59:13"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 686,
-    "lastKill": "2026-12-29 05:59:27"
+    "kills": 822,
+    "lastKill": "2026-12-29 07:59:13"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 342,
-    "lastKill": "2026-12-29 06:59:29"
+    "kills": 392,
+    "lastKill": "2026-12-29 07:59:13"
   },
   {
     "playerId": "19173281",
@@ -30,6 +30,18 @@
     "lastKill": "2026-12-29 06:59:29"
   },
   {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 93,
+    "lastKill": "2026-12-29 07:59:13"
+  },
+  {
+    "playerId": "10794529",
+    "username": "interstellar",
+    "kills": 89,
+    "lastKill": "2026-12-29 07:59:13"
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 72,
@@ -42,10 +54,10 @@
     "lastKill": "2026-12-29 05:02:44"
   },
   {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 52,
-    "lastKill": "2026-12-29 06:59:29"
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 57,
+    "lastKill": "2026-12-29 07:59:13"
   },
   {
     "playerId": "22077521",
@@ -88,6 +100,12 @@
     "username": "II-ATC-II",
     "kills": 18,
     "lastKill": "2026-12-29 05:02:44"
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 17,
+    "lastKill": "2026-12-29 07:59:13"
   },
   {
     "playerId": "19138057",
@@ -228,12 +246,6 @@
     "lastKill": null
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "20621274",
     "username": "ttw",
     "kills": 0,
@@ -254,12 +266,6 @@
   {
     "playerId": "17136803",
     "username": "Slatt",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "10794529",
-    "username": "interstellar",
     "kills": 0,
     "lastKill": null
   },
@@ -464,12 +470,6 @@
   {
     "playerId": "16736853",
     "username": "Saucy",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
     "kills": 0,
     "lastKill": null
   },
