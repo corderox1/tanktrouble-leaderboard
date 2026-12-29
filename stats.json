@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35591689,
-    "kills": 44783326,
-    "deaths": 42359064,
-    "suicides": 9497874,
+    "victories": 35591805,
+    "kills": 44783510,
+    "deaths": 42359329,
+    "suicides": 9497937,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -7548,10 +7548,10 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "victories": 11520,
-    "kills": 19279,
-    "deaths": 21663,
-    "suicides": 4987,
+    "victories": 11548,
+    "kills": 19315,
+    "deaths": 21736,
+    "suicides": 4999,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -7589,7 +7589,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1782462061,
-    "lastLogin": 1798562423,
+    "lastLogin": 1798584528,
     "banned": false,
     "usernameApproved": true,
     "country": null
