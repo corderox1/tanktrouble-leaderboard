@@ -2,8 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2813,
-    "lastKill": "2026-12-30 11:18:18"
+    "kills": 3194,
+    "lastKill": "2026-12-30 12:18:53"
+  },
+  {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 348,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "19848905",
@@ -14,20 +20,14 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 309,
-    "lastKill": "2026-12-30 11:18:18"
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 298,
-    "lastKill": "2026-12-30 10:19:43"
+    "kills": 314,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 252,
-    "lastKill": "2026-12-30 11:18:18"
+    "kills": 271,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "19138057",
@@ -38,8 +38,14 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 210,
-    "lastKill": "2026-12-30 11:18:18"
+    "kills": 220,
+    "lastKill": "2026-12-30 12:18:53"
+  },
+  {
+    "playerId": "20297710",
+    "username": "KD419",
+    "kills": 192,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "9066291",
@@ -54,16 +60,16 @@
     "lastKill": "2026-12-30 08:24:26"
   },
   {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 163,
+    "lastKill": "2026-12-30 12:18:53"
+  },
+  {
     "playerId": "22039066",
     "username": "Prokatz",
     "kills": 162,
     "lastKill": "2026-12-30 08:24:26"
-  },
-  {
-    "playerId": "20297710",
-    "username": "KD419",
-    "kills": 148,
-    "lastKill": "2026-12-30 10:19:43"
   },
   {
     "playerId": "21940268",
@@ -84,16 +90,10 @@
     "lastKill": "2026-12-30 05:23:50"
   },
   {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 95,
-    "lastKill": "2026-12-30 11:18:18"
-  },
-  {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 83,
-    "lastKill": "2026-12-30 09:23:49"
+    "kills": 84,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "22795586",
@@ -108,6 +108,18 @@
     "lastKill": "2026-12-30 09:23:49"
   },
   {
+    "playerId": "17149251",
+    "username": "SmellMySocks",
+    "kills": 71,
+    "lastKill": "2026-12-30 12:18:53"
+  },
+  {
+    "playerId": "4142755",
+    "username": "-Trippy-",
+    "kills": 68,
+    "lastKill": "2026-12-30 12:18:53"
+  },
+  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 67,
@@ -116,14 +128,20 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 62,
-    "lastKill": "2026-12-30 11:18:18"
+    "kills": 67,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "19173281",
     "username": "citicaca",
     "kills": 61,
     "lastKill": "2026-12-30 09:23:49"
+  },
+  {
+    "playerId": "13773720",
+    "username": "Hafiz-Muhammad",
+    "kills": 59,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "14617724",
@@ -138,12 +156,6 @@
     "lastKill": "2026-12-30 08:24:26"
   },
   {
-    "playerId": "17149251",
-    "username": "SmellMySocks",
-    "kills": 47,
-    "lastKill": "2026-12-30 09:23:49"
-  },
-  {
     "playerId": "22066578",
     "username": "job",
     "kills": 42,
@@ -154,12 +166,6 @@
     "username": "_Eddie_",
     "kills": 39,
     "lastKill": "2026-12-30 09:23:49"
-  },
-  {
-    "playerId": "13773720",
-    "username": "Hafiz-Muhammad",
-    "kills": 34,
-    "lastKill": "2026-12-30 11:18:18"
   },
   {
     "playerId": "706234",
@@ -208,6 +214,12 @@
     "username": "mxc",
     "kills": 2,
     "lastKill": "2026-12-30 09:23:49"
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 1,
+    "lastKill": "2026-12-30 12:18:53"
   },
   {
     "playerId": "22710399",
@@ -288,12 +300,6 @@
     "lastKill": null
   },
   {
-    "playerId": "4142755",
-    "username": "-Trippy-",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "17953682",
     "username": "hohi",
     "kills": 0,
@@ -302,12 +308,6 @@
   {
     "playerId": "12331664",
     "username": "Reds",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
     "kills": 0,
     "lastKill": null
   },
