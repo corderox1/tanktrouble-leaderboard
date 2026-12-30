@@ -2,12 +2,12 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 466368
+    "kills": 466557
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 17863
+    "kills": 17868
   },
   {
     "playerId": "13173087",
@@ -17,7 +17,7 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 14704
+    "kills": 14708
   },
   {
     "playerId": "14892840",
@@ -42,7 +42,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 8432
+    "kills": 8447
   },
   {
     "playerId": "10794529",
@@ -57,7 +57,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 7338
+    "kills": 7341
   },
   {
     "playerId": "17629928",
@@ -97,7 +97,7 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 4757
+    "kills": 4776
   },
   {
     "playerId": "21465536",
@@ -317,7 +317,7 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 1339
+    "kills": 1356
   },
   {
     "playerId": "19425584",
@@ -452,7 +452,7 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 650
+    "kills": 653
   },
   {
     "playerId": "3147484",
@@ -990,6 +990,11 @@
     "kills": 5
   },
   {
+    "playerId": "23044251",
+    "username": "mxc",
+    "kills": 5
+  },
+  {
     "playerId": "1178991",
     "username": "rehman",
     "kills": 4
@@ -1352,11 +1357,6 @@
   {
     "playerId": "20644287",
     "username": "Demon",
-    "kills": 0
-  },
-  {
-    "playerId": "23044251",
-    "username": "mxc",
     "kills": 0
   }
 ]

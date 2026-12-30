@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5424,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 5604,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 1091,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 1096,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 528,
-    "lastKill": "2026-12-29 11:49:38"
+    "kills": 545,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "22472796",
@@ -30,16 +30,22 @@
     "lastKill": "2026-12-29 10:52:47"
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 165,
+    "lastKill": "2026-12-29 23:29:43"
+  },
+  {
     "playerId": "21940268",
     "username": "nownow",
-    "kills": 162,
-    "lastKill": "2026-12-29 13:44:26"
+    "kills": 163,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 156,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 160,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "22039066",
@@ -54,16 +60,16 @@
     "lastKill": "2026-12-29 08:57:41"
   },
   {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 138,
-    "lastKill": "2026-12-29 22:33:27"
-  },
-  {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 129,
     "lastKill": "2026-12-29 22:33:27"
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 113,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "2574833",
@@ -102,12 +108,6 @@
     "lastKill": "2026-12-29 13:44:26"
   },
   {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 89,
-    "lastKill": "2026-12-29 22:33:27"
-  },
-  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 83,
@@ -124,6 +124,12 @@
     "username": "98Flow",
     "kills": 68,
     "lastKill": "2026-12-29 08:57:41"
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 58,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "793356",
@@ -204,6 +210,12 @@
     "lastKill": "2026-12-29 06:59:29"
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 26,
+    "lastKill": "2026-12-29 23:29:43"
+  },
+  {
     "playerId": "8408190",
     "username": "Invader",
     "kills": 25,
@@ -240,16 +252,16 @@
     "lastKill": "2026-12-29 08:57:41"
   },
   {
+    "playerId": "23044251",
+    "username": "mxc",
+    "kills": 14,
+    "lastKill": "2026-12-29 23:29:43"
+  },
+  {
     "playerId": "22735235",
     "username": "wo0",
     "kills": 13,
     "lastKill": "2026-12-29 08:57:41"
-  },
-  {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 12,
-    "lastKill": "2026-12-29 04:03:34"
   },
   {
     "playerId": "21673346",
@@ -1254,12 +1266,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 0,
@@ -1604,12 +1610,6 @@
   {
     "playerId": "20644287",
     "username": "Demon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "23044251",
-    "username": "mxc",
     "kills": 0,
     "lastKill": null
   }

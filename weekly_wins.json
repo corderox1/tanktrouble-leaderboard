@@ -2,22 +2,22 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 11048
+    "kills": 11237
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 1043
+    "kills": 1048
   },
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 645
+    "kills": 648
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 475
+    "kills": 479
   },
   {
     "playerId": "22472796",
@@ -60,6 +60,11 @@
     "kills": 157
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 148
+  },
+  {
     "playerId": "19173281",
     "username": "citicaca",
     "kills": 141
@@ -68,11 +73,6 @@
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 140
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 133
   },
   {
     "playerId": "4381511",
@@ -145,6 +145,11 @@
     "kills": 62
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 58
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 56
@@ -190,19 +195,14 @@
     "kills": 44
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 41
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 39
   },
   {
     "playerId": "7936247",
     "username": "98Flow",
     "kills": 37
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 36
   },
   {
     "playerId": "20375730",
@@ -217,6 +217,11 @@
   {
     "playerId": "3990108",
     "username": "Mandilindors",
+    "kills": 24
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
     "kills": 24
   },
   {
@@ -280,8 +285,8 @@
     "kills": 6
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
+    "playerId": "23044251",
+    "username": "mxc",
     "kills": 5
   },
   {
@@ -1337,11 +1342,6 @@
   {
     "playerId": "20644287",
     "username": "Demon",
-    "kills": 0
-  },
-  {
-    "playerId": "23044251",
-    "username": "mxc",
     "kills": 0
   }
 ]

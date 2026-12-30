@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 588924,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 589104,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 27316,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 27321,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "14892840",
@@ -38,14 +38,14 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 15653,
-    "lastKill": "2026-12-29 11:49:38"
+    "kills": 15670,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 13906,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 13933,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "22472796",
@@ -62,8 +62,8 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 12255,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 12259,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "4142755",
@@ -104,8 +104,8 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 9422,
-    "lastKill": "2026-12-29 04:03:34"
+    "kills": 9468,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "22077521",
@@ -350,8 +350,8 @@
   {
     "playerId": "21940268",
     "username": "nownow",
-    "kills": 2684,
-    "lastKill": "2026-12-29 13:44:26"
+    "kills": 2685,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "21012136",
@@ -380,8 +380,8 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "kills": 2363,
-    "lastKill": "2026-12-28 11:43:33"
+    "kills": 2389,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "21796745",
@@ -482,8 +482,8 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 1491,
-    "lastKill": "2026-12-29 22:33:27"
+    "kills": 1515,
+    "lastKill": "2026-12-29 23:29:43"
   },
   {
     "playerId": "19068893",
@@ -1152,6 +1152,12 @@
     "lastKill": "2026-10-11 04:14:19"
   },
   {
+    "playerId": "23044251",
+    "username": "mxc",
+    "kills": 14,
+    "lastKill": "2026-12-29 23:29:43"
+  },
+  {
     "playerId": "16202507",
     "username": "DaveMadeByDave",
     "kills": 13,
@@ -1622,12 +1628,6 @@
   {
     "playerId": "20644287",
     "username": "Demon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "23044251",
-    "username": "mxc",
     "kills": 0,
     "lastKill": null
   }

@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5066
+    "kills": 5255
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
-    "kills": 735
+    "kills": 740
   },
   {
     "playerId": "22902607",
     "username": "Dying",
-    "kills": 228
+    "kills": 232
   },
   {
     "playerId": "22472796",
@@ -22,7 +22,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 165
+    "kills": 168
   },
   {
     "playerId": "19173281",
@@ -50,14 +50,14 @@
     "kills": 82
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 81
+  },
+  {
     "playerId": "20111777",
     "username": "Trizz",
     "kills": 76
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 66
   },
   {
     "playerId": "22039066",
@@ -120,13 +120,13 @@
     "kills": 33
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 30
-  },
-  {
     "playerId": "9066291",
     "username": "The_Mayank",
+    "kills": 33
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
     "kills": 30
   },
   {
@@ -138,6 +138,11 @@
     "playerId": "2885724",
     "username": "Tankyy",
     "kills": 28
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 24
   },
   {
     "playerId": "22710399",
@@ -153,6 +158,11 @@
     "playerId": "4142755",
     "username": "-Trippy-",
     "kills": 18
+  },
+  {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 17
   },
   {
     "playerId": "12107881",
@@ -215,8 +225,8 @@
     "kills": 7
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
+    "playerId": "23044251",
+    "username": "mxc",
     "kills": 5
   },
   {
@@ -1045,11 +1055,6 @@
     "kills": 0
   },
   {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 0
-  },
-  {
     "playerId": "9184666",
     "username": "-I-",
     "kills": 0
@@ -1337,11 +1342,6 @@
   {
     "playerId": "20644287",
     "username": "Demon",
-    "kills": 0
-  },
-  {
-    "playerId": "23044251",
-    "username": "mxc",
     "kills": 0
   }
 ]
