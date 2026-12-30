@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 4183
+    "kills": 4354
   },
   {
     "playerId": "22472796",
@@ -12,7 +12,7 @@
   {
     "playerId": "21098942",
     "username": "MoodyBlastGargoyle",
-    "kills": 190
+    "kills": 216
   },
   {
     "playerId": "11769746",
@@ -60,19 +60,24 @@
     "kills": 73
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 64
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 62
   },
   {
+    "playerId": "13173087",
+    "username": "kai-cj7",
+    "kills": 58
+  },
+  {
     "playerId": "22479485",
     "username": "-_purup_-",
     "kills": 56
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 54
   },
   {
     "playerId": "22902607",
@@ -110,14 +115,19 @@
     "kills": 35
   },
   {
-    "playerId": "13173087",
-    "username": "kai-cj7",
-    "kills": 31
-  },
-  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 24
+  },
+  {
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 22
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 20
   },
   {
     "playerId": "706234",
@@ -130,11 +140,6 @@
     "kills": 15
   },
   {
-    "playerId": "20269995",
-    "username": "Rapid",
-    "kills": 14
-  },
-  {
     "playerId": "14892840",
     "username": "L_Shy_P",
     "kills": 12
@@ -145,14 +150,19 @@
     "kills": 10
   },
   {
-    "playerId": "22066578",
-    "username": "job",
-    "kills": 9
+    "playerId": "4201869",
+    "username": "dvi9311",
+    "kills": 10
   },
   {
     "playerId": "20011985",
     "username": "BroUrDed",
-    "kills": 5
+    "kills": 9
+  },
+  {
+    "playerId": "22066578",
+    "username": "job",
+    "kills": 9
   },
   {
     "playerId": "22757188",
@@ -180,11 +190,6 @@
     "kills": 3
   },
   {
-    "playerId": "4201869",
-    "username": "dvi9311",
-    "kills": 3
-  },
-  {
     "playerId": "6522800",
     "username": "Bowtie",
     "kills": 2
@@ -192,6 +197,11 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
+    "kills": 1
+  },
+  {
+    "playerId": "1341685",
+    "username": "supervolcano",
     "kills": 1
   },
   {
@@ -535,11 +545,6 @@
     "kills": 0
   },
   {
-    "playerId": "4381511",
-    "username": "interpreneur",
-    "kills": 0
-  },
-  {
     "playerId": "2810746",
     "username": "CosmosAblaze",
     "kills": 0
@@ -792,11 +797,6 @@
   {
     "playerId": "504460",
     "username": "FreeCandy-Tank",
-    "kills": 0
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
     "kills": 0
   },
   {
