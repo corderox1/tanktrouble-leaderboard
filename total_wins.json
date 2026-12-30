@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 35592014
+    "kills": 35592234
   },
   {
     "playerId": "878689",
@@ -27,7 +27,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 144475
+    "kills": 144544
   },
   {
     "playerId": "1185396",
@@ -97,7 +97,7 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 67849
+    "kills": 67851
   },
   {
     "playerId": "2800426",
@@ -252,7 +252,7 @@
   {
     "playerId": "16736853",
     "username": "Saucy",
-    "kills": 44566
+    "kills": 44600
   },
   {
     "playerId": "8870546",
@@ -272,7 +272,7 @@
   {
     "playerId": "1975096",
     "username": "AL_B_SURE",
-    "kills": 41673
+    "kills": 41707
   },
   {
     "playerId": "1873422",
@@ -375,6 +375,11 @@
     "kills": 31719
   },
   {
+    "playerId": "2629372",
+    "username": "Violent",
+    "kills": 31196
+  },
+  {
     "playerId": "19425584",
     "username": "_Eddie_",
     "kills": 30581
@@ -383,6 +388,11 @@
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 29722
+  },
+  {
+    "playerId": "8631625",
+    "username": "Monster16",
+    "kills": 28893
   },
   {
     "playerId": "972806",
@@ -527,7 +537,7 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 19952
+    "kills": 19978
   },
   {
     "playerId": "12107881",
@@ -707,7 +717,7 @@
   {
     "playerId": "22710399",
     "username": "Corderox1",
-    "kills": 13126
+    "kills": 13146
   },
   {
     "playerId": "12745227",
@@ -803,6 +813,11 @@
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 9809
+  },
+  {
+    "playerId": "2006037",
+    "username": "Zacsolo",
+    "kills": 9321
   },
   {
     "playerId": "21516705",
@@ -917,7 +932,7 @@
   {
     "playerId": "22039066",
     "username": "Prokatz",
-    "kills": 6301
+    "kills": 6308
   },
   {
     "playerId": "16874545",
@@ -1165,6 +1180,11 @@
     "kills": 1179
   },
   {
+    "playerId": "20643678",
+    "username": "-1",
+    "kills": 1132
+  },
+  {
     "playerId": "635946",
     "username": "iNf4MouS",
     "kills": 964
@@ -1290,6 +1310,11 @@
     "kills": 104
   },
   {
+    "playerId": "23044251",
+    "username": "mxc",
+    "kills": 103
+  },
+  {
     "playerId": "22792785",
     "username": "Spidertank",
     "kills": 73
@@ -1312,6 +1337,11 @@
   {
     "playerId": "22945539",
     "username": "Natty",
+    "kills": 0
+  },
+  {
+    "playerId": "20644287",
+    "username": "Demon",
     "kills": 0
   }
 ]

@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 10695
+    "kills": 10915
   },
   {
     "playerId": "8590474",
@@ -12,7 +12,7 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "kills": 480
+    "kills": 549
   },
   {
     "playerId": "22902607",
@@ -47,7 +47,7 @@
   {
     "playerId": "22039066",
     "username": "Prokatz",
-    "kills": 168
+    "kills": 175
   },
   {
     "playerId": "20111777",
@@ -65,6 +65,11 @@
     "kills": 140
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 131
+  },
+  {
     "playerId": "4381511",
     "username": "interpreneur",
     "kills": 128
@@ -80,11 +85,6 @@
     "kills": 122
   },
   {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 105
-  },
-  {
     "playerId": "1341685",
     "username": "supervolcano",
     "kills": 105
@@ -98,6 +98,11 @@
     "playerId": "1950197",
     "username": "Spiros04",
     "kills": 96
+  },
+  {
+    "playerId": "16736853",
+    "username": "Saucy",
+    "kills": 90
   },
   {
     "playerId": "12222122",
@@ -140,11 +145,6 @@
     "kills": 62
   },
   {
-    "playerId": "16736853",
-    "username": "Saucy",
-    "kills": 56
-  },
-  {
     "playerId": "22077521",
     "username": "BillyTheKid",
     "kills": 55
@@ -162,6 +162,11 @@
   {
     "playerId": "2885724",
     "username": "Tankyy",
+    "kills": 49
+  },
+  {
+    "playerId": "1975096",
+    "username": "AL_B_SURE",
     "kills": 49
   },
   {
@@ -215,6 +220,11 @@
     "kills": 24
   },
   {
+    "playerId": "22710399",
+    "username": "Corderox1",
+    "kills": 20
+  },
+  {
     "playerId": "8343413",
     "username": "II-ATC-II",
     "kills": 19
@@ -225,14 +235,9 @@
     "kills": 15
   },
   {
-    "playerId": "1975096",
-    "username": "AL_B_SURE",
-    "kills": 15
-  },
-  {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "kills": 13
+    "kills": 15
   },
   {
     "playerId": "11769746",
@@ -328,11 +333,6 @@
     "playerId": "22666818",
     "username": "VengefulDeathBazooka",
     "kills": 1
-  },
-  {
-    "playerId": "22710399",
-    "username": "Corderox1",
-    "kills": 0
   },
   {
     "playerId": "10132007",
