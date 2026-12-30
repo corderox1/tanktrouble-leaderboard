@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 11738
+    "kills": 12080
   },
   {
     "playerId": "8590474",
@@ -37,7 +37,7 @@
   {
     "playerId": "22039066",
     "username": "Prokatz",
-    "kills": 224
+    "kills": 228
   },
   {
     "playerId": "16736853",
@@ -45,14 +45,14 @@
     "kills": 192
   },
   {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 180
+  },
+  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 178
-  },
-  {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 175
   },
   {
     "playerId": "20111777",
@@ -113,6 +113,11 @@
     "playerId": "21452912",
     "username": "x",
     "kills": 85
+  },
+  {
+    "playerId": "22047175",
+    "username": "biscuit",
+    "kills": 84
   },
   {
     "playerId": "21098942",
@@ -205,11 +210,6 @@
     "kills": 44
   },
   {
-    "playerId": "22047175",
-    "username": "biscuit",
-    "kills": 44
-  },
-  {
     "playerId": "7936247",
     "username": "98Flow",
     "kills": 37
@@ -240,13 +240,13 @@
     "kills": 19
   },
   {
-    "playerId": "12107881",
-    "username": "Jaw",
-    "kills": 15
-  },
-  {
     "playerId": "6776098",
     "username": "frogcatchflies",
+    "kills": 16
+  },
+  {
+    "playerId": "12107881",
+    "username": "Jaw",
     "kills": 15
   },
   {

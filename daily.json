@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 460,
-    "lastKill": "2026-12-30 03:24:32"
+    "kills": 828,
+    "lastKill": "2026-12-30 04:23:39"
   },
   {
     "playerId": "22902607",
@@ -12,16 +12,22 @@
     "lastKill": "2026-12-30 03:24:32"
   },
   {
+    "playerId": "22047175",
+    "username": "biscuit",
+    "kills": 90,
+    "lastKill": "2026-12-30 04:23:39"
+  },
+  {
     "playerId": "19138057",
     "username": "Flamescion",
     "kills": 63,
     "lastKill": "2026-12-30 02:24:25"
   },
   {
-    "playerId": "22047175",
-    "username": "biscuit",
-    "kills": 54,
-    "lastKill": "2026-12-30 03:24:32"
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 60,
+    "lastKill": "2026-12-30 04:23:39"
   },
   {
     "playerId": "9066291",
@@ -30,16 +36,22 @@
     "lastKill": "2026-12-30 03:24:32"
   },
   {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 54,
-    "lastKill": "2026-12-30 03:24:32"
-  },
-  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 50,
     "lastKill": "2026-12-30 01:27:42"
+  },
+  {
+    "playerId": "1185396",
+    "username": "rhak",
+    "kills": 13,
+    "lastKill": "2026-12-30 04:23:39"
+  },
+  {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 5,
+    "lastKill": "2026-12-30 04:23:39"
   },
   {
     "playerId": "22710399",
@@ -318,12 +330,6 @@
     "lastKill": null
   },
   {
-    "playerId": "1185396",
-    "username": "rhak",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "3990108",
     "username": "Mandilindors",
     "kills": 0,
@@ -458,12 +464,6 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
     "kills": 0,
     "lastKill": null
   },

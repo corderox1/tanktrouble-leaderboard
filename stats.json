@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35593057,
-    "kills": 44785308,
-    "deaths": 42361820,
-    "suicides": 9498446,
+    "victories": 35593399,
+    "kills": 44785676,
+    "deaths": 42362424,
+    "suicides": 9498526,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 17,
+    "rank": 11,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -2354,9 +2354,9 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "victories": 144246,
-    "kills": 303288,
-    "deaths": 208545,
+    "victories": 144251,
+    "kills": 303301,
+    "deaths": 208549,
     "suicides": 52538,
     "experience": 165259,
     "surrenders": 0,
@@ -3326,7 +3326,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1723560463,
-    "lastLogin": 1798213556,
+    "lastLogin": 1798623358,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67851,
-    "kills": 143594,
-    "deaths": 102173,
-    "suicides": 31634,
+    "victories": 67852,
+    "kills": 143599,
+    "deaths": 102180,
+    "suicides": 31637,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8422,7 +8422,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1785003941,
-    "lastLogin": 1798567963,
+    "lastLogin": 1798623903,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8577,10 +8577,10 @@
   {
     "playerId": "22047175",
     "username": "biscuit",
-    "victories": 4128,
-    "kills": 6799,
-    "deaths": 11159,
-    "suicides": 2772,
+    "victories": 4168,
+    "kills": 6835,
+    "deaths": 11270,
+    "suicides": 2791,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -8618,7 +8618,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781376483,
-    "lastLogin": 1798621724,
+    "lastLogin": 1798622749,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12791,10 +12791,10 @@
   {
     "playerId": "22039066",
     "username": "Prokatz",
-    "victories": 6357,
-    "kills": 10825,
-    "deaths": 8116,
-    "suicides": 2563,
+    "victories": 6361,
+    "kills": 10831,
+    "deaths": 8124,
+    "suicides": 2564,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
