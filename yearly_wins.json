@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 467778
+    "kills": 468142
   },
   {
     "playerId": "8590474",
@@ -12,7 +12,7 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "kills": 17696
+    "kills": 17698
   },
   {
     "playerId": "22902607",
@@ -42,17 +42,17 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 8448
+    "kills": 8461
+  },
+  {
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 7719
   },
   {
     "playerId": "10794529",
     "username": "interstellar",
     "kills": 7673
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
-    "kills": 7562
   },
   {
     "playerId": "14617724",
@@ -97,7 +97,7 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "kills": 4826
+    "kills": 4852
   },
   {
     "playerId": "21465536",
@@ -127,7 +127,7 @@
   {
     "playerId": "20297710",
     "username": "KD419",
-    "kills": 3648
+    "kills": 3649
   },
   {
     "playerId": "21452912",
@@ -147,7 +147,7 @@
   {
     "playerId": "20270104",
     "username": "3w0n",
-    "kills": 3386
+    "kills": 3389
   },
   {
     "playerId": "20984454",
@@ -187,12 +187,12 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 2430
+    "kills": 2445
   },
   {
     "playerId": "706234",
     "username": "yxngdebz",
-    "kills": 2407
+    "kills": 2411
   },
   {
     "playerId": "6776098",
@@ -212,7 +212,7 @@
   {
     "playerId": "1185396",
     "username": "rhak",
-    "kills": 2118
+    "kills": 2125
   },
   {
     "playerId": "21516705",
@@ -310,14 +310,14 @@
     "kills": 1447
   },
   {
+    "playerId": "19726920",
+    "username": "WillyWonkaBar",
+    "kills": 1391
+  },
+  {
     "playerId": "14752951",
     "username": "William14",
     "kills": 1390
-  },
-  {
-    "playerId": "19726920",
-    "username": "WillyWonkaBar",
-    "kills": 1374
   },
   {
     "playerId": "19425584",
@@ -445,6 +445,11 @@
     "kills": 680
   },
   {
+    "playerId": "21098942",
+    "username": "MoodyBlastGargoyle",
+    "kills": 676
+  },
+  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 676
@@ -458,11 +463,6 @@
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 655
-  },
-  {
-    "playerId": "21098942",
-    "username": "MoodyBlastGargoyle",
-    "kills": 639
   },
   {
     "playerId": "3147484",
@@ -482,7 +482,7 @@
   {
     "playerId": "22479485",
     "username": "-_purup_-",
-    "kills": 576
+    "kills": 602
   },
   {
     "playerId": "22056849",
@@ -560,14 +560,14 @@
     "kills": 404
   },
   {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 372
+  },
+  {
     "playerId": "19168800",
     "username": "ImmortalSteelPistol",
     "kills": 355
-  },
-  {
-    "playerId": "22039066",
-    "username": "Prokatz",
-    "kills": 341
   },
   {
     "playerId": "21462355",
@@ -577,7 +577,7 @@
   {
     "playerId": "22066578",
     "username": "job",
-    "kills": 309
+    "kills": 313
   },
   {
     "playerId": "22780555",
@@ -920,6 +920,11 @@
     "kills": 18
   },
   {
+    "playerId": "1609300",
+    "username": "Turbo-Rambo",
+    "kills": 16
+  },
+  {
     "playerId": "13327781",
     "username": "rickgrimes",
     "kills": 16
@@ -1057,11 +1062,6 @@
   {
     "playerId": "747025",
     "username": "Kamikaze",
-    "kills": 0
-  },
-  {
-    "playerId": "1609300",
-    "username": "Turbo-Rambo",
     "kills": 0
   },
   {
