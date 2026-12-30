@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 11249,
-    "lastKill": "2026-12-29 18:39:35"
+    "kills": 11397,
+    "lastKill": "2026-12-29 19:38:44"
   },
   {
     "playerId": "8590474",
@@ -44,8 +44,8 @@
   {
     "playerId": "22039066",
     "username": "Prokatz",
-    "kills": 334,
-    "lastKill": "2026-12-29 08:57:41"
+    "kills": 335,
+    "lastKill": "2026-12-29 19:38:44"
   },
   {
     "playerId": "2574833",
@@ -78,6 +78,12 @@
     "lastKill": "2026-12-28 20:28:12"
   },
   {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 243,
+    "lastKill": "2026-12-29 19:38:44"
+  },
+  {
     "playerId": "19848905",
     "username": "8Rax",
     "kills": 234,
@@ -90,16 +96,10 @@
     "lastKill": "2026-12-29 15:44:10"
   },
   {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 225,
-    "lastKill": "2026-12-29 12:47:54"
-  },
-  {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 202,
-    "lastKill": "2026-12-29 18:39:35"
+    "kills": 218,
+    "lastKill": "2026-12-29 19:38:44"
   },
   {
     "playerId": "21940268",
@@ -276,6 +276,12 @@
     "lastKill": "2026-12-29 04:03:34"
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 37,
+    "lastKill": "2026-12-29 19:38:44"
+  },
+  {
     "playerId": "22047175",
     "username": "biscuit",
     "kills": 29,
@@ -292,6 +298,12 @@
     "username": "_Eddie_",
     "kills": 21,
     "lastKill": "2026-12-28 16:34:23"
+  },
+  {
+    "playerId": "3660774",
+    "username": "Sc4r",
+    "kills": 21,
+    "lastKill": "2026-12-29 19:38:44"
   },
   {
     "playerId": "4201869",
@@ -322,12 +334,6 @@
     "username": "Flamescion",
     "kills": 12,
     "lastKill": "2026-12-29 04:03:34"
-  },
-  {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 11,
-    "lastKill": "2026-12-28 18:33:45"
   },
   {
     "playerId": "21673346",
@@ -364,6 +370,12 @@
     "username": "purup",
     "kills": 3,
     "lastKill": "2026-12-29 12:47:54"
+  },
+  {
+    "playerId": "12745227",
+    "username": "Sr",
+    "kills": 3,
+    "lastKill": "2026-12-29 19:38:44"
   },
   {
     "playerId": "15878197",
@@ -500,12 +512,6 @@
   {
     "playerId": "18969891",
     "username": "AlmaMater",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "3660774",
-    "username": "Sc4r",
     "kills": 0,
     "lastKill": null
   },
@@ -1376,12 +1382,6 @@
   {
     "playerId": "8870656",
     "username": "Dont_kill_me",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "12745227",
-    "username": "Sr",
     "kills": 0,
     "lastKill": null
   },
