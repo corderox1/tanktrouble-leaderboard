@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5123,
-    "lastKill": "2026-12-29 20:34:32"
+    "kills": 5288,
+    "lastKill": "2026-12-29 21:33:58"
   },
   {
     "playerId": "8590474",
@@ -52,6 +52,18 @@
     "username": "Invincible",
     "kills": 135,
     "lastKill": "2026-12-29 20:34:32"
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 128,
+    "lastKill": "2026-12-29 21:33:58"
+  },
+  {
+    "playerId": "16736853",
+    "username": "Saucy",
+    "kills": 118,
+    "lastKill": "2026-12-29 21:33:58"
   },
   {
     "playerId": "2574833",
@@ -112,12 +124,6 @@
     "username": "zRok",
     "kills": 68,
     "lastKill": "2026-12-29 09:53:52"
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 65,
-    "lastKill": "2026-12-29 20:34:32"
   },
   {
     "playerId": "793356",
@@ -183,12 +189,6 @@
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 31,
-    "lastKill": "2026-12-29 20:34:32"
-  },
-  {
-    "playerId": "16736853",
-    "username": "Saucy",
-    "kills": 29,
     "lastKill": "2026-12-29 20:34:32"
   },
   {
@@ -1574,6 +1574,42 @@
   {
     "playerId": "22981907",
     "username": "Learner",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "2006037",
+    "username": "Zacsolo",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "20643678",
+    "username": "-1",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "8631625",
+    "username": "Monster16",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "2629372",
+    "username": "Violent",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "20644287",
+    "username": "Demon",
+    "kills": 0,
+    "lastKill": null
+  },
+  {
+    "playerId": "23044251",
+    "username": "mxc",
     "kills": 0,
     "lastKill": null
   }

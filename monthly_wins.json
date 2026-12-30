@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 143667
+    "kills": 143736
   },
   {
     "playerId": "22902607",
@@ -35,14 +35,14 @@
     "kills": 2757
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 2752
+  },
+  {
     "playerId": "21508277",
     "username": "Sangpi",
     "kills": 2725
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 2683
   },
   {
     "playerId": "22105718",
@@ -355,6 +355,11 @@
     "kills": 244
   },
   {
+    "playerId": "16736853",
+    "username": "Saucy",
+    "kills": 237
+  },
+  {
     "playerId": "22795586",
     "username": "S1ow",
     "kills": 225
@@ -458,11 +463,6 @@
     "playerId": "22735235",
     "username": "wo0",
     "kills": 150
-  },
-  {
-    "playerId": "16736853",
-    "username": "Saucy",
-    "kills": 148
   },
   {
     "playerId": "22042037",
@@ -1312,6 +1312,36 @@
   {
     "playerId": "22981907",
     "username": "Learner",
+    "kills": 0
+  },
+  {
+    "playerId": "2006037",
+    "username": "Zacsolo",
+    "kills": 0
+  },
+  {
+    "playerId": "20643678",
+    "username": "-1",
+    "kills": 0
+  },
+  {
+    "playerId": "8631625",
+    "username": "Monster16",
+    "kills": 0
+  },
+  {
+    "playerId": "2629372",
+    "username": "Violent",
+    "kills": 0
+  },
+  {
+    "playerId": "20644287",
+    "username": "Demon",
+    "kills": 0
+  },
+  {
+    "playerId": "23044251",
+    "username": "mxc",
     "kills": 0
   }
 ]
