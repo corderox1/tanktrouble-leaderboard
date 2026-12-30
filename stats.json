@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35595674,
-    "kills": 44787462,
-    "deaths": 42365101,
-    "suicides": 9499000,
+    "victories": 35596407,
+    "kills": 44787661,
+    "deaths": 42365376,
+    "suicides": 9499053,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 1,
+    "rank": 11,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -345,10 +345,10 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "victories": 21086,
-    "kills": 40692,
-    "deaths": 50840,
-    "suicides": 9851,
+    "victories": 21105,
+    "kills": 40741,
+    "deaths": 50886,
+    "suicides": 9854,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1766,10 +1766,10 @@
   {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
-    "victories": 41204,
-    "kills": 77470,
-    "deaths": 63122,
-    "suicides": 14204,
+    "victories": 41219,
+    "kills": 77504,
+    "deaths": 63155,
+    "suicides": 14213,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -1913,10 +1913,10 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "victories": 31734,
-    "kills": 32368,
-    "deaths": 51729,
-    "suicides": 15357,
+    "victories": 31757,
+    "kills": 32404,
+    "deaths": 51769,
+    "suicides": 15366,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2452,10 +2452,10 @@
   {
     "playerId": "22479485",
     "username": "-_purup_-",
-    "victories": 1876,
-    "kills": 3908,
-    "deaths": 5877,
-    "suicides": 1597,
+    "victories": 1880,
+    "kills": 3914,
+    "deaths": 5898,
+    "suicides": 1603,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2485,7 +2485,7 @@
     "badge": "0",
     "premium": false,
     "rank": 28,
-    "xp": 148580,
+    "xp": 148840,
     "beta": false,
     "verified": false,
     "newsSubscriber": false,
@@ -2493,7 +2493,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1785261569,
-    "lastLogin": 1798646122,
+    "lastLogin": 1798649715,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3228,7 +3228,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1756999677,
-    "lastLogin": 1798646204,
+    "lastLogin": 1798650821,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -3481,10 +3481,10 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "victories": 20060,
-    "kills": 36530,
-    "deaths": 58500,
-    "suicides": 15184,
+    "victories": 20090,
+    "kills": 36592,
+    "deaths": 58612,
+    "suicides": 15204,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3522,7 +3522,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1745175868,
-    "lastLogin": 1798636711,
+    "lastLogin": 1798648070,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5825,7 +5825,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1730812379,
-    "lastLogin": 1798640920,
+    "lastLogin": 1798648263,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8381,7 +8381,7 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "victories": 8534,
+    "victories": 8535,
     "kills": 15228,
     "deaths": 11795,
     "suicides": 3368,
@@ -8422,7 +8422,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1785003941,
-    "lastLogin": 1798643168,
+    "lastLogin": 1798649774,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8920,10 +8920,10 @@
   {
     "playerId": "21940268",
     "username": "nownow",
-    "victories": 4486,
-    "kills": 9637,
-    "deaths": 12750,
-    "suicides": 3681,
+    "victories": 4488,
+    "kills": 9668,
+    "deaths": 12789,
+    "suicides": 3688,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9312,10 +9312,10 @@
   {
     "playerId": "19726920",
     "username": "WillyWonkaBar",
-    "victories": 14664,
-    "kills": 26322,
-    "deaths": 28853,
-    "suicides": 8279,
+    "victories": 14705,
+    "kills": 26417,
+    "deaths": 28955,
+    "suicides": 8297,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10733,10 +10733,10 @@
   {
     "playerId": "19848905",
     "username": "8Rax",
-    "victories": 20627,
-    "kills": 30948,
-    "deaths": 21579,
-    "suicides": 6590,
+    "victories": 20658,
+    "kills": 31012,
+    "deaths": 21603,
+    "suicides": 6597,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 24246,
-    "kills": 27716,
-    "deaths": 40502,
-    "suicides": 10256,
+    "victories": 24249,
+    "kills": 27735,
+    "deaths": 40535,
+    "suicides": 10264,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
