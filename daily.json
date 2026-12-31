@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 3242,
-    "lastKill": "2026-12-31 15:27:40"
+    "kills": 3438,
+    "lastKill": "2026-12-31 16:24:30"
   },
   {
     "playerId": "706234",
@@ -36,6 +36,12 @@
     "lastKill": "2026-12-31 13:29:30"
   },
   {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 201,
+    "lastKill": "2026-12-31 16:24:30"
+  },
+  {
     "playerId": "11769746",
     "username": "boogiemaster22",
     "kills": 186,
@@ -66,12 +72,6 @@
     "lastKill": "2026-12-31 15:27:40"
   },
   {
-    "playerId": "2885724",
-    "username": "Tankyy",
-    "kills": 102,
-    "lastKill": "2026-12-31 15:27:40"
-  },
-  {
     "playerId": "13173087",
     "username": "kai-cj7",
     "kills": 101,
@@ -90,6 +90,12 @@
     "lastKill": "2026-12-31 13:29:30"
   },
   {
+    "playerId": "12222122",
+    "username": "--Eddie--",
+    "kills": 62,
+    "lastKill": "2026-12-31 16:24:30"
+  },
+  {
     "playerId": "793356",
     "username": "Antiserum",
     "kills": 59,
@@ -100,12 +106,6 @@
     "username": "KringeKing",
     "kills": 54,
     "lastKill": "2026-12-31 05:42:47"
-  },
-  {
-    "playerId": "12222122",
-    "username": "--Eddie--",
-    "kills": 51,
-    "lastKill": "2026-12-31 15:27:40"
   },
   {
     "playerId": "9066291",
@@ -136,6 +136,12 @@
     "username": "MoodyBlastGargoyle",
     "kills": 36,
     "lastKill": "2026-12-31 11:33:56"
+  },
+  {
+    "playerId": "4381511",
+    "username": "interpreneur",
+    "kills": 34,
+    "lastKill": "2026-12-31 16:24:30"
   },
   {
     "playerId": "22757188",
@@ -620,12 +626,6 @@
   {
     "playerId": "15931599",
     "username": "SoftMagmaDriver",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "4381511",
-    "username": "interpreneur",
     "kills": 0,
     "lastKill": null
   },
