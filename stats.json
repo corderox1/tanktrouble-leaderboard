@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35598241,
-    "kills": 44789999,
-    "deaths": 42368379,
-    "suicides": 9499569,
+    "victories": 35598477,
+    "kills": 44790245,
+    "deaths": 42368638,
+    "suicides": 9499625,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 10,
+    "rank": 42,
     "xp": 190000,
     "beta": false,
     "verified": true,
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 144839,
-    "kills": 201074,
-    "deaths": 197376,
-    "suicides": 50260,
+    "victories": 144896,
+    "kills": 201138,
+    "deaths": 197402,
+    "suicides": 50266,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -190,7 +190,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1636936786,
-    "lastLogin": 1798681969,
+    "lastLogin": 1798694059,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -6119,7 +6119,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1703474468,
-    "lastLogin": 1798679315,
+    "lastLogin": 1798695135,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9206,7 +9206,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1778202148,
-    "lastLogin": 1798372909,
+    "lastLogin": 1798694336,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -10880,10 +10880,10 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "victories": 21431,
-    "kills": 46282,
-    "deaths": 42625,
-    "suicides": 12361,
+    "victories": 21437,
+    "kills": 46311,
+    "deaths": 42660,
+    "suicides": 12369,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11517,10 +11517,10 @@
   {
     "playerId": "22902607",
     "username": "Dying",
-    "victories": 24288,
-    "kills": 27787,
-    "deaths": 40624,
-    "suicides": 10274,
+    "victories": 24349,
+    "kills": 27849,
+    "deaths": 40770,
+    "suicides": 10292,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11558,7 +11558,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794555582,
-    "lastLogin": 1798691109,
+    "lastLogin": 1798695620,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12644,10 +12644,10 @@
   {
     "playerId": "23018256",
     "username": "Zixiy",
-    "victories": 551,
-    "kills": 674,
-    "deaths": 830,
-    "suicides": 183,
+    "victories": 666,
+    "kills": 802,
+    "deaths": 925,
+    "suicides": 217,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -12677,7 +12677,7 @@
     "badge": "0",
     "premium": false,
     "rank": 0,
-    "xp": 34290,
+    "xp": 41320,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -12791,10 +12791,10 @@
   {
     "playerId": "22039066",
     "username": "Prokatz",
-    "victories": 6416,
-    "kills": 10941,
-    "deaths": 8221,
-    "suicides": 2598,
+    "victories": 6446,
+    "kills": 10975,
+    "deaths": 8257,
+    "suicides": 2606,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
