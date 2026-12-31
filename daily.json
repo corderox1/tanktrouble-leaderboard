@@ -2,14 +2,26 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 325,
-    "lastKill": "2026-12-31 02:47:54"
+    "kills": 418,
+    "lastKill": "2026-12-31 03:43:48"
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 17,
+    "lastKill": "2026-12-31 03:43:48"
   },
   {
     "playerId": "22039066",
     "username": "Prokatz",
     "kills": 3,
     "lastKill": "2026-12-31 02:47:54"
+  },
+  {
+    "playerId": "18985660",
+    "username": "volodymyr77",
+    "kills": 1,
+    "lastKill": "2026-12-31 03:43:48"
   },
   {
     "playerId": "22710399",
@@ -750,12 +762,6 @@
     "lastKill": null
   },
   {
-    "playerId": "18985660",
-    "username": "volodymyr77",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "19635407",
     "username": "Mashin",
     "kills": 0,
@@ -1412,12 +1418,6 @@
   {
     "playerId": "22945539",
     "username": "Natty",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
     "kills": 0,
     "lastKill": null
   },
