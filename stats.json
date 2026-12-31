@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35597783,
-    "kills": 44789292,
-    "deaths": 42367527,
-    "suicides": 9499422,
+    "victories": 35597889,
+    "kills": 44789456,
+    "deaths": 42367787,
+    "suicides": 9499466,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 144749,
-    "kills": 200959,
-    "deaths": 197331,
-    "suicides": 50246,
+    "victories": 144784,
+    "kills": 201000,
+    "deaths": 197346,
+    "suicides": 50252,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -186,7 +186,7 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1798645552,
+    "lastForumPost": 1798683510,
     "guest": false,
     "gmLevel": null,
     "created": 1636936786,
@@ -1415,7 +1415,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1610558160,
-    "lastLogin": 1798679761,
+    "lastLogin": 1798683300,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -1472,10 +1472,10 @@
   {
     "playerId": "3660774",
     "username": "Sc4r",
-    "victories": 70166,
-    "kills": 116378,
-    "deaths": 121924,
-    "suicides": 26756,
+    "victories": 70181,
+    "kills": 116411,
+    "deaths": 121979,
+    "suicides": 26764,
     "experience": 11078,
     "surrenders": 0,
     "turretColour": {
@@ -2060,10 +2060,10 @@
   {
     "playerId": "21452912",
     "username": "x",
-    "victories": 12092,
-    "kills": 20900,
-    "deaths": 22999,
-    "suicides": 4922,
+    "victories": 12113,
+    "kills": 20933,
+    "deaths": 23034,
+    "suicides": 4929,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -2101,7 +2101,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1765340933,
-    "lastLogin": 1798509417,
+    "lastLogin": 1798683731,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -2109,10 +2109,10 @@
   {
     "playerId": "20644558",
     "username": "k",
-    "victories": 3291,
-    "kills": 6025,
-    "deaths": 5836,
-    "suicides": 1256,
+    "victories": 3303,
+    "kills": 6045,
+    "deaths": 5856,
+    "suicides": 1258,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3126,7 +3126,7 @@
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
-    "lastForumPost": 1798680103,
+    "lastForumPost": 1798685086,
     "guest": false,
     "gmLevel": null,
     "created": 1663987429,
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67865,
-    "kills": 143634,
-    "deaths": 102201,
-    "suicides": 31640,
+    "victories": 67868,
+    "kills": 143651,
+    "deaths": 102211,
+    "suicides": 31642,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4363,16 +4363,16 @@
   {
     "playerId": "12517909",
     "username": "Crip",
-    "victories": 35675,
-    "kills": 53423,
-    "deaths": 63776,
-    "suicides": 16627,
+    "victories": 35679,
+    "kills": 53436,
+    "deaths": 63796,
+    "suicides": 16634,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
       "type": "numeric",
-      "rawValue": "0x017e7e",
-      "numericValue": "0x017e7e",
+      "rawValue": "0x0080ff",
+      "numericValue": "0x0080ff",
       "imageValue": ""
     },
     "treadColour": {
@@ -4383,8 +4383,8 @@
     },
     "baseColour": {
       "type": "numeric",
-      "rawValue": "0x017e7e",
-      "numericValue": "0x017e7e",
+      "rawValue": "0x0080ff",
+      "numericValue": "0x0080ff",
       "imageValue": ""
     },
     "turretAccessory": "166",
@@ -4404,7 +4404,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1620859696,
-    "lastLogin": 1798671010,
+    "lastLogin": 1798683847,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -5972,7 +5972,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1623523060,
-    "lastLogin": 1798674124,
+    "lastLogin": 1798685714,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8921,8 +8921,8 @@
     "playerId": "21940268",
     "username": "nownow",
     "victories": 4490,
-    "kills": 9672,
-    "deaths": 12795,
+    "kills": 9673,
+    "deaths": 12796,
     "suicides": 3689,
     "experience": 0,
     "surrenders": 0,
@@ -8961,7 +8961,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1778445247,
-    "lastLogin": 1798679232,
+    "lastLogin": 1798682520,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -8969,10 +8969,10 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "victories": 20943,
-    "kills": 28503,
-    "deaths": 18244,
-    "suicides": 6989,
+    "victories": 20960,
+    "kills": 28536,
+    "deaths": 18279,
+    "suicides": 7002,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9459,10 +9459,10 @@
   {
     "playerId": "19138057",
     "username": "Flamescion",
-    "victories": 11486,
-    "kills": 22962,
-    "deaths": 21332,
-    "suicides": 6537,
+    "victories": 11554,
+    "kills": 23084,
+    "deaths": 21396,
+    "suicides": 6552,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10047,10 +10047,10 @@
   {
     "playerId": "4201869",
     "username": "dvi9311",
-    "victories": 51667,
-    "kills": 74423,
-    "deaths": 64378,
-    "suicides": 20480,
+    "victories": 51673,
+    "kills": 74436,
+    "deaths": 64384,
+    "suicides": 20482,
     "experience": 4775,
     "surrenders": 0,
     "turretColour": {
@@ -10439,10 +10439,10 @@
   {
     "playerId": "8870546",
     "username": "Bleed",
-    "victories": 44012,
-    "kills": 68273,
-    "deaths": 60560,
-    "suicides": 15117,
+    "victories": 44090,
+    "kills": 68342,
+    "deaths": 60584,
+    "suicides": 15122,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -10985,22 +10985,22 @@
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "numeric",
-      "rawValue": "0xc5b47a",
-      "numericValue": "0xc5b47a",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xd0e2ee 109",
+      "numericValue": "0xd0e2ee",
+      "imageValue": "109"
     },
     "treadColour": {
-      "type": "numeric",
-      "rawValue": "0xc5b47a",
-      "numericValue": "0xc5b47a",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xd0e2ee 109",
+      "numericValue": "0xd0e2ee",
+      "imageValue": "109"
     },
     "baseColour": {
-      "type": "numeric",
-      "rawValue": "0xc5b47a",
-      "numericValue": "0xc5b47a",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xd0e2ee 109",
+      "numericValue": "0xd0e2ee",
+      "imageValue": "109"
     },
     "turretAccessory": "109",
     "barrelAccessory": "107",
@@ -11019,7 +11019,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781623317,
-    "lastLogin": 1798642800,
+    "lastLogin": 1798685667,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11166,7 +11166,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1794452102,
-    "lastLogin": 1798435516,
+    "lastLogin": 1798685770,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11215,7 +11215,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781271885,
-    "lastLogin": 1798435508,
+    "lastLogin": 1798685805,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -11264,7 +11264,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1795082256,
-    "lastLogin": 1798166940,
+    "lastLogin": 1798685842,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -13141,22 +13141,22 @@
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "numeric",
-      "rawValue": "0xffff00",
-      "numericValue": "0xffff00",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xd0e2ee 109",
+      "numericValue": "0xd0e2ee",
+      "imageValue": "109"
     },
     "treadColour": {
-      "type": "numeric",
-      "rawValue": "0xffff00",
-      "numericValue": "0xffff00",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xd0e2ee 109",
+      "numericValue": "0xd0e2ee",
+      "imageValue": "109"
     },
     "baseColour": {
-      "type": "numeric",
-      "rawValue": "0xffff00",
-      "numericValue": "0xffff00",
-      "imageValue": ""
+      "type": "image",
+      "rawValue": "0xd0e2ee 109",
+      "numericValue": "0xd0e2ee",
+      "imageValue": "109"
     },
     "turretAccessory": "0",
     "barrelAccessory": "0",
@@ -13175,7 +13175,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1798125237,
-    "lastLogin": 1798642491,
+    "lastLogin": 1798685857,
     "banned": false,
     "usernameApproved": true,
     "country": null
