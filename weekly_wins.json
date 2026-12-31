@@ -2,17 +2,17 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 19664
+    "kills": 19727
+  },
+  {
+    "playerId": "22902607",
+    "username": "Dying",
+    "kills": 1184
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 1057
-  },
-  {
-    "playerId": "22902607",
-    "username": "Dying",
-    "kills": 1003
   },
   {
     "playerId": "14617724",
@@ -32,7 +32,7 @@
   {
     "playerId": "706234",
     "username": "yxngdebz",
-    "kills": 412
+    "kills": 438
   },
   {
     "playerId": "20666777",
@@ -87,7 +87,7 @@
   {
     "playerId": "21940268",
     "username": "nownow",
-    "kills": 213
+    "kills": 216
   },
   {
     "playerId": "19848905",
@@ -142,7 +142,7 @@
   {
     "playerId": "12222122",
     "username": "--Eddie--",
-    "kills": 153
+    "kills": 155
   },
   {
     "playerId": "4142755",
@@ -150,9 +150,19 @@
     "kills": 145
   },
   {
+    "playerId": "8408190",
+    "username": "Invader",
+    "kills": 135
+  },
+  {
     "playerId": "9066291",
     "username": "The_Mayank",
     "kills": 135
+  },
+  {
+    "playerId": "2885724",
+    "username": "Tankyy",
+    "kills": 130
   },
   {
     "playerId": "2574833",
@@ -160,24 +170,14 @@
     "kills": 126
   },
   {
-    "playerId": "2885724",
-    "username": "Tankyy",
+    "playerId": "1341685",
+    "username": "supervolcano",
     "kills": 125
-  },
-  {
-    "playerId": "8408190",
-    "username": "Invader",
-    "kills": 120
   },
   {
     "playerId": "21452912",
     "username": "x",
     "kills": 114
-  },
-  {
-    "playerId": "1341685",
-    "username": "supervolcano",
-    "kills": 108
   },
   {
     "playerId": "20270104",
@@ -320,6 +320,11 @@
     "kills": 19
   },
   {
+    "playerId": "20011985",
+    "username": "BroUrDed",
+    "kills": 17
+  },
+  {
     "playerId": "12107881",
     "username": "Jaw",
     "kills": 15
@@ -343,11 +348,6 @@
     "playerId": "13327781",
     "username": "rickgrimes",
     "kills": 12
-  },
-  {
-    "playerId": "20011985",
-    "username": "BroUrDed",
-    "kills": 11
   },
   {
     "playerId": "22735235",
