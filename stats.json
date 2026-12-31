@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35598757,
-    "kills": 44790564,
-    "deaths": 42369014,
-    "suicides": 9499688,
+    "victories": 35598850,
+    "kills": 44790729,
+    "deaths": 42369220,
+    "suicides": 9499730,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -132,7 +132,7 @@
     "backgroundAccessory": "0",
     "badge": "0",
     "premium": false,
-    "rank": 8,
+    "rank": 1,
     "xp": 190000,
     "beta": false,
     "verified": true,
