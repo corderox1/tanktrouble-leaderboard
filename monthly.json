@@ -2,19 +2,19 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 222,
-    "lastKill": "2027-01-01 01:14:41"
+    "kills": 498,
+    "lastKill": "2027-01-01 02:14:09"
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 235,
+    "lastKill": "2027-01-01 02:14:09"
   },
   {
     "playerId": "20314510",
     "username": "Tuan_Quang",
     "kills": 133,
-    "lastKill": "2027-01-01 01:14:41"
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 115,
     "lastKill": "2027-01-01 01:14:41"
   },
   {
@@ -24,10 +24,28 @@
     "lastKill": "2027-01-01 01:14:41"
   },
   {
+    "playerId": "16736853",
+    "username": "Saucy",
+    "kills": 91,
+    "lastKill": "2027-01-01 02:14:09"
+  },
+  {
+    "playerId": "22053927",
+    "username": "Cozy",
+    "kills": 76,
+    "lastKill": "2027-01-01 02:14:09"
+  },
+  {
     "playerId": "22902607",
     "username": "Dying",
     "kills": 61,
     "lastKill": "2027-01-01 01:14:41"
+  },
+  {
+    "playerId": "8631625",
+    "username": "Monster16",
+    "kills": 24,
+    "lastKill": "2027-01-01 02:14:09"
   },
   {
     "playerId": "8084329",
@@ -36,22 +54,34 @@
     "lastKill": "2027-01-01 01:14:41"
   },
   {
-    "playerId": "8631625",
-    "username": "Monster16",
-    "kills": 16,
-    "lastKill": "2027-01-01 01:14:41"
-  },
-  {
     "playerId": "22757188",
     "username": "Master_T-54",
-    "kills": 13,
-    "lastKill": "2027-01-01 01:14:41"
+    "kills": 17,
+    "lastKill": "2027-01-01 02:14:09"
+  },
+  {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 10,
+    "lastKill": "2027-01-01 02:14:09"
+  },
+  {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 8,
+    "lastKill": "2027-01-01 02:14:09"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 7,
     "lastKill": "2027-01-01 01:14:41"
+  },
+  {
+    "playerId": "22039066",
+    "username": "Prokatz",
+    "kills": 3,
+    "lastKill": "2027-01-01 02:14:09"
   },
   {
     "playerId": "22710399",
@@ -414,12 +444,6 @@
     "lastKill": null
   },
   {
-    "playerId": "16736853",
-    "username": "Saucy",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "21098942",
     "username": "MoodyBlastGargoyle",
     "kills": 0,
@@ -452,12 +476,6 @@
   {
     "playerId": "21967085",
     "username": "Studdxr",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20666777",
-    "username": "Invincible",
     "kills": 0,
     "lastKill": null
   },
@@ -1350,20 +1368,8 @@
     "lastKill": null
   },
   {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "3447584",
     "username": "Will-Men",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22053927",
-    "username": "Cozy",
     "kills": 0,
     "lastKill": null
   },
@@ -1568,12 +1574,6 @@
   {
     "playerId": "22950287",
     "username": "WiIIyWonkaBar",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22039066",
-    "username": "Prokatz",
     "kills": 0,
     "lastKill": null
   },
