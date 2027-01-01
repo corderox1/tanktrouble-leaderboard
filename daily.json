@@ -2,26 +2,32 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2299,
-    "lastKill": "2027-01-01 08:02:38"
+    "kills": 2496,
+    "lastKill": "2027-01-01 08:59:38"
   },
   {
     "playerId": "22053927",
     "username": "Cozy",
-    "kills": 331,
-    "lastKill": "2027-01-01 06:04:15"
+    "kills": 350,
+    "lastKill": "2027-01-01 08:59:38"
   },
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 259,
-    "lastKill": "2027-01-01 08:02:38"
+    "kills": 307,
+    "lastKill": "2027-01-01 08:59:38"
   },
   {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 242,
     "lastKill": "2027-01-01 03:13:54"
+  },
+  {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 225,
+    "lastKill": "2027-01-01 08:59:38"
   },
   {
     "playerId": "20314510",
@@ -36,22 +42,22 @@
     "lastKill": "2027-01-01 06:04:15"
   },
   {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 104,
-    "lastKill": "2027-01-01 01:14:41"
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 109,
+    "lastKill": "2027-01-01 08:59:38"
+  },
+  {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 103,
+    "lastKill": "2027-01-01 08:59:38"
   },
   {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 97,
     "lastKill": "2027-01-01 03:13:54"
-  },
-  {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 96,
-    "lastKill": "2027-01-01 08:02:38"
   },
   {
     "playerId": "8590474",
@@ -64,12 +70,6 @@
     "username": "Dying",
     "kills": 61,
     "lastKill": "2027-01-01 01:14:41"
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 57,
-    "lastKill": "2027-01-01 08:02:38"
   },
   {
     "playerId": "22780555",
@@ -90,6 +90,12 @@
     "lastKill": "2027-01-01 01:14:41"
   },
   {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 21,
+    "lastKill": "2027-01-01 08:59:38"
+  },
+  {
     "playerId": "13773720",
     "username": "Hafiz-Muhammad",
     "kills": 17,
@@ -108,16 +114,28 @@
     "lastKill": "2027-01-01 04:09:12"
   },
   {
+    "playerId": "6776098",
+    "username": "frogcatchflies",
+    "kills": 9,
+    "lastKill": "2027-01-01 08:59:38"
+  },
+  {
     "playerId": "22472796",
     "username": "-_zenin_-",
     "kills": 7,
     "lastKill": "2027-01-01 07:04:32"
   },
   {
-    "playerId": "22809750",
-    "username": "zRok",
-    "kills": 5,
-    "lastKill": "2027-01-01 08:02:38"
+    "playerId": "20269995",
+    "username": "Rapid",
+    "kills": 6,
+    "lastKill": "2027-01-01 08:59:38"
+  },
+  {
+    "playerId": "1950197",
+    "username": "Spiros04",
+    "kills": 2,
+    "lastKill": "2027-01-01 08:59:38"
   },
   {
     "playerId": "22710399",
@@ -218,12 +236,6 @@
   {
     "playerId": "12331664",
     "username": "Red",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20269995",
-    "username": "Rapid",
     "kills": 0,
     "lastKill": null
   },
@@ -504,12 +516,6 @@
     "lastKill": null
   },
   {
-    "playerId": "6776098",
-    "username": "frogcatchflies",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "16092601",
     "username": "fyrenado",
     "kills": 0,
@@ -626,12 +632,6 @@
   {
     "playerId": "6694888",
     "username": "Jellican",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "1950197",
-    "username": "Spiros04",
     "kills": 0,
     "lastKill": null
   },
