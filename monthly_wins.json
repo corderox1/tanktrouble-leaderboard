@@ -2,7 +2,7 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1859
+    "kills": 1967
   },
   {
     "playerId": "22902607",
@@ -12,7 +12,12 @@
   {
     "playerId": "22053927",
     "username": "Cozy",
-    "kills": 241
+    "kills": 277
+  },
+  {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 247
   },
   {
     "playerId": "14617724",
@@ -25,11 +30,6 @@
     "kills": 140
   },
   {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 108
-  },
-  {
     "playerId": "16736853",
     "username": "Saucy",
     "kills": 100
@@ -37,7 +37,7 @@
   {
     "playerId": "22077521",
     "username": "BillyTheKid",
-    "kills": 70
+    "kills": 100
   },
   {
     "playerId": "20666777",
@@ -60,6 +60,11 @@
     "kills": 45
   },
   {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 27
+  },
+  {
     "playerId": "22809750",
     "username": "zRok",
     "kills": 19
@@ -68,6 +73,11 @@
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 17
+  },
+  {
+    "playerId": "18108574",
+    "username": "II-Dead_Star-II",
+    "kills": 15
   },
   {
     "playerId": "8084329",
@@ -113,6 +123,16 @@
     "playerId": "22039066",
     "username": "Prokatz",
     "kills": 3
+  },
+  {
+    "playerId": "22479485",
+    "username": "-_purup_-",
+    "kills": 2
+  },
+  {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 2
   },
   {
     "playerId": "22710399",
@@ -335,11 +355,6 @@
     "kills": 0
   },
   {
-    "playerId": "22479485",
-    "username": "-_purup_-",
-    "kills": 0
-  },
-  {
     "playerId": "21708970",
     "username": "Ayanokoji",
     "kills": 0
@@ -477,11 +492,6 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 0
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
     "kills": 0
   },
   {
@@ -1010,11 +1020,6 @@
     "kills": 0
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 0
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0
@@ -1252,11 +1257,6 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
-    "kills": 0
-  },
-  {
-    "playerId": "18108574",
-    "username": "II-Dead_Star-II",
     "kills": 0
   },
   {

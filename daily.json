@@ -2,14 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 2496,
-    "lastKill": "2027-01-01 08:59:38"
+    "kills": 2858,
+    "lastKill": "2027-01-01 09:57:37"
   },
   {
     "playerId": "22053927",
     "username": "Cozy",
-    "kills": 350,
-    "lastKill": "2027-01-01 08:59:38"
+    "kills": 387,
+    "lastKill": "2027-01-01 09:57:37"
+  },
+  {
+    "playerId": "14892840",
+    "username": "L_Shy_P",
+    "kills": 375,
+    "lastKill": "2027-01-01 09:57:37"
   },
   {
     "playerId": "9066291",
@@ -24,10 +30,10 @@
     "lastKill": "2027-01-01 03:13:54"
   },
   {
-    "playerId": "14892840",
-    "username": "L_Shy_P",
-    "kills": 225,
-    "lastKill": "2027-01-01 08:59:38"
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 165,
+    "lastKill": "2027-01-01 09:57:37"
   },
   {
     "playerId": "20314510",
@@ -40,12 +46,6 @@
     "username": "Invincible",
     "kills": 130,
     "lastKill": "2027-01-01 06:04:15"
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 109,
-    "lastKill": "2027-01-01 08:59:38"
   },
   {
     "playerId": "11769746",
@@ -70,6 +70,12 @@
     "username": "Dying",
     "kills": 61,
     "lastKill": "2027-01-01 01:14:41"
+  },
+  {
+    "playerId": "21508277",
+    "username": "Sangpi",
+    "kills": 58,
+    "lastKill": "2027-01-01 09:57:37"
   },
   {
     "playerId": "22780555",
@@ -114,6 +120,18 @@
     "lastKill": "2027-01-01 04:09:12"
   },
   {
+    "playerId": "18108574",
+    "username": "II-Dead_Star-II",
+    "kills": 13,
+    "lastKill": "2027-01-01 09:57:37"
+  },
+  {
+    "playerId": "22479485",
+    "username": "-_purup_-",
+    "kills": 11,
+    "lastKill": "2027-01-01 09:57:37"
+  },
+  {
     "playerId": "6776098",
     "username": "frogcatchflies",
     "kills": 9,
@@ -132,10 +150,22 @@
     "lastKill": "2027-01-01 08:59:38"
   },
   {
+    "playerId": "19138057",
+    "username": "Flamescion",
+    "kills": 3,
+    "lastKill": "2027-01-01 09:57:37"
+  },
+  {
     "playerId": "1950197",
     "username": "Spiros04",
     "kills": 2,
     "lastKill": "2027-01-01 08:59:38"
+  },
+  {
+    "playerId": "19425584",
+    "username": "_Eddie_",
+    "kills": 1,
+    "lastKill": "2027-01-01 09:57:37"
   },
   {
     "playerId": "22710399",
@@ -212,12 +242,6 @@
   {
     "playerId": "20375730",
     "username": "Dangel",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "19425584",
-    "username": "_Eddie_",
     "kills": 0,
     "lastKill": null
   },
@@ -402,12 +426,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22479485",
-    "username": "-_purup_-",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "21708970",
     "username": "Ayanokoji",
     "kills": 0,
@@ -572,12 +590,6 @@
   {
     "playerId": "4381511",
     "username": "interpreneur",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21508277",
-    "username": "Sangpi",
     "kills": 0,
     "lastKill": null
   },
@@ -1212,12 +1224,6 @@
     "lastKill": null
   },
   {
-    "playerId": "19138057",
-    "username": "Flamescion",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22801100",
     "username": "NotInvincible",
     "kills": 0,
@@ -1502,12 +1508,6 @@
   {
     "playerId": "10933879",
     "username": "Night-Reaper",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "18108574",
-    "username": "II-Dead_Star-II",
     "kills": 0,
     "lastKill": null
   },
