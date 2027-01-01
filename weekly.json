@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 24945,
-    "lastKill": "2027-01-01 07:04:32"
+    "kills": 25244,
+    "lastKill": "2027-01-01 08:02:38"
   },
   {
     "playerId": "8590474",
@@ -62,8 +62,8 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 648,
-    "lastKill": "2027-01-01 07:04:32"
+    "kills": 659,
+    "lastKill": "2027-01-01 08:02:38"
   },
   {
     "playerId": "1185396",
@@ -74,8 +74,8 @@
   {
     "playerId": "11769746",
     "username": "boogiemaster22",
-    "kills": 589,
-    "lastKill": "2027-01-01 07:04:32"
+    "kills": 615,
+    "lastKill": "2027-01-01 08:02:38"
   },
   {
     "playerId": "14892840",
@@ -222,6 +222,12 @@
     "lastKill": "2026-12-31 15:27:40"
   },
   {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 222,
+    "lastKill": "2027-01-01 08:02:38"
+  },
+  {
     "playerId": "22066578",
     "username": "job",
     "kills": 219,
@@ -238,12 +244,6 @@
     "username": "Spiros04",
     "kills": 197,
     "lastKill": "2026-12-28 07:48:39"
-  },
-  {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 187,
-    "lastKill": "2027-01-01 07:04:32"
   },
   {
     "playerId": "13773720",
@@ -290,8 +290,8 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "kills": 133,
-    "lastKill": "2027-01-01 07:04:32"
+    "kills": 135,
+    "lastKill": "2027-01-01 08:02:38"
   },
   {
     "playerId": "22047175",
@@ -424,6 +424,12 @@
     "username": "KaneKalon",
     "kills": 29,
     "lastKill": "2026-12-31 12:33:43"
+  },
+  {
+    "playerId": "22780555",
+    "username": "Stoic",
+    "kills": 24,
+    "lastKill": "2027-01-01 08:02:38"
   },
   {
     "playerId": "8631625",
@@ -1490,12 +1496,6 @@
   {
     "playerId": "22937547",
     "username": "-BigYahu-",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22780555",
-    "username": "Stoic",
     "kills": 0,
     "lastKill": null
   },
