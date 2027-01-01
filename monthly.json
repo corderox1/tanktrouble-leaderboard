@@ -2,14 +2,14 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1454,
-    "lastKill": "2027-01-01 05:08:55"
+    "kills": 1716,
+    "lastKill": "2027-01-01 06:04:15"
   },
   {
     "playerId": "22053927",
     "username": "Cozy",
-    "kills": 328,
-    "lastKill": "2027-01-01 05:08:55"
+    "kills": 331,
+    "lastKill": "2027-01-01 06:04:15"
   },
   {
     "playerId": "14617724",
@@ -20,14 +20,20 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 138,
-    "lastKill": "2027-01-01 05:08:55"
+    "kills": 210,
+    "lastKill": "2027-01-01 06:04:15"
   },
   {
     "playerId": "20314510",
     "username": "Tuan_Quang",
     "kills": 133,
     "lastKill": "2027-01-01 01:14:41"
+  },
+  {
+    "playerId": "20666777",
+    "username": "Invincible",
+    "kills": 130,
+    "lastKill": "2027-01-01 06:04:15"
   },
   {
     "playerId": "14892840",
@@ -42,12 +48,6 @@
     "lastKill": "2027-01-01 03:13:54"
   },
   {
-    "playerId": "20666777",
-    "username": "Invincible",
-    "kills": 92,
-    "lastKill": "2027-01-01 05:08:55"
-  },
-  {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 87,
@@ -58,6 +58,12 @@
     "username": "Dying",
     "kills": 61,
     "lastKill": "2027-01-01 01:14:41"
+  },
+  {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 43,
+    "lastKill": "2027-01-01 06:04:15"
   },
   {
     "playerId": "8631625",
@@ -90,10 +96,10 @@
     "lastKill": "2027-01-01 04:09:12"
   },
   {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 12,
-    "lastKill": "2027-01-01 05:08:55"
+    "playerId": "22472796",
+    "username": "-_zenin_-",
+    "kills": 5,
+    "lastKill": "2027-01-01 06:04:15"
   },
   {
     "playerId": "22710399",
@@ -1064,12 +1070,6 @@
   {
     "playerId": "8899024",
     "username": "PurpleSpaceBaboon",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22472796",
-    "username": "-_zenin_-",
     "kills": 0,
     "lastKill": null
   },
