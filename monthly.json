@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 1716,
-    "lastKill": "2027-01-01 06:04:15"
+    "kills": 2000,
+    "lastKill": "2027-01-01 07:04:32"
   },
   {
     "playerId": "22053927",
@@ -12,16 +12,16 @@
     "lastKill": "2027-01-01 06:04:15"
   },
   {
+    "playerId": "9066291",
+    "username": "The_Mayank",
+    "kills": 248,
+    "lastKill": "2027-01-01 07:04:32"
+  },
+  {
     "playerId": "14617724",
     "username": "Astra",
     "kills": 242,
     "lastKill": "2027-01-01 03:13:54"
-  },
-  {
-    "playerId": "9066291",
-    "username": "The_Mayank",
-    "kills": 210,
-    "lastKill": "2027-01-01 06:04:15"
   },
   {
     "playerId": "20314510",
@@ -54,22 +54,28 @@
     "lastKill": "2027-01-01 05:08:55"
   },
   {
+    "playerId": "11769746",
+    "username": "boogiemaster22",
+    "kills": 70,
+    "lastKill": "2027-01-01 07:04:32"
+  },
+  {
     "playerId": "22902607",
     "username": "Dying",
     "kills": 61,
     "lastKill": "2027-01-01 01:14:41"
   },
   {
-    "playerId": "11769746",
-    "username": "boogiemaster22",
-    "kills": 43,
-    "lastKill": "2027-01-01 06:04:15"
-  },
-  {
     "playerId": "8631625",
     "username": "Monster16",
     "kills": 24,
     "lastKill": "2027-01-01 02:14:09"
+  },
+  {
+    "playerId": "22077521",
+    "username": "BillyTheKid",
+    "kills": 22,
+    "lastKill": "2027-01-01 07:04:32"
   },
   {
     "playerId": "8084329",
@@ -98,8 +104,14 @@
   {
     "playerId": "22472796",
     "username": "-_zenin_-",
-    "kills": 5,
-    "lastKill": "2027-01-01 06:04:15"
+    "kills": 7,
+    "lastKill": "2027-01-01 07:04:32"
+  },
+  {
+    "playerId": "22809750",
+    "username": "zRok",
+    "kills": 3,
+    "lastKill": "2027-01-01 07:04:32"
   },
   {
     "playerId": "22710399",
@@ -972,12 +984,6 @@
     "lastKill": null
   },
   {
-    "playerId": "22077521",
-    "username": "BillyTheKid",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
     "playerId": "22744888",
     "username": "fester",
     "kills": 0,
@@ -1232,12 +1238,6 @@
   {
     "playerId": "21102229",
     "username": "Palestinene",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "22809750",
-    "username": "zRok",
     "kills": 0,
     "lastKill": null
   },
