@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35606380,
-    "kills": 44800510,
-    "deaths": 42383541,
-    "suicides": 9502292,
+    "victories": 35606472,
+    "kills": 44800688,
+    "deaths": 42383795,
+    "suicides": 9502348,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4069,10 +4069,10 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "victories": 10452,
-    "kills": 16270,
-    "deaths": 13266,
-    "suicides": 2727,
+    "victories": 10461,
+    "kills": 16294,
+    "deaths": 13291,
+    "suicides": 2731,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4110,7 +4110,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1766801701,
-    "lastLogin": 1798855173,
+    "lastLogin": 1798860962,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -9753,10 +9753,10 @@
   {
     "playerId": "22809750",
     "username": "zRok",
-    "victories": 3040,
-    "kills": 5750,
-    "deaths": 6089,
-    "suicides": 1571,
+    "victories": 3042,
+    "kills": 5759,
+    "deaths": 6101,
+    "suicides": 1577,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -11999,7 +11999,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1737589768,
-    "lastLogin": 1798783777,
+    "lastLogin": 1798862409,
     "banned": false,
     "usernameApproved": true,
     "country": null
