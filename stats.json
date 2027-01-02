@@ -100,10 +100,10 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "victories": 35606160,
-    "kills": 44800185,
-    "deaths": 42382923,
-    "suicides": 9502184,
+    "victories": 35606380,
+    "kills": 44800510,
+    "deaths": 42383541,
+    "suicides": 9502292,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -149,10 +149,10 @@
   {
     "playerId": "14617724",
     "username": "Astra",
-    "victories": 145380,
-    "kills": 201923,
-    "deaths": 198121,
-    "suicides": 50445,
+    "victories": 145408,
+    "kills": 201961,
+    "deaths": 198141,
+    "suicides": 50450,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -3530,10 +3530,10 @@
   {
     "playerId": "6776098",
     "username": "frogcatchflies",
-    "victories": 67922,
-    "kills": 143766,
-    "deaths": 102350,
-    "suicides": 31683,
+    "victories": 67937,
+    "kills": 143804,
+    "deaths": 102372,
+    "suicides": 31690,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -4069,9 +4069,9 @@
   {
     "playerId": "21508277",
     "username": "Sangpi",
-    "victories": 10436,
-    "kills": 16248,
-    "deaths": 13238,
+    "victories": 10452,
+    "kills": 16270,
+    "deaths": 13266,
     "suicides": 2727,
     "experience": 0,
     "surrenders": 0,
@@ -8969,28 +8969,28 @@
   {
     "playerId": "13173087",
     "username": "kai-cj7",
-    "victories": 21275,
-    "kills": 28974,
-    "deaths": 18593,
-    "suicides": 7116,
+    "victories": 21297,
+    "kills": 29021,
+    "deaths": 18642,
+    "suicides": 7128,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
-      "type": "image",
-      "rawValue": "0xfff5ee 108",
-      "numericValue": "0xfff5ee",
-      "imageValue": "108"
-    },
-    "treadColour": {
       "type": "image",
       "rawValue": "0x2bde73 33",
       "numericValue": "0x2bde73",
       "imageValue": "33"
     },
-    "baseColour": {
+    "treadColour": {
       "type": "numeric",
       "rawValue": "0x010243",
       "numericValue": "0x010243",
+      "imageValue": ""
+    },
+    "baseColour": {
+      "type": "numeric",
+      "rawValue": "0x003b3a",
+      "numericValue": "0x003b3a",
       "imageValue": ""
     },
     "turretAccessory": "49",
@@ -9802,10 +9802,10 @@
   {
     "playerId": "22735235",
     "username": "wo0",
-    "victories": 2338,
-    "kills": 3707,
-    "deaths": 4157,
-    "suicides": 1051,
+    "victories": 2356,
+    "kills": 3722,
+    "deaths": 4214,
+    "suicides": 1059,
     "experience": 0,
     "surrenders": 0,
     "turretColour": {
@@ -9835,7 +9835,7 @@
     "badge": "0",
     "premium": false,
     "rank": 30,
-    "xp": 157170,
+    "xp": 158220,
     "beta": false,
     "verified": true,
     "newsSubscriber": false,
@@ -11019,7 +11019,7 @@
     "guest": false,
     "gmLevel": null,
     "created": 1781623317,
-    "lastLogin": 1798824965,
+    "lastLogin": 1798857577,
     "banned": false,
     "usernameApproved": true,
     "country": null
@@ -12693,10 +12693,10 @@
   {
     "playerId": "1975096",
     "username": "AL_B_SURE",
-    "victories": 41740,
-    "kills": 74155,
-    "deaths": 45643,
-    "suicides": 13197,
+    "victories": 41755,
+    "kills": 74180,
+    "deaths": 45663,
+    "suicides": 13201,
     "experience": 29900,
     "surrenders": 0,
     "turretColour": {
@@ -12987,10 +12987,10 @@
   {
     "playerId": "8631625",
     "username": "Monster16",
-    "victories": 28901,
-    "kills": 43912,
-    "deaths": 47545,
-    "suicides": 13524,
+    "victories": 28908,
+    "kills": 43928,
+    "deaths": 47556,
+    "suicides": 13526,
     "experience": 1900,
     "surrenders": 0,
     "turretColour": {
