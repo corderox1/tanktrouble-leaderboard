@@ -2,20 +2,20 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 28449,
-    "lastKill": "2027-01-01 23:24:47"
+    "kills": 28743,
+    "lastKill": "2027-01-02 00:23:13"
+  },
+  {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 2252,
+    "lastKill": "2027-01-02 00:23:13"
   },
   {
     "playerId": "8590474",
     "username": "Novocaine",
     "kills": 2234,
     "lastKill": "2027-01-01 05:08:55"
-  },
-  {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 2148,
-    "lastKill": "2027-01-01 21:29:08"
   },
   {
     "playerId": "22902607",
@@ -38,8 +38,8 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 1057,
-    "lastKill": "2027-01-01 23:24:47"
+    "kills": 1082,
+    "lastKill": "2027-01-02 00:23:13"
   },
   {
     "playerId": "13173087",
@@ -62,8 +62,8 @@
   {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 724,
-    "lastKill": "2027-01-01 23:24:47"
+    "kills": 725,
+    "lastKill": "2027-01-02 00:23:13"
   },
   {
     "playerId": "22039066",
@@ -294,16 +294,16 @@
     "lastKill": "2027-01-01 22:28:27"
   },
   {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 156,
+    "lastKill": "2027-01-02 00:23:13"
+  },
+  {
     "playerId": "20314510",
     "username": "Tuan_Quang",
     "kills": 148,
     "lastKill": "2027-01-01 01:14:41"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 147,
-    "lastKill": "2027-01-01 02:14:09"
   },
   {
     "playerId": "4201869",
@@ -438,6 +438,12 @@
     "lastKill": "2026-12-31 09:34:09"
   },
   {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 30,
+    "lastKill": "2027-01-02 00:23:13"
+  },
+  {
     "playerId": "21673346",
     "username": "KaneKalon",
     "kills": 29,
@@ -534,6 +540,12 @@
     "lastKill": "2026-12-29 19:38:44"
   },
   {
+    "playerId": "20621274",
+    "username": "ttw",
+    "kills": 2,
+    "lastKill": "2027-01-02 00:23:13"
+  },
+  {
     "playerId": "21601349",
     "username": "Lokirss",
     "kills": 2,
@@ -614,12 +626,6 @@
   {
     "playerId": "12331664",
     "username": "Reds",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20621274",
-    "username": "ttw",
     "kills": 0,
     "lastKill": null
   },
@@ -1232,12 +1238,6 @@
   {
     "playerId": "21727981",
     "username": "YHWH",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21516705",
-    "username": "AriX",
     "kills": 0,
     "lastKill": null
   },

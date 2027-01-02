@@ -2,8 +2,8 @@
   {
     "playerId": "6148530",
     "username": "Laika",
-    "kills": 5504,
-    "lastKill": "2027-01-01 23:24:47"
+    "kills": 5798,
+    "lastKill": "2027-01-02 00:23:13"
   },
   {
     "playerId": "14892840",
@@ -12,22 +12,22 @@
     "lastKill": "2027-01-01 11:54:27"
   },
   {
+    "playerId": "14617724",
+    "username": "Astra",
+    "kills": 437,
+    "lastKill": "2027-01-02 00:23:13"
+  },
+  {
     "playerId": "22053927",
     "username": "Cozy",
     "kills": 390,
     "lastKill": "2027-01-01 11:54:27"
   },
   {
-    "playerId": "14617724",
-    "username": "Astra",
-    "kills": 333,
-    "lastKill": "2027-01-01 21:29:08"
-  },
-  {
     "playerId": "9066291",
     "username": "The_Mayank",
-    "kills": 324,
-    "lastKill": "2027-01-01 23:24:47"
+    "kills": 325,
+    "lastKill": "2027-01-02 00:23:13"
   },
   {
     "playerId": "13173087",
@@ -68,8 +68,8 @@
   {
     "playerId": "20666777",
     "username": "Invincible",
-    "kills": 178,
-    "lastKill": "2027-01-01 23:24:47"
+    "kills": 203,
+    "lastKill": "2027-01-02 00:23:13"
   },
   {
     "playerId": "4381511",
@@ -180,6 +180,18 @@
     "lastKill": "2027-01-01 22:28:27"
   },
   {
+    "playerId": "21516705",
+    "username": "AriX",
+    "kills": 30,
+    "lastKill": "2027-01-02 00:23:13"
+  },
+  {
+    "playerId": "22757188",
+    "username": "Master_T-54",
+    "kills": 26,
+    "lastKill": "2027-01-02 00:23:13"
+  },
+  {
     "playerId": "22780555",
     "username": "Stoic",
     "kills": 24,
@@ -208,12 +220,6 @@
     "username": "Hafiz-Muhammad",
     "kills": 17,
     "lastKill": "2027-01-01 05:08:55"
-  },
-  {
-    "playerId": "22757188",
-    "username": "Master_T-54",
-    "kills": 17,
-    "lastKill": "2027-01-01 02:14:09"
   },
   {
     "playerId": "12222122",
@@ -256,6 +262,12 @@
     "username": "Flamescion",
     "kills": 3,
     "lastKill": "2027-01-01 09:57:37"
+  },
+  {
+    "playerId": "20621274",
+    "username": "ttw",
+    "kills": 2,
+    "lastKill": "2027-01-02 00:23:13"
   },
   {
     "playerId": "1950197",
@@ -344,12 +356,6 @@
   {
     "playerId": "12331664",
     "username": "Red",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "20621274",
-    "username": "ttw",
     "kills": 0,
     "lastKill": null
   },
@@ -1118,12 +1124,6 @@
   {
     "playerId": "21727981",
     "username": "YHWH",
-    "kills": 0,
-    "lastKill": null
-  },
-  {
-    "playerId": "21516705",
-    "username": "AriX",
     "kills": 0,
     "lastKill": null
   },
